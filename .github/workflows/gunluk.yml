@@ -1,7 +1,5 @@
-name: Günlük Reels
+name: Elle deneme (yayını Zapier yapar)
 on:
-  schedule:
-    - cron: "47 15 * * *"      # UTC; Türkiye saatiyle 18.47
   workflow_dispatch:
     inputs:
       bolum: {description: "Bölüm id (boşsa sıradaki)", required: false, default: ""}

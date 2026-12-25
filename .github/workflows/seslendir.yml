@@ -1,0 +1,26 @@
+name: Seslendirilmiş videolar
+on:
+  workflow_dispatch:
+    inputs:
+      bolumler: {description: "Bölüm id'leri (boşsa fetih dışında hepsi)", required: false, default: ""}
+permissions: {contents: write}
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: {PIPER_MODEL: tr_TR-fettah-medium}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt piper-tts faster-whisper && python -m piper.download_voices "$PIPER_MODEL"
+      - env: {BOLUMLER: "${{ inputs.bolumler }}"}
+        run: python toplu.py $BOLUMLER
+      - name: videolar dalına yaz
+        run: |
+          cp -r videolar /tmp/v && rm -rf videolar
+          git fetch -q origin videolar && git checkout -q -f -B videolar FETCH_HEAD
+          mkdir -p videolar && cp /tmp/v/* videolar/
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add -f videolar && git commit -qm "Seslendirilmiş videolar" && git push -q origin videolar
