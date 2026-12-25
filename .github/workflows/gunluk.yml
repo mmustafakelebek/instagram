@@ -1,0 +1,47 @@
+name: Günlük Reels
+on:
+  schedule:
+    - cron: "47 15 * * *"      # UTC; Türkiye saatiyle 18.47
+  workflow_dispatch:
+    inputs:
+      bolum: {description: "Bölüm id (boşsa sıradaki)", required: false, default: ""}
+      yayinla: {description: "Instagram'da yayınla", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: reels, cancel-in-progress: false}
+jobs:
+  reels:
+    # Zamanlı çalışma, YAYIN_ACIK değişkeni "true" yapılana kadar hiçbir şey paylaşmaz
+    if: github.event_name == 'workflow_dispatch' || vars.YAYIN_ACIK == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PIPER_MODEL: ${{ vars.PIPER_MODEL }}      # ör. tr_TR-dfki-medium; boşsa yalnızca müzik
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - if: env.PIPER_MODEL != ''
+        continue-on-error: true
+        run: pip install -q piper-tts && python -m piper.download_voices "$PIPER_MODEL"
+      - name: Üret ve (açıksa) yayınla
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          BOLUM: ${{ inputs.bolum }}
+          YAYINLA: ${{ github.event_name == 'schedule' || inputs.yayinla }}
+        run: |
+          set -- ; [ -n "$BOLUM" ] && set -- "$@" --bolum "$BOLUM"
+          [ "$YAYINLA" = "true" ] && set -- "$@" --yayinla
+          python yayinla.py "$@"
+      - name: Durumu kaydet
+        if: always()
+        run: |
+          git add durum.json
+          git diff --cached --quiet && exit 0
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git commit -m "Yayın kaydı" && git pull --rebase -q && git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: video, path: "cikti/*", if-no-files-found: ignore, retention-days: 14}

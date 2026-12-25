@@ -1,0 +1,298 @@
+"""Elle çizilmiş (kodla) katmanlı arka planlar. Her sahne: gökyüzü + hareketli katmanlar."""
+import math, random
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+W, H, P = 1080, 1920, 80          # P: kaydırma payı
+S = 2                             # kenar yumuşatma
+AW = W + 2 * P
+PALET = {  # üst, orta, ufuk, uzak, orta plan, ön plan, vurgu
+ "gece":   ("#070b1f", "#1a2148", "#7a3b52", "#2b2d57", "#171a3a", "#090b1c", "#ffc247"),
+ "safak":  ("#1c0f24", "#6b2338", "#f08a3c", "#7d3040", "#421a30", "#1a0b19", "#ffd166"),
+ "deniz":  ("#04202b", "#0c4654", "#d9a566", "#1c5a64", "#0c3a46", "#041b24", "#ffb84d"),
+ "bozkir": ("#241509", "#7a4420", "#eab464", "#8a5227", "#53300f", "#211205", "#ffd98a"),
+ "kizil":  ("#1d0508", "#6d0f18", "#e5533a", "#6a141c", "#3b0a11", "#170406", "#ffd166"),
+}
+def rgb(h): return tuple(int(h[i:i+2], 16) for i in (1, 3, 5))
+class Katman:
+    def __init__(s, img, hiz=0, sal=0, x0=0):
+        a = np.asarray(img); ys = np.where(a[..., 3].any(1))[0]
+        s.y0, s.y1 = (int(ys[0]), int(ys[-1]) + 1) if len(ys) else (0, 1)
+        a = a[s.y0:s.y1].astype(np.uint16)
+        s.renk = (a[..., :3] * a[..., 3:] // 255).astype(np.uint8)   # önceden çarpılmış
+        s.ters = np.repeat(255 - a[..., 3:].astype(np.uint8), 3, 2)
+        s.hiz, s.sal, s.x0 = hiz, sal, x0
+def tuval():
+    im = Image.new("RGBA", (AW * S, H * S), (0, 0, 0, 0)); return im, ImageDraw.Draw(im)
+def bitir(im): return im.resize((AW, H), Image.LANCZOS)
+def pg(d, pts, c): d.polygon([(x * S, y * S) for x, y in pts], fill=c)
+def rc(d, x0, y0, x1, y1, c): d.rectangle([x0 * S, y0 * S, x1 * S, y1 * S], fill=c)
+def el(d, x, y, rx, ry, c): d.ellipse([(x-rx)*S, (y-ry)*S, (x+rx)*S, (y+ry)*S], fill=c)
+def ln(d, pts, c, w): d.line([(x * S, y * S) for x, y in pts], fill=c, width=int(w * S), joint="curve")
+def karis(a, b, t): return tuple(int(x + (y - x) * t) for x, y in zip(a, b))
+
+def gok(p, tohum, gunes=True):
+    ust, orta, ufuk = (np.array(rgb(c), float) for c in p[:3])
+    y = np.linspace(0, 1, H)[:, None]
+    g = np.where(y < .45, ust + (orta - ust) * (y / .45), orta + (ufuk - orta) * np.clip((y - .45) / .27, 0, 1) ** 1.5)
+    rnd = np.random.default_rng(tohum)
+    a = np.repeat(g[:, None], AW, 1)
+    if gunes:
+        yy, xx = np.mgrid[0:H, 0:AW]; cx, cy = AW * rnd.uniform(.3, .7), 1240
+        r = np.hypot(xx - cx, yy - cy)
+        a += (np.exp(-(r / 330) ** 2) * .55)[..., None] * np.array([255, 190, 110])
+        disk = np.clip(150 - r, 0, 1)[..., None] * .9
+        a = a * (1 - disk) + np.array([255, 226, 170]) * disk
+    a += rnd.normal(0, 3.2, (H, AW, 1))
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+    for _ in range(120):
+        x, yy = rnd.integers(0, AW), int(rnd.integers(0, 900)); r = rnd.choice([1, 1, 2])
+        d.ellipse([x-r, yy-r, x+r, yy+r], fill=karis(im.getpixel((int(x), yy)), (255, 240, 215), .55 * (1 - yy / 950)))
+    return np.asarray(im)
+def tepe(d, taban, gen, c, t):
+    r = random.Random(t); f = [(r.uniform(.002, .008), r.uniform(0, 6), r.uniform(.4, 1)) for _ in range(4)]
+    pts = [(x, taban - gen * sum(a * math.sin(x * w + q) for w, q, a in f) / 2) for x in range(0, AW + 9, 8)]
+    pg(d, pts + [(AW, H), (0, H)], c); return pts
+def su(d, y, c, acik, t):
+    rc(d, 0, y, AW, H, c); r = random.Random(t)
+    for _ in range(130):
+        yy = y + 8 + (H - y) * r.random() ** 1.6; u = 20 + (yy - y) * .28; x = r.uniform(0, AW)
+        ln(d, [(x, yy), (x + u, yy)], karis(c, acik, r.uniform(.12, .5)), 2 + (yy - y) / 180)
+
+def kadirga(d, x, y, k, c, yelken):
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    for i in range(12): ln(d, q((-105 + i * 17, 8), (-128 + i * 17, 46)), c, 3.2 * k)
+    pg(d, q((-175, -42), (-150, 2), (-120, 28), (110, 28), (150, 4), (235, -14), (150, -14), (-125, -14), (-150, -52)), c)
+    ln(d, q((-15, -10), (-15, -225)), c, 7 * k); ln(d, q((-125, -95), (95, -262)), c, 6 * k)
+    pg(d, q((-122, -92), (92, -258), (62, -120), (50, -42), (-30, -62)), yelken)
+    pg(d, q((-15, -225), (-15, -252), (-62, -240)), "#c8202f")
+def zirhli(d, x, y, k, c):
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    pg(d, q((-290, -36), (-265, 30), (262, 30), (300, -40), (190, -34), (-200, -34)), c)
+    pg(d, q((-110, -34), (-100, -86), (95, -86), (110, -34)), c)
+    for u in (-45, 25): pg(d, q((u - 18, -86), (u - 16, -170), (u + 16, -170), (u + 18, -86)), c)
+    for u in (-78, 72): ln(d, q((u, -80), (u, -250)), c, 7 * k); pg(d, q((u-17, -190), (u-13, -168), (u+13, -168), (u+17, -190)), c)
+    for u, s in ((-165, -1), (165, 1)):
+        pg(d, q((u - 34, -34), (u - 26, -66), (u + 26, -66), (u + 34, -34)), c); ln(d, q((u, -54), (u + s * 98, -72)), c, 9 * k)
+def duman(x, y, n, c, t):
+    im = Image.new("RGBA", (AW, H), (0,)*4); d = ImageDraw.Draw(im); r = random.Random(t)
+    for i in range(n):
+        u = i / n; R = 22 + 100 * u; cx = x - 330 * u + r.uniform(-25, 25); cy = y - 210 * u ** .8 + r.uniform(-18, 18)
+        d.ellipse([cx-R, cy-R*.7, cx+R, cy+R*.7], fill=c + (int(150 * (1 - u)),))
+    return im.filter(ImageFilter.GaussianBlur(13))
+def sur(d, y, c, acik, isik, t):
+    r = random.Random(t)
+    def mazgal(x0, x1, yy, w):
+        x = x0
+        while x < x1 - 2: rc(d, x, yy - w * .9, min(x + w * .6, x1), yy + 1, c); x += w
+    rc(d, 0, y, AW, H, c); mazgal(0, AW, y, 38)
+    for i, x in enumerate(range(-40, AW, 262)):
+        h = 215 if i % 2 else 175; rc(d, x, y - h, x + 128, H, c); rc(d, x - 9, y - h, x + 137, y - h + 24, c); mazgal(x - 9, x + 137, y - h, 34)
+        rc(d, x + 118, y - h + 24, x + 128, H, karis(rgb(c), rgb(acik), .55))
+        for yy in (y - h + 80, y - h + 190):
+            pg(d, [(x+54, yy+44), (x+54, yy+12), (x+64, yy), (x+74, yy+12), (x+74, yy+44)], isik)
+    for _ in range(170):
+        x, yy, u = r.uniform(0, AW), y + 25 + r.randrange(0, 16) * 34, r.uniform(20, 60)
+        ln(d, [(x, yy), (x + u, yy)], karis(rgb(c), rgb(acik), .32), 2.5)
+def minare(d, x, y, h, c, w=22):
+    rc(d, x-w/2, y-h, x+w/2, y, c); pg(d, [(x-w*.62, y-h), (x, y-h-w*4.2), (x+w*.62, y-h)], c)
+    for f in (.62, .8, .94): rc(d, x-w*.95, y-h*f-7, x+w*.95, y-h*f+7, c)
+def kubbe(d, x, y, r, c, basik=.86):
+    d.pieslice([(x-r)*S, (y-r*basik)*S, (x+r)*S, (y+r*basik)*S], 180, 360, fill=c)
+    ln(d, [(x, y - r * basik), (x, y - r * basik - r * .22)], c, max(3, r * .03)); el(d, x, y-r*basik-r*.25, r*.035, r*.05, c)
+def cami(d, x, y, k, c, acik, isik):
+    for u, h in ((-330, 610), (330, 610), (-235, 520), (235, 520)): minare(d, x + u*k, y, h * k, c, 24 * k)
+    rc(d, x-270*k, y-150*k, x+270*k, y, c); rc(d, x-205*k, y-225*k, x+205*k, y-140*k, c)
+    for u in (-150, 150): kubbe(d, x + u*k, y - 222*k, 78*k, c)
+    for u in (-228, 228): kubbe(d, x + u*k, y - 148*k, 46*k, c)
+    rc(d, x-172*k, y-290*k, x+172*k, y-215*k, c); kubbe(d, x, y - 286*k, 176*k, c)
+    for i in range(9): u = -144 + i * 36; rc(d, x+(u-7)*k, y-276*k, x+(u+7)*k, y-244*k, isik)
+    for j, n in ((-128, 11), (-62, 11)):
+        for i in range(n):
+            u = -230 + i * 46; pg(d, [(x+(u-9)*k, y+(j+36)*k), (x+(u-9)*k, y+(j+10)*k), (x+u*k, y+j*k), (x+(u+9)*k, y+(j+10)*k), (x+(u+9)*k, y+(j+36)*k)], isik)
+def cadir(d, x, y, k, c, acik):
+    pg(d, [(x-120*k, y), (x-112*k, y-85*k), (x-28*k, y-158*k), (x+28*k, y-158*k), (x+112*k, y-85*k), (x+120*k, y)], c)
+    pg(d, [(x-24*k, y), (x-24*k, y-72*k), (x+24*k, y-72*k), (x+24*k, y)], acik)
+    ln(d, [(x-113*k, y-84*k), (x+113*k, y-84*k)], acik, 5*k)
+def ordu(d, y, c, bayrak, t):
+    r = random.Random(t)
+    for x in range(-10, AW + 20, 27):
+        yy = y + r.uniform(-14, 14); h = r.uniform(170, 260)
+        ln(d, [(x + 9, yy + 40), (x + 9 + r.uniform(-7, 7), yy - h)], c, 4); pg(d, [(x+2, yy-h+4), (x+9, yy-h-34), (x+16, yy-h+4)], c)
+        el(d, x, yy, 15, 18, c); pg(d, [(x-15, yy-4), (x, yy-34), (x+15, yy-4)], c); el(d, x, yy + 52, 26, 40, c)
+        if r.random() < .16: pg(d, [(x+9, yy-h+16), (x+92, yy-h+36), (x+9, yy-h+70)], bayrak)
+    rc(d, 0, y + 45, AW, H, c)
+def bayrak(d, x, y, w, direk):
+    h = w * 2 / 3; ln(d, [(x, y - 12), (x, y + direk)], "#e9dcc0", 7); rc(d, x, y, x + w, y + h, "#e30a17")
+    cx, cy = x + w * .33, y + h / 2; el(d, cx, cy, h*.25, h*.25, "white"); el(d, cx+h*.0625, cy, h*.2, h*.2, "#e30a17")
+    sx, r = x + w * .33 + h * .335, h * .125
+    pg(d, [(sx + (r if i % 2 == 0 else r*.382) * math.cos(math.pi + i*math.pi/5), cy + (r if i % 2 == 0 else r*.382) * math.sin(math.pi + i*math.pi/5)) for i in range(10)], "white")
+
+def _k(p, i): return p[3 + i]
+def s_surlar(p, t):
+    a, d = tuval(); tepe(d, 1330, 60, _k(p, 0), t); cami_y = 0
+    b, e = tuval(); sur(e, 1480, _k(p, 1), p[2], p[6], t)
+    c, f = tuval(); ordu(f, 1690, _k(p, 2), "#c8202f", t)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 11), Katman(bitir(c), 24)]
+def s_gemiler(p, t):
+    a, d = tuval(); tepe(d, 1290, 90, _k(p, 0), t)
+    b, e = tuval(); su(e, 1400, rgb(_k(p, 1)), rgb(p[2]), t)
+    c, f = tuval(); [kadirga(f, x, y, k, _k(p, 2), "#ead9b5") for x, y, k in ((300, 1450, .62), (960, 1470, .7), (640, 1590, 1.35))]
+    g, h = tuval(); su(h, 1690, rgb(_k(p, 2)), rgb(p[2]), t + 1)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 8), Katman(bitir(c), 20, 9), Katman(bitir(g), 28, 6)]
+def s_karadan(p, t):
+    a, d = tuval(); tepe(d, 1300, 80, _k(p, 0), t)
+    b, e = tuval(); yol = lambda x: 1660 - x * .22
+    pg(e, [(0, yol(0)), (AW, yol(AW)), (AW, H), (0, H)], _k(p, 1))
+    for x in range(-20, AW, 62): ln(e, [(x, yol(x) + 6), (x + 40, yol(x) + 62)], karis(rgb(_k(p, 1)), rgb(p[2]), .5), 11)
+    c, f = tuval()
+    for x, k in ((230, .8), (650, 1.02), (1090, .8)): kadirga(f, x, yol(x) - 26*k, k, _k(p, 2), "#ead9b5")
+    c = c.rotate(0)
+    g, h = tuval(); ordu(h, 1840, _k(p, 2), "#c8202f", t)
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9), Katman(bitir(c), 26, 3), Katman(bitir(g), 14)]
+def s_zirhli(p, t):
+    a, d = tuval(); tepe(d, 1310, 70, _k(p, 0), t)
+    b, e = tuval(); su(e, 1420, rgb(_k(p, 1)), rgb(p[2]), t)
+    c, f = tuval(); zirhli(f, 330, 1440, .72, _k(p, 2)); zirhli(f, 790, 1560, 1.15, _k(p, 2))
+    sm = duman(760, 1350, 26, karis(rgb(_k(p, 2)), rgb(p[1]), .4), t)
+    g, h = tuval(); su(h, 1640, rgb(_k(p, 2)), rgb(p[2]), t + 1)
+    for x in (180, 520, 900, 1130):
+        el(h, x, 1725, 34, 34, "#05090c"); [ln(h, [(x + 32*math.cos(q), 1725 + 32*math.sin(q)), (x + 46*math.cos(q), 1725 + 46*math.sin(q))], "#05090c", 9) for q in np.arange(0, 6.3, .785)]
+        el(h, x - 11, 1713, 7, 7, p[6])
+    return [Katman(bitir(a), 4), Katman(bitir(b), 7), Katman(sm, 15), Katman(bitir(c), 15, 5), Katman(bitir(g), 27, 8)]
+def s_cami(p, t):
+    a, d = tuval(); tepe(d, 1420, 50, _k(p, 0), t)
+    b, e = tuval(); cami(e, AW / 2, 1640, 1.12, _k(p, 1), p[2], p[6]); rc(e, 0, 1638, AW, H, _k(p, 1))
+    c, f = tuval(); r = random.Random(t)
+    for x in range(-20, AW, 74): h = r.uniform(70, 190); rc(f, x, 1800-h, x+80, H, _k(p, 2)); pg(f, [(x-6, 1800-h), (x+40, 1770-h), (x+86, 1800-h)], _k(p, 2)); rc(f, x+30, 1826-h, x+44, 1850-h, p[6])
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9), Katman(bitir(c), 24)]
+def s_bozkir(p, t):
+    a, d = tuval(); tepe(d, 1330, 110, _k(p, 0), t)
+    b, e = tuval(); tepe(e, 1520, 40, _k(p, 1), t + 1); [cadir(e, x, y, k, _k(p, 2), p[6]) for x, y, k in ((250, 1540, .8), (560, 1570, 1.1), (960, 1540, .85))]
+    c, f = tuval(); tepe(f, 1720, 40, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(c), 26)]
+def s_ordu(p, t):
+    a, d = tuval(); tepe(d, 1320, 130, _k(p, 0), t)
+    b, e = tuval(); ordu(e, 1500, _k(p, 1), "#c8202f", t)
+    c, f = tuval(); ordu(f, 1690, _k(p, 2), "#c8202f", t + 1)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 14), Katman(bitir(c), 30)]
+def s_yazit(p, t):
+    a, d = tuval(); tepe(d, 1400, 100, _k(p, 0), t)
+    b, e = tuval(); x = AW / 2; tas = karis(rgb(_k(p, 1)), rgb(p[2]), .3); r = random.Random(t)
+    pg(e, [(x-165, 1720), (x-148, 1140), (x-95, 1062), (x+95, 1062), (x+148, 1140), (x+165, 1720)], tas)
+    pg(e, [(x+165, 1720), (x+148, 1140), (x+95, 1062), (x+128, 1070), (x+184, 1150), (x+205, 1720)], _k(p, 2))
+    for sx in range(-112, 113, 45):
+        for yy in range(1180, 1670, 48):
+            m = r.choice([[(0,0),(0,30)], [(0,0),(14,12),(0,30)], [(-9,30),(0,0),(9,30)], [(0,30),(0,0),(12,8)], [(-8,0),(8,30)], [(-9,4),(0,16),(9,4)]])
+            ln(e, [(x+sx+u, yy+v) for u, v in m], _k(p, 2), 5)
+    c, f = tuval(); tepe(f, 1715, 30, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 10), Katman(bitir(c), 24)]
+def s_harita(p, t):
+    b, e = tuval(); r = random.Random(t); x0, y0, x1, y1 = 130, 1070, AW - 130, 1800
+    kagit, mur = (226, 196, 142), (92, 52, 28)
+    kenar = [(x, y0 + r.uniform(-9, 9)) for x in range(x0, x1, 26)] + [(x1 + r.uniform(-9, 9), y) for y in range(y0, y1, 26)] + [(x, y1 + r.uniform(-9, 9)) for x in range(x1, x0, -26)] + [(x0 + r.uniform(-9, 9), y) for y in range(y1, y0, -26)]
+    pg(e, [(x+16, y+20) for x, y in kenar], _k(p, 2)); pg(e, kenar, kagit)
+    cx, cy = AW / 2 + 10, 1450
+    m = Image.new("RGBA", b.size, (0,)*4); md = ImageDraw.Draw(m)
+    for i in range(32): q = i * math.pi / 16; ln(md, [(cx, cy), (cx + 900*math.cos(q), cy + 900*math.sin(q))], mur + (120,), 1.6)
+    def kiyi(bx, yon, t2):
+        rr = random.Random(t2); pts = [(bx + 70*math.sin(y*.008+t2) + 34*math.sin(y*.021) + rr.uniform(-8, 8), y) for y in range(y0, y1 + 1, 14)]
+        u = x0 if yon < 0 else x1; pg(md, pts + [(u, y1), (u, y0)], (178, 128, 72, 255)); ln(md, pts, mur + (255,), 5)
+    kiyi(340, -1, 1); kiyi(900, 1, 4)
+    mask = Image.new("L", b.size, 0); ImageDraw.Draw(mask).polygon([(x*S, y*S) for x, y in kenar], fill=255)
+    b.paste(Image.alpha_composite(b, m), (0, 0), mask); e = ImageDraw.Draw(b)
+    for i in range(16):
+        q = i * math.pi / 8; R = 88 if i % 4 == 0 else 58 if i % 2 == 0 else 36
+        pg(e, [(cx + R*math.sin(q), cy - R*math.cos(q)), (cx + 13*math.sin(q+.7), cy - 13*math.cos(q+.7)), (cx, cy), (cx + 13*math.sin(q-.7), cy - 13*math.cos(q-.7))], "#a3261f" if i % 4 == 0 else mur)
+    kadirga(e, 610, 1240, .38, mur, "#a3261f"); kadirga(e, 690, 1700, .42, mur, "#a3261f")
+    return [Katman(bitir(b), 9, 5)]
+def s_tablet(p, t):
+    b, e = tuval(); r = random.Random(t); x = AW / 2; kil, koyu = (176, 112, 66), (84, 44, 22)
+    e.rounded_rectangle([(x-268)*S, 1092*S, (x+292)*S, 1822*S], 95*S, fill=_k(p, 2)); e.rounded_rectangle([(x-285)*S, 1070*S, (x+275)*S, 1800*S], 95*S, fill=kil)
+    for yy in range(1140, 1750, 58):
+        ln(e, [(x-240, yy+44), (x+230, yy+44)], karis(kil, koyu, .35), 2.5); u = x - 232
+        while u < x + 205:
+            if r.random() < .6: pg(e, [(u, yy), (u+17, yy), (u+8, yy+13)], koyu); ln(e, [(u+8, yy+8), (u+8, yy+36)], koyu, 4)
+            else: pg(e, [(u, yy+8), (u, yy+26), (u+13, yy+17)], koyu); ln(e, [(u+8, yy+17), (u+30, yy+17)], koyu, 4)
+            u += r.choice([23, 34, 40])
+    return [Katman(bitir(b), 9, 5)]
+def s_sutunlar(p, t):
+    a, d = tuval(); tepe(d, 1390, 70, _k(p, 0), t)
+    b, e = tuval()
+    def T(x, y, k, c, ac):
+        pg(e, [(x-48*k, y), (x-44*k, y-330*k), (x+44*k, y-330*k), (x+48*k, y)], c); pg(e, [(x-112*k, y-318*k), (x-120*k, y-425*k), (x+116*k, y-432*k), (x+112*k, y-318*k)], c)
+        pg(e, [(x+30*k, y), (x+28*k, y-318*k), (x+44*k, y-318*k), (x+48*k, y)], ac)
+        ln(e, [(x-34*k, y-215*k), (x-4*k, y-165*k), (x+14*k, y-165*k)], ac, 7*k)
+    tepe(e, 1560, 20, _k(p, 1), t + 1)
+    for x, y, k in ((190, 1590, .62), (1050, 1590, .62), (370, 1570, .55), (870, 1570, .55)): T(x, y, k, _k(p, 1), karis(rgb(_k(p, 1)), rgb(p[2]), .35))
+    for x in (425, 815): T(x, 1740, 1.25, karis(rgb(_k(p, 2)), rgb(p[2]), .12), karis(rgb(_k(p, 2)), rgb(p[2]), .5))
+    c, f = tuval(); tepe(f, 1735, 25, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 11), Katman(bitir(c), 24)]
+def s_meclis(p, t):
+    a, d = tuval(); tepe(d, 1360, 80, _k(p, 0), t)
+    b, e = tuval(); c1 = _k(p, 1); ac = karis(rgb(c1), rgb(p[2]), .4); x = AW / 2
+    rc(e, x-430, 1400, x+430, 1720, c1); pg(e, [(x-465, 1404), (x-390, 1320), (x+390, 1320), (x+465, 1404)], _k(p, 2))
+    rc(e, x-135, 1350, x+135, 1720, c1); pg(e, [(x-165, 1354), (x, 1262), (x+165, 1354)], _k(p, 2))
+    for j in (1440, 1580):
+        for u in (-375, -295, -215, 215, 295, 375): pg(e, [(x+u-22, j+88), (x+u-22, j+20), (x+u, j), (x+u+22, j+20), (x+u+22, j+88)], p[6])
+    for u in (-80, 0, 80): pg(e, [(x+u-24, 1500), (x+u-24, 1416), (x+u, 1392), (x+u+24, 1416), (x+u+24, 1500)], p[6])
+    pg(e, [(x-50, 1720), (x-50, 1590), (x, 1545), (x+50, 1590), (x+50, 1720)], p[6]); rc(e, x-430, 1532, x+430, 1540, ac)
+    bayrak(e, x, 1085, 210, 180)
+    c, f = tuval(); r = random.Random(t); rc(f, 0, 1800, AW, H, _k(p, 2)); rc(f, 0, 1715, AW, 1802, _k(p, 2))
+    for q in range(-10, AW, 40): yy = 1740 + r.uniform(-26, 26); el(f, q, yy, 18, 21, _k(p, 2)); el(f, q, yy+60, 32, 46, _k(p, 2))
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9), Katman(bitir(c), 24)]
+def s_galata(p, t):
+    a, d = tuval(); tepe(d, 1420, 60, _k(p, 0), t); [minare(d, x, 1430, 210, _k(p, 0), 13) for x in (820, 980)]; kubbe(d, 900, 1430, 95, _k(p, 0))
+    b, e = tuval(); su(e, 1560, rgb(_k(p, 1)), rgb(p[2]), t)
+    c, f = tuval(); k = _k(p, 2); x = 330
+    rc(f, x-92, 1240, x+92, H, k); rc(f, x-108, 1232, x+108, 1258, k); rc(f, x-76, 1165, x+76, 1236, k); pg(f, [(x-98, 1168), (x, 985), (x+98, 1168)], k)
+    for yy in (1186, 1330, 1450, 1570): [pg(f, [(x+u-11, yy+42), (x+u-11, yy+10), (x+u, yy), (x+u+11, yy+10), (x+u+11, yy+42)], p[6]) for u in (-48, 0, 48)]
+    r = random.Random(t)
+    for q in range(-20, AW, 88): h = r.uniform(30, 150); rc(f, q, 1800-h, q+92, H, k); pg(f, [(q-6, 1800-h), (q+46, 1768-h), (q+98, 1800-h)], k)
+    g, h = tuval(); x, y = 760, 1190; kc = "#ead9b5"
+    pg(h, [(x, y), (x-70, y-62), (x-215, y-66), (x-165, y-22), (x-120, y-26), (x-88, y+8), (x-50, y+2), (x-10, y+30)], kc)
+    pg(h, [(x, y), (x+70, y-62), (x+215, y-66), (x+165, y-22), (x+120, y-26), (x+88, y+8), (x+50, y+2), (x+10, y+30)], kc)
+    el(h, x, y-20, 15, 17, k); pg(h, [(x-15, y-4), (x+15, y-4), (x+9, y+62), (x+15, y+112), (x+3, y+112), (x, y+70), (x-3, y+112), (x-15, y+112), (x-9, y+62)], k)
+    return [Katman(bitir(a), 4), Katman(bitir(b), 7), Katman(bitir(c), 20), Katman(bitir(g), -34, 22)]
+def s_harfler(p, t):
+    r = random.Random(t); harf = list("ĞÜŞİÖÇIAZKE"); r.shuffle(harf); cik = []; f = ImageFont.truetype("fontlar/Anton-Regular.ttf", 270)
+    for kat in (0, 1):
+        im = Image.new("RGBA", (AW, H), (0,)*4); d = ImageDraw.Draw(im); renk = "#fff0d2" if kat else _k(p, 1)
+        for i in range(9):
+            if i % 2 == kat: continue
+            d.text((250 + i % 3 * 370 + r.uniform(-30, 30), 1200 + i // 3 * 285), harf[i], font=f, fill=renk, anchor="mm")
+        cik.append(Katman(im, 14 if kat else -8, 14 if kat else 8))
+    return cik
+def s_kasaba(p, t):
+    a, d = tuval(); c = _k(p, 0); r = random.Random(t)
+    pg(d, [(0, 1480), (200, 1430), (420, 1290), (560, 1235), (800, 1235), (930, 1300), (1100, 1420), (AW, 1450), (AW, H), (0, H)], c)
+    for x, w, h in ((520, 70, 95), (640, 60, 75), (760, 76, 105)):          # kale
+        rc(d, x, 1240 - h, x + w, 1300, c); [rc(d, x + i, 1228 - h, x + i + 11, 1242 - h, c) for i in range(0, w - 8, 20)]
+    rc(d, 540, 1200, 800, 1300, c); [rc(d, i, 1188, i + 13, 1202, c) for i in range(545, 795, 24)]
+    b, e = tuval(); g, h = tuval()
+    def evler(q, y0, boy, k, n):
+        for x in range(-30, AW, n):
+            z = r.uniform(.6, 1.1) * boy; y = y0 - 70 * math.exp(-((x - 640) / 360) ** 2); rc(q, x, y - z, x + n * .9, H, k); pg(q, [(x - 10, y - z), (x + n * .2, y - z - 34), (x + n * .7, y - z - 34), (x + n * .9 + 10, y - z)], k)
+            for u in (.2, .52): rc(q, x + n * u, y - z + 26, x + n * u + 17, y - z + 54, p[6]) if r.random() < .7 else None
+    evler(e, 1590, 110, _k(p, 1), 104); minare(e, 300, 1540, 210, _k(p, 1), 14); evler(h, 1800, 150, _k(p, 2), 150)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(g), 25)]
+def s_cephe(p, t):
+    a, d = tuval(); tepe(d, 1310, 150, _k(p, 0), t)
+    b, e = tuval(); k = _k(p, 1); tepe(e, 1520, 40, k, t + 1)
+    for x in (260, 880):                                                      # sahra topu
+        ln(e, [(x - 10, 1478), (x + 150, 1412)], _k(p, 2), 17); pg(e, [(x + 6, 1420), (x + 26, 1412), (x + 46, 1500), (x + 24, 1506)], _k(p, 2)); ln(e, [(x, 1482), (x - 125, 1535)], _k(p, 2), 11)
+        el(e, x + 14, 1492, 46, 46, _k(p, 2)); el(e, x + 14, 1492, 33, 33, k); [ln(e, [(x+14-40*math.cos(q), 1492-40*math.sin(q)), (x+14+40*math.cos(q), 1492+40*math.sin(q))], _k(p, 2), 5) for q in (0, .785, 1.57, 2.356)]
+    c, f = tuval(); k = _k(p, 2); r = random.Random(t)
+    for x in range(10, AW + 40, 74):                                          # kalpaklı, süngülü piyade
+        y = 1668 + r.uniform(-16, 16); el(f, x, y, 18, 22, k); pg(f, [(x-21, y-8), (x-17, y-40), (x+17, y-40), (x+21, y-8)], k); el(f, x, y + 78, 36, 60, k)
+        ln(f, [(x + 28, y + 80), (x + 42, y - 62)], k, 9); ln(f, [(x + 42, y - 62), (x + 48, y - 122)], p[6], 3.5)
+    rc(f, 0, 1750, AW, H, k); bayrak(f, 620, 1405, 150, 330)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(c), 26)]
+def s_sandik(p, t):
+    b, e = tuval(); x = AW / 2; c = karis(rgb(_k(p, 0)), rgb(p[2]), .25)
+    rc(e, 0, 1770, AW, H, _k(p, 2)); pg(e, [(x-240, 1330), (x+240, 1330), (x+240, 1775), (x-240, 1775)], c); pg(e, [(x+240, 1330), (x+310, 1290), (x+310, 1735), (x+240, 1775)], _k(p, 1))
+    pg(e, [(x-240, 1330), (x-170, 1290), (x+310, 1290), (x+240, 1330)], karis(c, (255, 255, 255), .2)); rc(e, x-85, 1303, x+155, 1317, _k(p, 2))
+    f = ImageFont.truetype("fontlar/Anton-Regular.ttf", 130 * S); e.text((x*S, 1550*S), "OY", font=f, fill=p[6], anchor="mm")
+    g, h = tuval(); pg(h, [(x-60, 1090), (x+130, 1090), (x+130, 1308), (x-60, 1308)], "#f4e8cf"); [rc(h, x-32, yy, x+102, yy+9, "#b59b74") for yy in (1130, 1165, 1200)]
+    return [Katman(bitir(b), 8), Katman(bitir(g), 8, 13)]
+SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
+GUNESSIZ = {"harita", "tablet", "harfler", "sandik"}
