@@ -6,7 +6,7 @@ GRAPH = os.environ.get("GRAPH_URL", "https://graph.facebook.com"); SURUM = os.en
 DURUM = "durum.json"
 def oku(yol, yok=None): return json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else yok
 def bugun(): return dt.datetime.now(ZoneInfo("Europe/Istanbul")).date()
-def metin(b): return b["aciklama"] + "\n\n" + b["etiketler"]
+def metin(b): return b["aciklama"] + "\n\nSeslendirme: yapay zekâ\n\n" + b["etiketler"]
 def kontrol(bs):
     from sahneler import SAHNE, PALET
     h = []; ids = [b["id"] for b in bs]

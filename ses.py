@@ -1,5 +1,5 @@
-"""Telifsiz müzik (sentezlenir) + isteğe bağlı Türkçe seslendirme (Piper)."""
-import os, subprocess, sys, wave
+"""Telifsiz müzik (sentezlenir) + isteğe bağlı Türkçe seslendirme."""
+import os, wave
 import numpy as np
 from scipy.signal import lfilter, butter, sosfilt, resample_poly
 SR = 44100
@@ -31,16 +31,20 @@ def muzik(sureler, tohum=0):
     for s in sureler: ekle(m, davul(1.3), z, .6); z += s
     ekle(m, tel(kok * 4, 1.8), top - 1.3, .3)
     m *= np.clip(t / .03, 0, 1) * np.clip((top - t) / .6, 0, 1); return m
+_ema = None
 def seslendir(metin, yol):
-    """PIPER_MODEL tanımlıysa metni okur; sorun olursa None döner ve video müzikle devam eder."""
-    model = os.environ.get("PIPER_MODEL")
-    if not model: return None
-    try:
-        subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", yol, "--", metin], check=True, timeout=120)
-        with wave.open(yol) as w: fs = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
-        return resample_poly(x, SR, fs) if fs != SR else x
-    except Exception as h:
-        print("::warning::Seslendirme yapılamadı, müzikle devam:", h); return None
+    """SES=ema ise metni EMA Lightning (Apache-2.0, sentetik ses) ile okur; değilse None döner."""
+    global _ema
+    if os.environ.get("SES") != "ema": return None
+    if _ema is None:
+        from ema_lightning import EMA
+        _ema = EMA()
+    k = _ema.say(metin, seed=7, speed=1.0); x = np.asarray(k.audio, float).ravel()
+    x = resample_poly(x, 147, 160) if k.sample_rate == 48000 else resample_poly(x, SR, k.sample_rate)
+    v = np.where(np.abs(x) > .012 * np.abs(x).max())[0]; x = x[max(0, v[0] - 1500): v[-1] + 3000]   # baş/son sessizliği kırp
+    n = 400; x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+    with wave.open(yol, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x / np.abs(x).max() * 29000).astype(np.int16).tobytes())
+    return x
 def karistir(sureler, okumalar, yol, tohum):
     m = muzik(sureler, tohum); s = np.zeros(len(m)); z = 0
     for sure, o in zip(sureler, okumalar):
