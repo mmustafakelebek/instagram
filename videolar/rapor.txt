@@ -1,7 +1,88 @@
-1.00 fetih-1453/0 2.4sn | Gemiler denizden geçemedi. Karadan geçti. | Gemiler denizden geçemedi. Karadan geçti.
-0.81 fetih-1453/1 2.9sn | İkinci Mehmed o sırada yalnızca yirmi bir yaşındaydı. | 2. Mehmet o sırada yalnızca 21 yaşındaydı.
-0.99 fetih-1453/2 2.4sn | Haliç'in ağzı dev bir zincirle kapatılmıştı. | Hal için ağzı dev bir zincirle kapatılmıştı.
-0.85 fetih-1453/3 4.0sn | Yirmi iki Nisan gecesi, yaklaşık yetmiş gemi kızaklarla tepeyi aştı. | 22 Nisan gecesi yaklaşık 70 gemi kızaklarla tepeyi açtı.
-0.95 fetih-1453/4 2.6sn | Sabah olduğunda Osmanlı donanması Haliç'teydi. | sabah olduğunda Osmanlı donanması halicdeydi
-0.76 fetih-1453/5 3.6sn | Elli üç gün süren kuşatma, yirmi dokuz Mayıs'ta fetihle bitti. | 53 gün süren kuşatma 29 mayıs da fethiyle bitti.
-1.00 fetih-1453/6 3.0sn | Sence fethin anahtarı neydi? Toplar mı, gemiler mi? | Sence Fethin anahtarı neydi? Toplar mı? Gemiler mi?
+1.00 kayma ort 0.11 en çok 0.19 | ankara-1919/0 2.2sn | Bir şehrin kaderi, bir günde değişti. | Bir şehrin kaderi, bir günde değişti. | bir şehrin kaderi bir günde değişti.
+0.79 kayma ort 0.07 en çok 0.18 | ankara-1919/1 4.5sn | Yıl bin dokuz yüz on dokuz. Mayısta Samsun, sonra Amasya, Erzurum ve Sivas. | Yıl 1919. Mayısta Samsun, sonra Amasya, Erzurum ve Sivas. | Yıl 1919, Mayıs da Samsun, sonra Amasya, Erzurum ve Sivas.
+0.89 kayma ort 0.17 en çok 0.23 | ankara-1919/2 2.8sn | Yirmi yedi Aralık'ta Mustafa Kemal Ankara'ya ulaştı. | 27 Aralık'ta Mustafa Kemal Ankara'ya ulaştı. | 27 Aralık'ta Mustafa Kemal Ankara'ya ulaştı.
+0.94 kayma ort 0.15 en çok 0.29 | ankara-1919/3 2.3sn | Dört ay sonra, Meclis burada açıldı. | 4 ay sonra, Meclis burada açıldı. | 4 ay sonra meclis burada açıldı
+0.79 kayma ort 0.10 en çok 0.14 | ankara-1919/4 4.0sn | Bin dokuz yüz yirmi üçte, bozkırın ortasındaki bu şehir başkent oldu. | 1923'te, bozkırın ortasındaki bu şehir başkent oldu. | 1923'de Boskır'ın ortasındaki bu şehir başkent oldu.
+0.96 kayma ort 0.11 en çok 0.20 | ankara-1919/5 2.1sn | Ankara'yı tek kelimeyle nasıl anlatırsın? | Ankara'yı tek kelimeyle nasıl anlatırsın? | Ankara'yı tek kelime ile nasıl anlatırsın?
+1.00 kayma ort 0.09 en çok 0.27 | nusret-1915/0 2.7sn | Dev bir donanmayı, küçücük bir gemi durdurdu. | Dev bir donanmayı, küçücük bir gemi durdurdu. | dev bir donanmayı küçücük bir gemi durdurdu
+0.87 kayma ort 0.08 en çok 0.10 | nusret-1915/1 3.4sn | Sekiz Mart şafağında Nusret, sessizce Erenköy Koyu'na girdi. | 8 Mart şafağında Nusret, sessizce Erenköy Koyu'na girdi. | 8 March çafağından usred, sessizce Erenköy koyuna girdi.
+0.81 kayma ort 0.18 en çok 0.37 | nusret-1915/2 2.6sn | Kıyıya paralel, tam yirmi altı mayın döktü. | Kıyıya paralel, tam 26 mayın döktü. | Kıyaparalel tam 26 Mayın döktü.
+0.98 kayma ort 0.11 en çok 0.18 | nusret-1915/3 3.6sn | On gün sonra donanma boğaza saldırdı. Mayınlardan haberi yoktu. | 10 gün sonra donanma boğaza saldırdı. Mayınlardan haberi yoktu. | 10 gün sonra donanma boğaza saldırdı. Mayınlardan haberi yoktu.
+0.95 kayma ort 0.12 en çok 0.16 | nusret-1915/4 1.4sn | Üç büyük zırhlı battı. | 3 büyük zırhlı battı. | 3 büyük zırhlı battı
+0.72 kayma ort 0.20 en çok 0.43 | nusret-1915/5 4.0sn | On sekiz Mart bin dokuz yüz on beş. Çanakkale denizden geçilemedi. | 18 Mart 1915. Çanakkale denizden geçilemedi. | 18 Mart 1915 Çanakkale Denizden Geçilemedi.
+1.00 kayma ort 0.05 en çok 0.13 | nusret-1915/6 1.9sn | Bu hikâyeyi bilmeyen birine gönder. | Bu hikâyeyi bilmeyen birine gönder. | Bu hikayeyi bilmeyen birine gönder.
+0.95 kayma ort 0.08 en çok 0.18 | orhun-yazitlari/0 2.2sn | Bu taşları yüzyıllarca kimse okuyamadı. | Bu taşları yüzyıllarca kimse okuyamadı. | Bu taşları 100 yıllarca kimse okuyamadı.
+0.83 kayma ort 0.08 en çok 0.19 | orhun-yazitlari/1 4.0sn | Yedi yüz otuz iki yılında Bilge Kağan, kardeşi Kül Tigin için diktirdi. | 732 yılında Bilge Kağan, kardeşi Kül Tigin için diktirdi. | 732 yılında bilge kaan, kardeşi kül tikin için diktirdi.
+0.96 kayma ort 0.11 en çok 0.30 | orhun-yazitlari/2 3.1sn | Üç yıl sonra, Bilge Kağan'ın taşı da yakınına dikildi. | 3 yıl sonra, Bilge Kağan'ın taşı da yakınına dikildi. | 3 yıl sonra bilge kağının taşı da yakınına dikildi.
+0.77 kayma ort 0.07 en çok 0.19 | orhun-yazitlari/3 3.8sn | Yazıyı bin sekiz yüz doksan üçte, Danimarkalı bir dilbilimci çözdü. | Yazıyı 1893'te, Danimarkalı bir dilbilimci çözdü. | Yazıyı 1893'de, dani markalı bir dil bilimci çözdü.
+1.00 kayma ort 0.06 en çok 0.21 | orhun-yazitlari/4 1.9sn | İlk çözdüğü kelime, Tengri'ydi. | İlk çözdüğü kelime, Tengri'ydi. | İlk çözdüğü kelime Tengriydi.
+1.00 kayma ort 0.07 en çok 0.23 | orhun-yazitlari/5 2.7sn | Sen taşa tek cümle yazacak olsan, ne yazardın? | Sen taşa tek cümle yazacak olsan, ne yazardın? | Sen taşa tek cümle yazacak olsan ne yazardın?
+1.00 kayma ort 0.09 en çok 0.16 | malazgirt-1071/0 2.5sn | Bir imparator, savaş meydanında esir düştü. | Bir imparator, savaş meydanında esir düştü. | Bir imparator savaş meydanında esir düştü.
+0.67 kayma ort 0.20 en çok 0.31 | malazgirt-1071/1 3.0sn | Yirmi altı Ağustos bin yetmiş bir. Günlerden cuma. | 26 Ağustos 1071. Günlerden cuma. | 26 Ağustos 1771 Günlerden Cuma
+0.95 kayma ort 0.08 en çok 0.16 | malazgirt-1071/2 3.7sn | Bir yanda Alp Arslan, karşısında Bizans imparatoru Romanos Diyojen. | Bir yanda Alp Arslan, karşısında Bizans imparatoru Romanos Diyojen. | Bir yanda Alp Arslan karşısında Bizans İmparatoru Romanos diyeceğin.
+0.98 kayma ort 0.05 en çok 0.09 | malazgirt-1071/3 3.2sn | Gün batarken Bizans ordusu dağıldı, imparator yakalandı. | Gün batarken Bizans ordusu dağıldı, imparator yakalandı. | Güm batarken Bizans ordusu dağıldı, imparator yakalandı.
+1.00 kayma ort 0.05 en çok 0.12 | malazgirt-1071/4 2.6sn | Ama sultan onu öldürmedi. Serbest bıraktı. | Ama sultan onu öldürmedi. Serbest bıraktı. | Ama Sultan onu öldürmedi. Serbest bıraktı.
+0.98 kayma ort 0.08 en çok 0.14 | malazgirt-1071/5 2.6sn | Bu zaferle Anadolu'nun kapıları Türklere açıldı. | Bu zaferle Anadolu'nun kapıları Türklere açıldı. | Bu zaferle Anadolu'nun kapıları Türkleri açıldı.
+1.00 kayma ort 0.03 en çok 0.06 | malazgirt-1071/6 1.4sn | Sen olsan bırakır mıydın? | Sen olsan bırakır mıydın? | Sen olsan bırakır mıydın?
+0.93 kayma ort 0.11 en çok 0.34 | piri-reis-1513/0 3.4sn | Dört yüz yıllık kayıp bir harita, Topkapı Sarayı'nda bulundu. | 400 yıllık kayıp bir harita, Topkapı Sarayı'nda bulundu. | 400 yıllık kayıp bir harita topkapı sarayında bulundu.
+0.76 kayma ort 0.11 en çok 0.15 | piri-reis-1513/1 3.5sn | Piri Reis onu bin beş yüz on üçte, Gelibolu'da çizmişti. | Piri Reis onu 1513'te, Gelibolu'da çizmişti. | Firi Reis 10'u 1513'te Gelibolu'da çizmişti.
+1.00 kayma ort 0.03 en çok 0.07 | piri-reis-1513/2 2.1sn | Hem de kâğıda değil, ceylan derisine. | Hem de kâğıda değil, ceylan derisine. | Hem de kağıda değil, Ceylan derisine.
+1.00 kayma ort 0.08 en çok 0.19 | piri-reis-1513/3 2.5sn | Bir yanda Afrika, öbür yanda Güney Amerika. | Bir yanda Afrika, öbür yanda Güney Amerika. | Bir yanda Afrika, öbür yanda Güney Amerika.
+1.00 kayma ort 0.10 en çok 0.27 | piri-reis-1513/4 3.4sn | Kendi notuna göre, kaynaklarından biri Kolomb'un haritasıydı. | Kendi notuna göre, kaynaklarından biri Kolomb'un haritasıydı. | Kendi notuna göre kaynaklarından biri kolombun haritasıydı.
+1.00 kayma ort 0.06 en çok 0.14 | piri-reis-1513/5 2.8sn | Bugün elimizde, haritanın yalnızca bir parçası var. | Bugün elimizde, haritanın yalnızca bir parçası var. | Bugün elimizde haritanın yalnızca bir parçası var.
+1.00 kayma ort 0.03 en çok 0.06 | piri-reis-1513/6 1.2sn | Sence gerisi nerede? | Sence gerisi nerede? | Sence gerisi nerede?
+0.95 kayma ort 0.10 en çok 0.18 | mimar-sinan/0 3.3sn | Mimar Sinan, elli yaşına yaklaşırken daha yeni başlıyordu. | Mimar Sinan, 50 yaşına yaklaşırken daha yeni başlıyordu. | İmar Sinan 50 yaşına yaklaşırken daha yeni başlıyordu.
+0.94 kayma ort 0.08 en çok 0.13 | mimar-sinan/1 2.4sn | Yaklaşık elli yıl boyunca başmimarlık yaptı. | Yaklaşık 50 yıl boyunca başmimarlık yaptı. | Yaklaşık 50 yıl boyunca baş mimarlık yaptı.
+0.95 kayma ort 0.07 en çok 0.13 | mimar-sinan/2 2.9sn | Üç padişahla çalıştı. Süleyman, Selim ve Murad. | 3 padişahla çalıştı. Süleyman, Selim ve Murad. | 3 padişahla çalıştı. Süleyman, Selim ve Murat
+0.95 kayma ort 0.06 en çok 0.19 | mimar-sinan/3 4.1sn | Üç yüzden fazla esere imza attı. Camiler, köprüler, su kemerleri. | 300'den fazla esere imza attı. Camiler, köprüler, su kemerleri. | 300'den fazla esere imza attı. Camiler, köprüler, su kemerleri.
+0.89 kayma ort 0.06 en çok 0.14 | mimar-sinan/4 3.4sn | Ustalık eserim dediği Selimiye'yi, seksenli yaşlarında bitirdi. | Ustalık eserim dediği Selimiye'yi, 80'li yaşlarında bitirdi. | Ustalık eserim dediği selim yayı 80'li yaşlarında bitirdi.
+0.91 kayma ort 0.06 en çok 0.14 | mimar-sinan/5 1.8sn | Artık geç diyen birine gönder. | Artık geç diyen birine gönder. | Artık geçtiğen birine gönder.
+1.00 kayma ort 0.09 en çok 0.20 | hezarfen-efsane/0 1.6sn | Hezarfen gerçekten uçtu mu? | Hezarfen gerçekten uçtu mu? | Hezarfen gerçekten uçtu mu?
+1.00 kayma ort 0.08 en çok 0.17 | hezarfen-efsane/1 3.2sn | Anlatılana göre kanat takıp, Galata'dan Üsküdar'a süzüldü. | Anlatılana göre kanat takıp, Galata'dan Üsküdar'a süzüldü. | Anlatılana göre kanat takıp Galata'dan Üsküdar'a süzüldü.
+0.83 kayma ort 0.08 en çok 0.16 | hezarfen-efsane/2 3.5sn | Dördüncü Murad ona önce altın verdi, sonra Cezayir'e sürdü. | IV. Murad ona önce altın verdi, sonra Cezayir'e sürdü. | 4. Murat ona önce altın verdi, sonra cezayı resurdu.
+1.00 kayma ort 0.05 en çok 0.08 | hezarfen-efsane/3 3.4sn | Ama bunu anlatan tek bir dönem kaynağı var. Evliya Çelebi. | Ama bunu anlatan tek bir dönem kaynağı var. Evliya Çelebi. | Ama bunu anlatan tek bir dönem kaynağı var. Evliya Çelebi
+1.00 kayma ort 0.08 en çok 0.19 | hezarfen-efsane/4 2.9sn | Başka kayıt yok. Bu yüzden tarihçiler temkinli. | Başka kayıt yok. Bu yüzden tarihçiler temkinli. | Başka kayıt yok, bu yüzden tarihçiler temkinli.
+1.00 kayma ort 0.07 en çok 0.21 | hezarfen-efsane/5 1.8sn | Sence gerçek mi, efsane mi? | Sence gerçek mi, efsane mi? | Sence gerçek mi? Efsane mi?
+1.00 kayma ort 0.11 en çok 0.20 | secme-hakki-1934/0 2.7sn | Türkiye'de kadınlar bu hakkı İsviçre'den önce aldı. | Türkiye'de kadınlar bu hakkı İsviçre'den önce aldı. | Türkiye'de kadınlar bu hakkı İsviçre'den önce aldı.
+0.77 kayma ort 0.07 en çok 0.12 | secme-hakki-1934/1 4.2sn | Beş Aralık bin dokuz yüz otuz dört. Milletvekili seçme ve seçilme hakkı. | 5 Aralık 1934. Milletvekili seçme ve seçilme hakkı. | 5 aralık 1934. Milletvekili seçme ve seçilme hakkı.
+0.97 kayma ort 0.08 en çok 0.21 | secme-hakki-1934/2 2.4sn | Fransa'da bu hak, on yıl sonra geldi. | Fransa'da bu hak, 10 yıl sonra geldi. | Fransa'da bu hak 10 yıl sonra geldi.
+0.86 kayma ort 0.12 en çok 0.29 | secme-hakki-1934/3 2.5sn | İsviçre'de ise, tam otuz altı yıl sonra. | İsviçre'de ise, tam 36 yıl sonra. | İsviçre'de ise tam 36 yıl sonra.
+0.68 kayma ort 0.10 en çok 0.12 | secme-hakki-1934/4 3.8sn | Bin dokuz yüz otuz beş seçiminde, on yedi kadın Meclis'e girdi. | 1935 seçiminde, 17 kadın Meclis'e girdi. | 1935 seçiminde 17 kadın meclise girdi.
+1.00 kayma ort 0.11 en çok 0.17 | secme-hakki-1934/5 1.8sn | Buna şaşıracak birini etiketle. | Buna şaşıracak birini etiketle. | buna şaşıracak birini etiketle
+0.96 kayma ort 0.10 en çok 0.20 | preveze-1538/0 2.6sn | Daha az gemiyle, Haçlı donanmasını yendi. | Daha az gemiyle, Haçlı donanmasını yendi. | daha az gemi ile haçlı donanmasını yendi.
+1.00 kayma ort 0.12 en çok 0.19 | preveze-1538/1 1.9sn | Bir yanda Barbaros Hayreddin Paşa. | Bir yanda Barbaros Hayreddin Paşa. | Bir yanda Barbaros Hayreddin Paşa
+0.98 kayma ort 0.11 en çok 0.17 | preveze-1538/2 2.8sn | Karşısında Cenevizli ünlü amiral, Andrea Dorya. | Karşısında Cenevizli ünlü amiral, Andrea Dorya. | Karşısında Cenevizli ünlü Amiral Andredorya
+1.00 kayma ort 0.07 en çok 0.12 | preveze-1538/3 2.6sn | Rüzgâr kesildi. Kürekli kadırgalar öne geçti. | Rüzgâr kesildi. Kürekli kadırgalar öne geçti. | Rüzgar kesildi. Kürekli kadırgalar öne geçti.
+1.00 kayma ort 0.06 en çok 0.15 | preveze-1538/4 1.2sn | Dorya geri çekildi. | Dorya geri çekildi. | Dorya geri çekildi.
+0.92 kayma ort 0.09 en çok 0.21 | preveze-1538/5 3.6sn | Her yıl yirmi yedi Eylül, Deniz Kuvvetleri Günü olarak kutlanıyor. | Her yıl 27 Eylül, Deniz Kuvvetleri Günü olarak kutlanıyor. | Her yıl 27 Eylül deniz kuvvetleri günü olarak kutlanıyor.
+0.95 kayma ort 0.04 en çok 0.13 | preveze-1538/6 1.6sn | Barbaros'u bir emojiyle anlat. | Barbaros'u bir emojiyle anlat. | Barbarosu bir emoji ile anlat.
+0.74 kayma ort 0.25 en çok 0.78 | harf-devrimi-1928/0 3.6sn | Bin dokuz yüz yirmi sekizde, bütün ülke yeniden okula başladı. | 1928'de, bütün ülke yeniden okula başladı. | 1928'de bütün ülke yeniden okula başladı.
+1.00 kayma ort 0.14 en çok 0.20 | harf-devrimi-1928/1 2.8sn | Bir Kasım'da Meclis, yeni Türk harflerini kabul etti. | 1 Kasım'da Meclis, yeni Türk harflerini kabul etti. | Bir kasımda Meclis yeni Türk harflerini kabul etti.
+0.85 kayma ort 0.14 en çok 0.30 | harf-devrimi-1928/2 2.4sn | Yirmi dokuz harf. Türkçenin seslerine göre. | 29 harf. Türkçenin seslerine göre. | 29 harf, Türkçenin seslerine göre
+1.00 kayma ort 0.10 en çok 0.22 | harf-devrimi-1928/3 2.2sn | İki ay sonra Millet Mektepleri açıldı. | 2 ay sonra Millet Mektepleri açıldı. | İki ay sonra millet mektepleri açıldı.
+1.00 kayma ort 0.08 en çok 0.15 | harf-devrimi-1928/4 2.3sn | Gençler ve yaşlılar aynı sırada oturdu. | Gençler ve yaşlılar aynı sırada oturdu. | Gençler ve yaşlılar aynı sırada oturdu.
+1.00 kayma ort 0.09 en çok 0.15 | harf-devrimi-1928/5 1.8sn | Senin en sevdiğin harf hangisi? | Senin en sevdiğin harf hangisi? | Senin en sevdiğin harf hangisi?
+0.86 kayma ort 0.08 en çok 0.15 | kades-antlasmasi/0 3.7sn | Üç bin iki yüz yıldan eski bu barış belgesi, Çorum'dan çıktı. | 3.200 yıldan eski bu barış belgesi, Çorum'dan çıktı. | 3.200 yıldan eski bu barış belgesi çorumdan çıktı.
+0.98 kayma ort 0.10 en çok 0.15 | kades-antlasmasi/1 2.5sn | Hititler ve Mısırlılar, Kadeş'te savaşmıştı. | Hititler ve Mısırlılar, Kadeş'te savaşmıştı. | fititler ve mısırlılar kadeşte savaşmıştı.
+0.94 kayma ort 0.12 en çok 0.28 | kades-antlasmasi/2 3.2sn | Yaklaşık on beş yıl sonra, yazılı bir barış yaptılar. | Yaklaşık 15 yıl sonra, yazılı bir barış yaptılar. | Yaklaşık 15 yıl sonra yazılı bir barış yaptılar.
+0.95 kayma ort 0.04 en çok 0.09 | kades-antlasmasi/3 2.7sn | Antlaşmada Kraliçe Puduhepa'nın mührü de vardı. | Antlaşmada Kraliçe Puduhepa'nın mührü de vardı. | Antlaşmada Kraliç'e pudu yapanın mührü de vardı.
+0.98 kayma ort 0.13 en çok 0.20 | kades-antlasmasi/4 3.9sn | Büyük bir kopyası, bugün New York'ta, Birleşmiş Milletler binasında. | Büyük bir kopyası, bugün New York'ta, Birleşmiş Milletler binasında. | Büyük bir kopyası bugün New York'da Birleşmiş Milletler Bina'sında.
+0.96 kayma ort 0.06 en çok 0.12 | kades-antlasmasi/5 1.6sn | Sen hiç Hattuşa'ya gittin mi? | Sen hiç Hattuşa'ya gittin mi? | Sen hiç at tuşaya gittin mi?
+1.00 kayma ort 0.07 en çok 0.11 | buyuk-taarruz-1922/0 2.3sn | Bir ülkenin kaderi, iki haftada değişti. | Bir ülkenin kaderi, 2 haftada değişti. | Bir ülkenin kaderi iki haftada değişti.
+0.87 kayma ort 0.15 en çok 0.29 | buyuk-taarruz-1922/1 3.4sn | Yirmi altı Ağustos şafağında, Kocatepe'de toplar ateşlendi. | 26 Ağustos şafağında, Kocatepe'de toplar ateşlendi. | 26 Ağustos şofağında koca tepede toplar ateşlendi.
+0.95 kayma ort 0.09 en çok 0.11 | buyuk-taarruz-1922/2 3.0sn | Otuz Ağustos'ta, Dumlupınar'da kesin zafer kazanıldı. | 30 Ağustos'ta, Dumlupınar'da kesin zafer kazanıldı. | 30 Ağustos'ta dumlupın arda kesin zafer kazanıldı.
+0.94 kayma ort 0.06 en çok 0.10 | buyuk-taarruz-1922/3 3.2sn | Bir Eylül'de emir geldi. İlk hedefiniz Akdeniz'dir, ileri! | 1 Eylül'de emir geldi. İlk hedefiniz Akdeniz'dir, ileri! | Direğilül'de emir geldi. İlk hedefiniz Akdeniz'dir, ileri.
+0.93 kayma ort 0.16 en çok 0.23 | buyuk-taarruz-1922/4 2.2sn | Dokuz Eylül'de Türk ordusu İzmir'deydi. | 9 Eylül'de Türk ordusu İzmir'deydi. | 9 Eylül'de Türk Ordusu İzmir'deydi.
+1.00 kayma ort 0.04 en çok 0.09 | buyuk-taarruz-1922/5 1.5sn | Teşekkürünü yorumlara bırak. | Teşekkürünü yorumlara bırak. | Teşekkürünü yorumlara bırak.
+0.91 kayma ort 0.18 en çok 0.25 | gobeklitepe/0 2.3sn | Piramitlerden yedi bin yıl daha eski. | Piramitlerden 7.000 yıl daha eski. | piramiklerden 7 bin yıl daha eski.
+0.80 kayma ort 0.09 en çok 0.15 | gobeklitepe/1 3.6sn | Göbeklitepe, yaklaşık on bir bin beş yüz yıl önce yapıldı. | Göbeklitepe, yaklaşık 11.500 yıl önce yapıldı. | Göbekli tepe yaklaşık 11.500 yıl önce yapıldı.
+1.00 kayma ort 0.05 en çok 0.13 | gobeklitepe/2 2.2sn | Tekerlek yoktu. Çömlek bile yoktu. | Tekerlek yoktu. Çömlek bile yoktu. | Tekerlek yoktu. Çömlek bile yoktu.
+0.95 kayma ort 0.04 en çok 0.08 | gobeklitepe/3 2.4sn | Ama tonlarca ağırlıkta sütunlar diktiler. | Ama tonlarca ağırlıkta sütunlar diktiler. | Ama tonlarca ağırlıkta sütünler diktiler.
+1.00 kayma ort 0.06 en çok 0.13 | gobeklitepe/4 3.0sn | Üzerlerine tilkiler, yılanlar ve akbabalar işlediler. | Üzerlerine tilkiler, yılanlar ve akbabalar işlediler. | Üzerlerine tilkiler, yılanlar ve akbabalar işlediler.
+1.00 kayma ort 0.09 en çok 0.22 | gobeklitepe/5 1.5sn | Sence bunu nasıl yaptılar? | Sence bunu nasıl yaptılar? | Sence bunu nasıl yaptılar?
+0.75 kayma ort 0.16 en çok 0.37 | cumhuriyet-1923/0 5.5sn | Yirmi dokuz Ekim bin dokuz yüz yirmi üç. Akşam saat sekiz buçuk. Her şey o an değişti. | 29 Ekim 1923. Akşam saat 8.30. Her şey o an değişti. | 29 Ekim 1923 akşam saat sekiz buçuk her şey o an değişti
+1.00 kayma ort 0.12 en çok 0.22 | cumhuriyet-1923/1 3.8sn | Bir gece önce Mustafa Kemal, yarın Cumhuriyet'i ilan edeceğiz demişti. | Bir gece önce Mustafa Kemal, yarın Cumhuriyet'i ilan edeceğiz demişti. | Bir gece önce Mustafa Kemal, yarın cumhuriyeti ilan edeceğiz demişti.
+0.84 kayma ort 0.09 en çok 0.18 | cumhuriyet-1923/2 3.3sn | Yüz elli sekiz milletvekili oy verdi. Hepsi evet dedi. | 158 milletvekili oy verdi. Hepsi evet dedi. | 158 milletvekili oy verdi. Hepsi evet dedi.
+1.00 kayma ort 0.09 en çok 0.20 | cumhuriyet-1923/3 2.9sn | Aynı akşam Mustafa Kemal, ilk cumhurbaşkanı seçildi. | Aynı akşam Mustafa Kemal, ilk cumhurbaşkanı seçildi. | Aynı akşam Mustafa Kemal ilk Cumhurbaşkanı seçildi.
+0.96 kayma ort 0.10 en çok 0.15 | cumhuriyet-1923/4 2.1sn | Yüz bir pare top atışı geceyi böldü. | 101 pare top atışı geceyi böldü. | 100 bir pare top atışı geceyi böldü.
+1.00 kayma ort 0.01 en çok 0.02 | cumhuriyet-1923/5 1.0sn | Yaşasın Cumhuriyet! | Yaşasın Cumhuriyet! | Yaşasın Cumhuriyet
