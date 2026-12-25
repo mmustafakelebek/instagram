@@ -103,7 +103,7 @@
   {"ust": "Üzerlerinde", "yazi": "*Tilkiler, yılanlar, akbabalar*", "sahne": "sutunlar", "palet": "bozkir", "ses": "Üzerlerine tilkiler, yılanlar ve akbabalar işlediler."},
   {"yazi": "Sence bunu *nasıl yaptılar?*", "sahne": "sutunlar", "palet": "gece", "ses": "Sence bunu nasıl yaptılar?"}]},
 {"id": "cumhuriyet-1923", "tarih": "10-29", "aciklama": "29 Ekim 1923, saat 20.30.\n\nMeclis'teki 158 milletvekilinin tamamı evet dedi ve Cumhuriyet ilan edildi. Aynı akşam Mustafa Kemal ilk cumhurbaşkanı seçildi.\n\nYaşasın Cumhuriyet!", "etiketler": "#tarih #türktarihi #29ekim #cumhuriyet #atatürk", "sahneler": [
-  {"ust": "29 Ekim 1923", "yazi": "Saat *20.30.* Her şey o an değişti", "sahne": "meclis", "palet": "gece", "ses": "Yirmi dokuz Ekim bin dokuz yüz yirmi üç. Saat sekiz buçuk. Her şey o an değişti."},
+  {"ust": "29 Ekim 1923", "yazi": "Saat *20.30.* Her şey o an değişti", "sahne": "meclis", "palet": "gece", "ses": "Yirmi dokuz Ekim bin dokuz yüz yirmi üç. Akşam saat sekiz buçuk. Her şey o an değişti."},
   {"ust": "Bir gece önce", "yazi": "*\"Yarın Cumhuriyet'i ilan edeceğiz\"*", "sahne": "kasaba", "palet": "gece", "ses": "Bir gece önce Mustafa Kemal, yarın Cumhuriyet'i ilan edeceğiz demişti."},
   {"sayi": 158, "yazi": "milletvekili oy verdi. *Hepsi evet.*", "sahne": "sandik", "palet": "kizil", "ses": "Yüz elli sekiz milletvekili oy verdi. Hepsi evet dedi."},
   {"ust": "Aynı akşam", "yazi": "*Mustafa Kemal* ilk cumhurbaşkanı seçildi", "sahne": "meclis", "palet": "safak", "ses": "Aynı akşam Mustafa Kemal, ilk cumhurbaşkanı seçildi."},

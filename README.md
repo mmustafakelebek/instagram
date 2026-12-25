@@ -19,6 +19,7 @@ Her gün 18.47'de (Türkiye) bir tarih videosu üretir ve Instagram'da Reels ola
 
 - **Yeni bölüm:** `bolumler.json` sonuna ekleyin. `*yıldız*` arası renkli çıkar. `tarih` (AA-GG) verilen bölüm yıldönümünde öne geçer; yıldönümüne 45 günden az kaldıysa o güne saklanır.
 - **Saat:** `.github/workflows/gunluk.yml` içindeki `cron` (UTC, Türkiye saatinden 3 saat geri). GitHub yoğunlukta gecikebilir.
+- **Altyazı:** Okunan metinden otomatik üretilir (`altyazi.py`), konuşmayla eşleşir.
 - **Seslendirme:** Actions → Seslendirilmiş videolar. Ses: EMA Lightning (Apache-2.0, gerçek kişiye ait olmayan sentetik ses). Okunan metin, sahnelerdeki `ses` alanıdır.
 - **Bölüm bitince** çalışma hata verir, aynı video tekrar paylaşılmaz.
 - **Sahneler:** kasaba, cephe, ordu, surlar, gemiler, karadan, zirhli, cami, bozkir, yazit, harita, tablet, sutunlar, meclis, galata, harfler, sandik. **Paletler:** gece, safak, deniz, bozkir, kizil.

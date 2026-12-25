@@ -3,6 +3,7 @@ import json, math, os, subprocess, sys, zlib
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import ses, sahneler as sh
+from altyazi import Altyazi
 W, H, FPS = 1080, 1920, 30
 KREM = (250, 240, 218); BASLIK = "fontlar/Anton-Regular.ttf"
 SOL, GEN, UST, ALT = 84, 900, 300, 1010      # Instagram düğmelerinin dışında kalan alan
@@ -99,12 +100,16 @@ def uret(b, kareler=None):
     z = 0
     for i, (v, d) in enumerate(zip(b["sahneler"], su)):
         if kareler and not any(z <= q < z + d for q in kareler): z += d; continue
-        s = Sahne(v, d, th + i * 7)
+        s = Sahne(v, d, th + i * 7); alt = Altyazi(v["ses"], ok[i], ses.SR, s.vurgu) if ok[i] is not None else None
+        def ciz(t):
+            k = s.kare(t, i == 0)
+            if alt: alt.kare(k, t, bas)
+            return k
         if kareler:
             for q in kareler:
-                if z <= q < z + d: Image.fromarray(s.kare(q - z, i == 0)).save(f"cikti/kare_{b['id']}_{q:g}.jpg", quality=90)
+                if z <= q < z + d: Image.fromarray(ciz(q - z)).save(f"cikti/kare_{b['id']}_{q:g}.jpg", quality=90)
         else:
-            for n in range(round(d * FPS)): ff.stdin.write(s.kare(n / FPS, i == 0).tobytes())
+            for n in range(round(d * FPS)): ff.stdin.write(ciz(n / FPS).tobytes())
         z += d
     if ff:
         ff.stdin.close()
