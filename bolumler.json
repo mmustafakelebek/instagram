@@ -254,7 +254,7 @@
   {"ust": "İsfahan", "yazi": "Bir *rasathane* kurdurdu", "sahne": "rasat", "palet": "deniz", "ses": "İsfahan'da bir rasathane kurdurdu. Başında Ömer Hayyam vardı."},
   {"ust": "1079", "yazi": "*Celali Takvimi* hazırlandı", "sahne": "kitap", "palet": "gece", "ses": "Hayyam ve arkadaşları, Celali Takvimi'ni hazırladı."},
   {"ust": "Zirve", "yazi": "Devlet en *güçlü* çağındaydı", "sahne": "akin", "palet": "bozkir", "ses": "Büyük Selçuklu, onun döneminde zirveye ulaştı."},
-  {"ust": "1092", "yazi": "Sultan öldü, *rasathane* kapandı", "sahne": "rasat", "palet": "kizil", "ses": "Bin doksan ikide öldü. Rasathane de kapandı."},
+  {"ust": "1092", "yazi": "Sultan öldü, *rasathane* kapandı", "sahne": "rasat", "palet": "kizil", "ses": "Otuz yedi yaşında öldü. Rasathane de kapandı."},
   {"yazi": "Toprak mı, *bilim mi?*", "sahne": "kitap", "palet": "safak", "ses": "Sence hangisi daha kalıcı? Toprak mı, bilim mi?"}]},
 {"id": "nizamulmulk", "aciklama": "İki sultana vezirlik yaptı. Devletin aklı oydu.\n\nNizamülmülk, Nizamiye medreselerini kurdu ve devlet yönetimini Siyasetname adlı kitabında anlattı. Ekim 1092'de bir suikastla öldürüldü.\n\nSence devleti ne ayakta tutar: kılıç mı, kalem mi?\n\nSelçuklu ve Beylikler, 4. bölüm. Sıradaki: Hasan Sabbah.\n\nNot: Suikast kaynakların çoğunda Hasan Sabbah'ın fedailerine bağlanır.", "etiketler": "#tarih #türktarihi #nizamülmülk #selçuklu #siyasetname", "sahneler": [
   {"ust": "Nizamülmülk", "yazi": "Devletin *aklı* oydu", "sahne": "kitap", "palet": "safak", "ses": "Alp Arslan'a ve Melikşah'a vezirlik yaptı. Devletin aklı oydu."},
@@ -262,12 +262,12 @@
   {"ust": "1067, Bağdat", "yazi": "*Nizamiye Medresesi* açıldı", "sahne": "medrese", "palet": "safak", "ses": "Bin altmış yedide, Bağdat'ta Nizamiye Medresesi'ni açtı."},
   {"ust": "Şehir şehir", "yazi": "Medreseler *yayıldı*", "sahne": "medrese", "palet": "yesil", "ses": "Medreseler, başka şehirlere de yayıldı."},
   {"ust": "Siyasetname", "yazi": "Devleti *kitapta* anlattı", "sahne": "kitap", "palet": "gece", "ses": "Devlet nasıl yönetilir, bir kitapta anlattı. Adı Siyasetname."},
-  {"ust": "Ekim 1092", "yazi": "Bir *suikastla* öldürüldü", "sahne": "kurultay", "palet": "kizil", "ses": "Bin doksan ikide, bir fedai tarafından öldürüldü."},
+  {"ust": "Ekim 1092", "yazi": "Bir *suikastla* öldürüldü", "sahne": "kurultay", "palet": "kizil", "ses": "Sonunda, bir fedainin suikastıyla öldürüldü."},
   {"ust": "Aynı yıl", "yazi": "*Melikşah* da öldü", "sahne": "akin", "palet": "gece", "ses": "Aynı yıl Melikşah da öldü. Devlet taht kavgasına düştü."},
   {"yazi": "Kılıç mı, *kalem mi?*", "sahne": "kitap", "palet": "kizil", "ses": "Sence devleti ne ayakta tutar? Kılıç mı, kalem mi?"}]},
 {"id": "hasan-sabbah", "aciklama": "Cennet bahçesi gerçek miydi?\n\nHasan Sabbah 1090'da Alamut Kalesi'ni ele geçirdi ve fedaileriyle Selçuklulara karşı mücadele etti. Bahçe ve haşhaş hikâyesini ünlü yapan, çok sonra yazan Marco Polo'ydu.\n\nSen bu hikâyeyi nasıl duymuştun?\n\nSelçuklu ve Beylikler, 5. bölüm. Sıradaki: Kılıç Arslan.", "etiketler": "#tarih #türktarihi #hasansabbah #alamut #selçuklu", "sahneler": [
   {"ust": "Hasan Sabbah", "yazi": "Cennet bahçesi *gerçek miydi?*", "sahne": "bahce", "palet": "gece", "ses": "Fedailerine cennet bahçesi gösterdiği anlatılır. Peki gerçek miydi?"},
-  {"ust": "4 Eylül 1090", "yazi": "*Alamut'u* ele geçirdi", "sahne": "alamut", "palet": "safak", "ses": "Bin doksanda, sarp kayalıktaki Alamut Kalesi'ni ele geçirdi."},
+  {"ust": "4 Eylül 1090", "yazi": "*Alamut'u* ele geçirdi", "sahne": "alamut", "palet": "safak", "ses": "Sarp bir kayalıktaki Alamut Kalesi'ni ele geçirdi."},
   {"ust": "Kale", "yazi": "Kaleyi *güçlendirdi*", "sahne": "alamut", "palet": "bozkir", "ses": "Kaleyi yeni surlar ve erzak depolarıyla güçlendirdi."},
   {"ust": "Yöntemi", "yazi": "Ordu yerine *fedai* gönderdi", "sahne": "alamut", "palet": "gece", "ses": "Büyük ordulara karşı, tek tek fedailer gönderdi."},
   {"ust": "Marco Polo", "yazi": "Bahçeyi *bir gezgin* yazdı", "sahne": "goc", "palet": "safak", "ses": "Bahçe hikâyesini, çok sonra gezgin Marco Polo yazdı."},
@@ -280,7 +280,7 @@
   {"ust": "1097", "yazi": "Başkent *İznik* kaybedildi", "sahne": "hacli", "palet": "safak", "ses": "Ama asıl ordular gelince, başkenti İznik'i kaybetti."},
   {"ust": "Eskişehir", "yazi": "Çekilirken *kuyuları* doldurdu", "sahne": "kuyu", "palet": "bozkir", "ses": "Geri çekilirken tarlaları yaktırdı, kuyuları doldurdu."},
   {"ust": "1101", "yazi": "Yeni orduları *bozguna* uğrattı", "sahne": "akin", "palet": "kizil", "ses": "Bin yüz birde gelen yeni orduları, Türk beyleriyle birlikte bozguna uğrattı."},
-  {"ust": "1107", "yazi": "*Habur Nehri'nde* boğuldu", "sahne": "habur", "palet": "gece", "ses": "Bin yüz yedide, bir savaşın sonunda Habur Nehri'nde boğuldu."},
+  {"ust": "1107", "yazi": "*Habur Nehri'nde* boğuldu", "sahne": "habur", "palet": "gece", "ses": "Son savaşında, Habur Nehri'ni geçerken boğuldu."},
   {"yazi": "Yenilince *ne yaparsın?*", "sahne": "akin", "palet": "safak", "ses": "Başkentini kaybetti, yine ayağa kalktı. Sen yenilince ne yaparsın?"}]},
 {"id": "alaeddin-keykubad", "aciklama": "Selçuklu'yu denize açan sultan.\n\nAlaeddin Keykubad, Alanya'yı aldı ve buraya bir tersane kurdu. 1230'da Yassıçemen'de Harezmşah Celaleddin'i yendi. 1237'de Kayseri'de bir ziyafette zehirlenerek öldü.\n\nAlanya'ya gittin mi?\n\nSelçuklu ve Beylikler, 7. bölüm. Sıradaki: Ertuğrul Gazi.\n\nNot: Alanya'nın fethi kaynaklarda 1221 veya 1222 olarak geçer.", "etiketler": "#tarih #türktarihi #alaeddinkeykubad #selçuklu #alanya", "sahneler": [
   {"ust": "Alaeddin Keykubad", "yazi": "Selçuklu'yu *denize* açtı", "sahne": "alanya", "palet": "safak", "ses": "Bir bozkır devletini, denizlere açtı."},
@@ -293,7 +293,7 @@
 {"id": "ertugrul-gazi", "aciklama": "Herkes onu tanıyor, ama dönemin kaynakları susuyor.\n\nÇağdaş yazarlar Ertuğrul Gazi'den söz etmez. Adını, oğlu Osman Gazi'nin sikkesinden biliyoruz. Söğüt ve Domaniç hikâyesi sonraki Osmanlı tarihçilerinin aktardığı rivayetlere dayanır.\n\nSence hikâyesinin ne kadarı gerçek?\n\nSelçuklu ve Beylikler, 8. bölüm. Sıradaki: Osman Gazi.", "etiketler": "#tarih #türktarihi #ertuğrulgazi #söğüt #osmanlı", "sahneler": [
   {"ust": "Ertuğrul Gazi", "yazi": "Herkes tanıyor, *kaynaklar susuyor*", "sahne": "akin", "palet": "yesil", "ses": "Herkes onu tanıyor. Ama dönemin kaynakları susuyor."},
   {"ust": "Çağdaş yazarlar", "yazi": "*Osman'ı* yazdılar, onu değil", "sahne": "kitap", "palet": "gece", "ses": "Dönemin yazarları oğlu Osman'dan söz etti, Ertuğrul'dan etmedi."},
-  {"ust": "Kanıt", "yazi": "Adı bir *sikkede* yazıyor", "sahne": "sikke", "palet": "safak", "ses": "Ama Osman'ın sikkesinde babasının adı yazıyor. Ertuğrul."},
+  {"ust": "Kanıt", "yazi": "Adı bir *gümüş parada*", "sahne": "sikke", "palet": "safak", "ses": "Ama Osman'ın bastırdığı gümüş parada, babasının adı yazıyor. Ertuğrul."},
   {"ust": "Rivayet", "yazi": "Sultan ona *Söğüt'ü* verdi", "sahne": "sogut", "palet": "yesil", "ses": "Rivayete göre, Selçuklu sultanı ona Söğüt'ü yurt verdi."},
   {"ust": "Obası", "yazi": "Yazın *Domaniç*, kışın Söğüt", "sahne": "sogut", "palet": "bozkir", "ses": "Obası yazın Domaniç'e çıkar, kışın Söğüt'e inerdi."},
   {"ust": "Mirası", "yazi": "Beylik *oğluna* kaldı", "sahne": "gazi", "palet": "safak", "ses": "Geriye küçük bir beylik ve oğlu Osman kaldı."},
