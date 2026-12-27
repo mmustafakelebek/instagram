@@ -1,4 +1,4 @@
-"""takvim.json (sıra) + bolumler.json (metin) -> yayin.json. Zapier her paylaşımda yayin.json'u okur. Hafta içi 18.00, hafta sonu 12.30 ve 18.00."""
+"""takvim.json (sıra) + bolumler.json (metin) -> yayin.json. Zapier dışarıdan dosya okuyamaz: yayin.json, iki otomasyondaki plan.ts dosyalarının kaynağıdır. Hafta içi 18.00, hafta sonu 12.30 ve 18.00."""
 import datetime as D, json, yayinla
 t = json.load(open("takvim.json")); B = {b["id"]: b for b in json.load(open("bolumler.json"))}
 g = D.date.fromisoformat(t["baslangic"]); y = {}; sira = list(t["sira"])
