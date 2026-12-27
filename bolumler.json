@@ -191,7 +191,7 @@
   {"yazi": "Cesaret *bulaşıcı mı?*", "sahne": "efeler", "palet": "kizil", "ses": "Sence cesaret bulaşıcı mı?"}]},
 {"id": "sutcu-imam", "aciklama": "Maraş'ta ilk kurşunu, süt satan bir imam attı.\n\n31 Ekim 1919'da askerler, Uzunoluk Hamamı'ndan çıkan kadınlara saldırdı. Sütçü İmam'ın kurşunu, Maraş direnişinin başlangıcı sayılıyor.\n\nSen orada olsan ne yapardın?\n\nMillî Mücadele Kahramanları, 2. bölüm. Sıradaki: Şahin Bey.", "etiketler": "#tarih #türktarihi #millimücadele #sütçüimam #kahramanmaraş", "sahneler": [
   {"ust": "Sütçü İmam", "yazi": "İlk kurşunu *bir sütçü* attı", "sahne": "sokak", "palet": "safak", "ses": "Maraş'ta ilk kurşunu, süt satan bir imam attı."},
-  {"ust": "31 Ekim 1919", "yazi": "Maraş *işgal altındaydı*", "sahne": "kasaba", "palet": "kizil", "ses": "Otuz bir Ekim bin dokuz yüz on dokuz. Maraş işgal altındaydı."},
+  {"ust": "31 Ekim 1919", "yazi": "Maraş *işgal altındaydı*", "sahne": "kasaba", "palet": "kizil", "ses": "Bin dokuz yüz on dokuz yılının Ekim ayında, Maraş işgal altındaydı."},
   {"ust": "Uzunoluk", "yazi": "Askerler *kadınlara* saldırdı", "sahne": "sokakolay", "palet": "bozkir", "ses": "Askerler, Uzunoluk Hamamı'ndan çıkan kadınlara saldırdı."},
   {"ust": "Karşı çıkanlar", "yazi": "Çakmakçı Said *vuruldu*", "sahne": "sokakolay", "palet": "kizil", "ses": "Karşı çıkanlardan Çakmakçı Said vuruldu."},
   {"ust": "Yandaki dükkân", "yazi": "Sütçü İmam *silahını çekti*", "sahne": "sutcu", "palet": "gece", "ses": "Yandaki dükkândan Sütçü İmam çıktı ve silahını ateşledi."},
