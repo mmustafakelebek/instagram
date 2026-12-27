@@ -172,5 +172,13 @@
   {"ust": "Karşılaşma", "yazi": "*Mani rahiplerini* ülkesine getirdi", "sahne": "kervan", "palet": "safak", "ses": "Orada Mani rahipleriyle tanıştı, onları ülkesine getirdi."},
   {"ust": "Yeni inanç", "yazi": "*Maniheizm* devlet dini oldu", "sahne": "otag", "palet": "gece", "ses": "Maniheizm'i devlet dini yaptı."},
   {"ust": "779 dolayları", "yazi": "Çin'e sefer isterken *devrildi*", "sahne": "otag", "palet": "kizil", "ses": "Yıllar sonra Çin'e sefer istedi. Veziri karşı çıktı, onu devirip öldürttü."},
-  {"yazi": "Din mi, *siyaset mi?*", "sahne": "atlilar", "palet": "gece", "ses": "Sence onu ne devirdi? Din mi, siyaset mi?"}]}
+  {"yazi": "Din mi, *siyaset mi?*", "sahne": "atlilar", "palet": "gece", "ses": "Sence onu ne devirdi? Din mi, siyaset mi?"}]},
+{"id": "serife-baci", "aciklama": "Karda bir kağnı, üstünde cephane ve dokuz aylık bir bebek.\n\nAnlatılana göre Şerife Bacı, 1921'de İnebolu'dan Kastamonu'ya cephane taşırken donarak hayatını kaybetti. Örtüsünü cephanenin ve bebeğinin üstüne sermişti.\n\nBu hikâyeyi bilmeyen birine gönder.\n\nMillî Mücadele Kahramanları.\n\nNot: Olay anılara ve anlatılara dayanır. Ölüm tarihi kaynaklarda Şubat ve Aralık 1921 olarak değişir.", "etiketler": "#tarih #türktarihi #şerifebacı #millimücadele #kastamonu", "sahneler": [
+  {"ust": "Şerife Bacı", "yazi": "Karda bir anne, *bir kağnı*", "sahne": "yalniz", "palet": "kar", "ses": "Karda bir kağnı. Üstünde cephane ve bir bebek var."},
+  {"ust": "1921, İnebolu", "yazi": "Cephane *denizden* geliyordu", "sahne": "inebolu", "palet": "kar", "ses": "Bin dokuz yüz yirmi birde, cephane İnebolu'ya denizden geliyordu."},
+  {"ust": "İstiklal Yolu", "yazi": "Oradan *kağnılarla* cepheye", "sahne": "kagni", "palet": "kar", "ses": "Oradan Kastamonu'ya kağnılarla taşınıyordu. Yolda kadınlar, yaşlılar da vardı."},
+  {"ust": "Anlatılana göre", "yazi": "Şerife Bacı *bebeğiyle* yola çıktı", "sahne": "kagni", "palet": "kar", "ses": "Anlatılana göre, Şerife Bacı dokuz aylık bebeğiyle yola çıktı."},
+  {"ust": "Kar bastırınca", "yazi": "Örtüsünü *cephaneye ve bebeğine* serdi", "sahne": "yalniz", "palet": "kar", "ses": "Örtüsünü, cephanenin ve bebeğinin üstüne serdi."},
+  {"ust": "Kastamonu kışlası", "yazi": "O donarak öldü. *Bebeği yaşadı*", "sahne": "kisla", "palet": "kar", "ses": "Kışlanın yakınında donarak can verdi. Bebeği kurtarıldı."},
+  {"yazi": "Bu hikâyeyi *kime anlatırdın?*", "sahne": "kagni", "palet": "kar", "ses": "Adını bugün anıtlar yaşatıyor. Sen bu hikâyeyi kime anlatırdın?"}]}
 ]

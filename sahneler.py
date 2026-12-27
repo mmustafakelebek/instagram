@@ -10,9 +10,10 @@ PALET = {  # üst, orta, ufuk, uzak, orta plan, ön plan, vurgu
  "safak":  ("#1c0f24", "#6b2338", "#f08a3c", "#7d3040", "#421a30", "#1a0b19", "#ffd166"),
  "deniz":  ("#04202b", "#0c4654", "#d9a566", "#1c5a64", "#0c3a46", "#041b24", "#ffb84d"),
  "bozkir": ("#241509", "#7a4420", "#eab464", "#8a5227", "#53300f", "#211205", "#ffd98a"),
+ "kar":    ("#0a1424", "#24405f", "#8fa6bf", "#4d6786", "#8ea5c0", "#dbe5ef", "#ffc861"),
  "kizil":  ("#1d0508", "#6d0f18", "#e5533a", "#6a141c", "#3b0a11", "#170406", "#ffd166"),
 }
-def rgb(h): return tuple(int(h[i:i+2], 16) for i in (1, 3, 5))
+def rgb(h): return tuple(h) if not isinstance(h, str) else tuple(int(h[i:i+2], 16) for i in (1, 3, 5))
 class Katman:
     def __init__(s, img, hiz=0, sal=0, x0=0):
         a = np.asarray(img); ys = np.where(a[..., 3].any(1))[0]
@@ -400,5 +401,77 @@ def s_demirci(p, t):
     for _ in range(46):
         w, u = r.uniform(3.3, 6.1), r.uniform(30, 230); x, y = X + 20 + math.cos(w) * u, 1474 + math.sin(w) * u * .9; ln(f, [(x, y), (x + math.cos(w) * 15, y + math.sin(w) * 15)], r.choice(("#ffd166", "#ff9a3c", "#fff0c0")), r.uniform(2, 4))
     return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(c), 26)]
+MUREKKEP = "#0c1524"                                                          # kar üstündeki siluetler
+def okuz(d, x, y, k, c):
+    """Kağnı öküzü (sağa doğru); y = zemin."""
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    pg(d, q((-100,-128),(-60,-138),(0,-132),(38,-150),(62,-146),(84,-132),(108,-130),(134,-112),(140,-94),(128,-84),(106,-90),(88,-86),(76,-58),(52,-48),(-20,-44),(-70,-50),(-98,-62),(-106,-96)), c)
+    for u, w in ((-88,-96),(-64,-52),(42,36),(62,76)): ln(d, q((u,-70),(u+(6 if w>u else -6),-34),(w,0)), c, 15 * k); el(d, *q((w+3,-3))[0], 10 * k, 6 * k, c)
+    ln(d, q((96,-128),(100,-152),(118,-166)), c, 7 * k); ln(d, q((-102,-120),(-116,-88),(-112,-52)), c, 5 * k); el(d, *q((-112,-48))[0], 6 * k, 11 * k, c); ln(d, q((90,-122),(74,-116)), c, 9 * k)
+def teker(d, x, y, r, c, acik):
+    el(d, x, y, r, r, c); el(d, x, y, r * .86, r * .86, acik); el(d, x, y, r * .78, r * .78, c); rc(d, x - r * .8, y - r * .1, x + r * .8, y + r * .1, acik); el(d, x, y, r * .2, r * .2, acik)
+def kagni(d, x, y, k, c, acik, yuk, bebek=False, ortu=None):
+    """Cephane yüklü kağnı ve öküzü; x = tekerlek."""
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    okuz(d, x + 262 * k, y - 8 * k, .98 * k, karis(rgb(c), rgb(acik), .18)); ln(d, q((-150,-92),(130,-92),(312,-128)), c, 13 * k)
+    pg(d, q((-160,-100),(140,-100),(140,-84),(-160,-84)), c)
+    if ortu: pg(d, q((-150,-100),(-146,-158),(-104,-196),(-40,-186),(20,-200),(84,-184),(122,-150),(130,-100)), ortu); [ln(d, q((u,-104),(u+10,-150),(u+2,-184)), karis(rgb(ortu), rgb(c), .35), 4 * k) for u in (-96,-30,36,84)]
+    else:
+        for i, u in enumerate((-146,-54,38)): pg(d, q((u,-100),(u,-154),(u+84,-154),(u+84,-100)), yuk); ln(d, q((u,-127),(u+84,-127)), c, 4 * k); ln(d, q((u+42,-154),(u+42,-100)), c, 4 * k)
+        for u in (-104,-10): pg(d, q((u,-158),(u,-206),(u+84,-206),(u+84,-158)), yuk); ln(d, q((u,-182),(u+84,-182)), c, 4 * k)
+    if bebek: el(d, *q((-8,-212))[0], 44 * k, 22 * k, "#b3262e"); el(d, *q((26,-218))[0], 15 * k, 15 * k, "#f3dcc2"); ln(d, q((-34,-226),(-26,-200)), "#ffd98a", 4 * k); ln(d, q((-10,-232),(-4,-194)), "#ffd98a", 4 * k)
+    for u in (-154,-80,-6,68,136): ln(d, q((u,-88),(u,-132)), c, 7 * k)
+    teker(d, x - 6 * k, y - 50 * k, 56 * k, c, acik); okuz(d, x + 312 * k, y, 1.06 * k, c); ln(d, q((336,-152),(358,-110)), acik, 7 * k)
+def kadin(d, x, y, k, c, ortu, bebek=False):
+    """Yürüyen köylü kadın: yazma, uzun etek, elinde değnek."""
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    ln(d, q((-14,-20),(-26,0)), c, 13 * k); ln(d, q((18,-20),(30,0)), c, 13 * k)
+    pg(d, q((-22,-120),(20,-120),(36,-66),(44,-14),(-40,-14),(-32,-70)), c); pg(d, q((-26,-176),(18,-178),(28,-150),(24,-112),(-26,-112),(-32,-148)), c)
+    pg(d, q((-30,-172),(-26,-206),(-8,-226),(14,-224),(24,-206),(22,-190),(30,-168),(6,-150),(-30,-136),(-46,-146)), ortu); el(d, *q((13,-203))[0], 11 * k, 14 * k, "#e9cdb0")
+    ln(d, q((6,-162),(38,-138),(58,-146)), c, 13 * k); ln(d, q((60,-206),(56,0)), "#3a2616", 6 * k)
+    if bebek: el(d, *q((-34,-146))[0], 20 * k, 34 * k, "#b3262e"); el(d, *q((-34,-176))[0], 13 * k, 13 * k, "#f3dcc2")
+def _dag(p, t, n=5):
+    a, d = tuval(); r = random.Random(t); x = -80
+    while x < AW + 80:                                                       # karlı dağlar, çamlar
+        w, h = r.uniform(300, 460), r.uniform(170, 300); pg(d, [(x, 1400), (x + w / 2, 1330 - h), (x + w, 1400)], _k(p, 0)); u = x + w / 2; v = 1330 - h
+        pg(d, [(u, v), (u + w * .13, v + h * .33), (u + w * .05, v + h * .28), (u, v + h * .4), (u - w * .06, v + h * .27), (u - w * .13, v + h * .35)], p[5]); x += w * .62
+    rc(d, 0, 1380, AW, H, _k(p, 0)); return a
+def _cam(d, x, y, k, c, kar):
+    rc(d, x - 5 * k, y - 20 * k, x + 5 * k, y, c)
+    for i, (w, h) in enumerate(((52, 0), (42, 36), (30, 70))): pg(d, [(x - w*k, y - (14+h)*k), (x, y - (84+h)*k), (x + w*k, y - (14+h)*k)], c); pg(d, [(x - w*.42*k, y - (54+h)*k), (x, y - (84+h)*k), (x + w*.42*k, y - (54+h)*k), (x, y - (62+h)*k)], kar)
+def s_kagni(p, t, tek=False):
+    b, e = tuval(); r = random.Random(t); tepe(e, 1500, 40, _k(p, 1), t + 1); c1 = karis(rgb(MUREKKEP), rgb(_k(p, 1)), .35)
+    for x in (60, 170, 880, 1010, 1130, 1200): _cam(e, x, 1520 + r.uniform(-14, 14), r.uniform(.8, 1.25), c1, p[5])
+    if not tek: [(kagni(e, x, 1530, .42, c1, _k(p, 1), karis(rgb("#8a6a3e"), rgb(_k(p, 1)), .3)), kadin(e, x + 225, 1530, .5, c1, "#8d3a45")) for x in (120, 480, 840)]
+    c, f = tuval(); tepe(f, 1738, 14, p[5], t + 2)
+    kagni(f, 390, 1738, 1.06, MUREKKEP, "#5a7391", "#8a6a3e", tek, "#6d3f52" if tek else None); kadin(f, 985, 1742, 1.18, MUREKKEP, "#b3262e")
+    ln(f, [(0, 1772), (400, 1768)], _k(p, 1), 8); ln(f, [(0, 1812), (300, 1806)], _k(p, 1), 8)
+    return [Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 14), Katman(bitir(c), 24)]
+def s_yalniz(p, t): return s_kagni(p, t, True)
+def s_inebolu(p, t):
+    """İnebolu kıyısı: açıkta vapur, kıyıya cephane taşıyan kayıklar."""
+    a, d = tuval(); su(d, 1360, rgb(_k(p, 0)), rgb(p[5]), t); k = karis(rgb(MUREKKEP), rgb(_k(p, 0)), .25)
+    pg(d, [(330, 1330), (850, 1330), (810, 1392), (370, 1392)], k); rc(d, 470, 1282, 700, 1332, k); rc(d, 560, 1200, 604, 1284, k); rc(d, 560, 1216, 604, 1230, "#b3262e"); ln(d, [(400, 1332), (400, 1190)], k, 6); ln(d, [(780, 1332), (780, 1200)], k, 6); [el(d, x, 1352, 6, 6, p[6]) for x in range(420, 800, 52)]
+    for i in range(7): el(d, 570 - i * 34, 1180 - i * 17, 22 + i * 6, 17 + i * 5, karis(rgb(p[1]), rgb(k), .35))
+    b, e = tuval()
+    for x, y in ((250, 1520), (640, 1560), (1010, 1515)):                    # kayıklar
+        pg(e, [(x-125, y-34), (x+130, y-40), (x+88, y+14), (x-84, y+14)], MUREKKEP); [pg(e, [(x+u, y-40), (x+u, y-72), (x+u+46, y-72), (x+u+46, y-40)], "#8a6a3e") for u in (-50, 2)]
+        for u in (-86, 78): el(e, x+u, y-104, 13, 14, MUREKKEP); pg(e, [(x+u-19, y-36), (x+u-14, y-88), (x+u+14, y-88), (x+u+19, y-36)], MUREKKEP); ln(e, [(x+u, y-74), (x+u+(-46 if u<0 else 46), y-52), (x+u+(-92 if u<0 else 92), y+24)], MUREKKEP, 7)
+    c, f = tuval(); tepe(f, 1740, 16, p[5], t + 2)
+    for x, y in ((170, 1744), (262, 1744), (216, 1696), (930, 1744), (1022, 1744)): rc(f, x, y - 46, x + 86, y, "#8a6a3e"); ln(f, [(x, y - 23), (x + 86, y - 23)], MUREKKEP, 4)
+    kadin(f, 470, 1748, 1.02, MUREKKEP, "#b3262e"); kadin(f, 760, 1748, 1.0, MUREKKEP, "#e6dcc8")
+    return [Katman(bitir(a), 5), Katman(bitir(b), 16, 5), Katman(bitir(c), 26)]
+def s_kisla(p, t):
+    """Kar altında Kastamonu kışlası, kapıda duran kağnı."""
+    b, e = tuval(); k = karis(rgb(MUREKKEP), rgb(_k(p, 0)), .35); tepe(e, 1590, 14, _k(p, 1), t + 1)
+    rc(e, 150, 1370, AW - 150, 1600, k); pg(e, [(120, 1374), (190, 1312), (AW - 190, 1312), (AW - 120, 1374)], p[5]); rc(e, 500, 1270, 740, 1600, k); pg(e, [(476, 1276), (620, 1196), (764, 1276)], p[5])
+    for y in (1400, 1492):
+        for x in list(range(190, 470, 70)) + list(range(790, 1070, 70)): rc(e, x, y, x + 32, y + 52, p[6])
+    el(e, 620, 1500, 46, 46, p[6]); rc(e, 574, 1500, 666, 1600, p[6]); [rc(e, x, 1330, x + 30, 1386, p[6]) for x in (540, 605, 670)]
+    c, f = tuval(); tepe(f, 1742, 12, p[5], t + 2); kagni(f, 420, 1742, .92, MUREKKEP, "#5a7391", "#8a6a3e", True, "#6d3f52")
+    for x in (930, 1030):                                                    # nöbetçiler, ellerinde fener
+        el(f, x, 1562, 17, 20, MUREKKEP); pg(f, [(x-20, 1555), (x-16, 1526), (x+16, 1526), (x+20, 1555)], MUREKKEP); pg(f, [(x-24, 1588), (x+24, 1588), (x+36, 1712), (x-36, 1712)], MUREKKEP); rc(f, x-20, 1708, x-6, 1744, MUREKKEP); rc(f, x+6, 1708, x+20, 1744, MUREKKEP); ln(f, [(x-14, 1606), (x-58, 1636)], MUREKKEP, 12)
+    el(f, 870, 1664, 34, 34, karis(rgb(p[6]), rgb(p[5]), .55)); rc(f, 860, 1644, 880, 1680, p[6]); ln(f, [(870, 1636), (870, 1646)], MUREKKEP, 4)
+    return [Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 11), Katman(bitir(c), 20)]
 SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
-GUNESSIZ = {"harita", "tablet", "harfler", "sandik"}
+GUNESSIZ = {"harita", "tablet", "harfler", "sandik", "kagni", "yalniz", "inebolu", "kisla"}

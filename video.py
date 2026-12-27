@@ -53,7 +53,8 @@ class Sahne:
             while s.nf.getlength(s.yaz(s.sayi)) > GEN: s.nf = ImageFont.truetype(BASLIK, s.nf.size - 10)
             y += 490 * s.nf.size / 400
         s.soz, _ = dizgi(v["yazi"], s.vurgu, y, ALT, 116 if s.sayi is not None else 168)
-        r = np.random.default_rng(tohum); s.toz = np.c_[r.uniform(0, W, 46), r.uniform(0, H, 46), r.uniform(12, 60, 46), r.uniform(1.5, 4.5, 46), r.uniform(0, 6, 46)]
+        s.yagis = v.get("palet") == "kar"; r = np.random.default_rng(tohum); s.toz = np.c_[r.uniform(0, W, 46), r.uniform(0, H, 46), r.uniform(12, 60, 46), r.uniform(1.5, 4.5, 46), r.uniform(0, 6, 46)]
+        if s.yagis: s.toz = np.c_[r.uniform(0, W, 230), r.uniform(0, H, 230), r.uniform(90, 260, 230), r.uniform(1.5, 6, 230), r.uniform(0, 6, 230)]
     def yaz(s, n): return (str(int(n)) if s.v.get("yil") else f"{int(n):,}".replace(",", ".")) + s.v.get("ek", "")
     def kare(s, t, ilk=False):
         z = 1.0 + .05 * (1 - yumusak(t / .5)) + .012 * t / s.sure
@@ -65,8 +66,8 @@ class Sahne:
             te = cv2.warpAffine(a.ters, M, (W, hh), borderMode=cv2.BORDER_REPLICATE if a.y1 >= H else cv2.BORDER_CONSTANT, borderValue=(255,)*3)
             r = k[a.y0:a.y1]; r[:] = cv2.add(cv2.multiply(r, te, scale=1/255), re)
         for x, y, h, b, q in s.toz:
-            yy = (y - h * t) % H; xx = (x + 26 * math.sin(t * .8 + q)) % W
-            cv2.circle(k, (int(xx * 8), int(yy * 8)), int(b * 8), s.vurgu, -1, cv2.LINE_AA, 3)
+            yy = (y - h * t) % H; xx = (x + 26 * math.sin(t * .8 + q) - (h * .45 * t if s.yagis else 0)) % W
+            cv2.circle(k, (int(xx * 8), int(yy * 8)), int(b * 8), (238, 244, 250) if s.yagis else s.vurgu, -1, cv2.LINE_AA, 3)
         if z > 1.0005: k = cv2.warpAffine(k, np.float32([[z, 0, W/2*(1-z)], [0, z, 1400*(1-z)]]), (W, H))
         if s.et is not None:
             a = 1 if ilk else yumusak(t / .3); bas(k, s.et, SOL - 14, UST - 122, a); cv2.rectangle(k, (SOL, UST - 38), (SOL + int(120 * a), UST - 31), s.vurgu, -1)
