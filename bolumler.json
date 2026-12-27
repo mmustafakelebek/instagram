@@ -228,5 +228,14 @@
   {"ust": "Dağlarda", "yazi": "Akıncı müfrezesinde *savaştı*", "sahne": "akinci", "palet": "gece", "ses": "Akıncı müfrezesiyle, işgale karşı savaştı."},
   {"ust": "17 Mart 1922", "yazi": "Arkadaşları için *öne atıldı*", "sahne": "akinci", "palet": "kizil", "ses": "Kocayayla'da, geri çekilen arkadaşlarına cesaret vermek için öne atıldı."},
   {"ust": "Kocayayla", "sayi": 20, "yazi": "yaşında *şehit düştü*", "sahne": "efeler", "palet": "gece", "ses": "O gün şehit düştü. Henüz yirmi yaşındaydı."},
-  {"yazi": "Onu *tek kelimeyle* anlat", "sahne": "akinci", "palet": "safak", "ses": "Sen Makbule'yi tek kelimeyle nasıl anlatırsın?"}]}
+  {"yazi": "Onu *tek kelimeyle* anlat", "sahne": "akinci", "palet": "safak", "ses": "Sen Makbule'yi tek kelimeyle nasıl anlatırsın?"}]},
+{"id": "tugrul-bey", "aciklama": "Kılıçtan önce susuzluk yendi: Dandanakan, 1040.\n\nSelçuklular, Sultan Mesud'un güçlü Gazneli ordusunun yolundaki su kuyularını kapattı. Zaferin ardından Tuğrul Bey sultan ilan edildi. 1055'te halifenin davetiyle Bağdat'a girdi.\n\nSence savaşı ne kazandırır: güç mü, akıl mı?\n\nSelçuklu ve Beylikler, 1. bölüm. Sıradaki: Alp Arslan.", "etiketler": "#tarih #türktarihi #tuğrulbey #selçuklu #dandanakan", "sahneler": [
+  {"ust": "Tuğrul Bey", "yazi": "Koca orduyu *susuzluk* yendi", "sahne": "kuyu", "palet": "col", "ses": "Koca bir orduyu, kılıçtan önce susuzluk yendi."},
+  {"ust": "Selçuklular", "yazi": "Horasan'da *yurt arıyorlardı*", "sahne": "goc", "palet": "bozkir", "ses": "Selçuklular Horasan'da yurt arıyordu. Başlarında Tuğrul ve Çağrı Bey vardı."},
+  {"ust": "Gazneliler", "yazi": "Sultan Mesud onları *atmak istedi*", "sahne": "gazneli", "palet": "safak", "ses": "Gazneli Sultan Mesud, onları Horasan'dan atmak istedi."},
+  {"ust": "Çöl planı", "yazi": "Yoldaki *kuyuları kapattılar*", "sahne": "kuyu", "palet": "bozkir", "ses": "Selçuklular çöle çekildi ve yoldaki su kuyularını kapattı."},
+  {"ust": "23 Mayıs 1040", "yazi": "*Dandanakan'da* zafer", "sahne": "selcuklu", "palet": "kizil", "ses": "Susuz kalan Gazneli ordusu, Dandanakan'da yenildi."},
+  {"ust": "Büyük Selçuklu", "yazi": "Tuğrul Bey *sultan* ilan edildi", "sahne": "kurultay", "palet": "gece", "ses": "Zaferden sonra, Tuğrul Bey sultan ilan edildi."},
+  {"ust": "1055, Bağdat", "yazi": "*Halife* onu davet etti", "sahne": "bagdat", "palet": "safak", "ses": "Bin elli beşte, halifenin davetiyle Bağdat'a girdi."},
+  {"yazi": "Güç mü, *akıl mı?*", "sahne": "selcuklu", "palet": "col", "ses": "Sence savaşı ne kazandırır? Güç mü, akıl mı?"}]}
 ]
