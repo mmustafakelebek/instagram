@@ -173,12 +173,60 @@
   {"ust": "Yeni inanç", "yazi": "*Maniheizm* devlet dini oldu", "sahne": "otag", "palet": "gece", "ses": "Maniheizm'i devlet dini yaptı."},
   {"ust": "779 dolayları", "yazi": "Çin'e sefer isterken *devrildi*", "sahne": "otag", "palet": "kizil", "ses": "Yıllar sonra Çin'e sefer istedi. Veziri karşı çıktı, onu devirip öldürttü."},
   {"yazi": "Din mi, *siyaset mi?*", "sahne": "atlilar", "palet": "gece", "ses": "Sence onu ne devirdi? Din mi, siyaset mi?"}]},
-{"id": "serife-baci", "aciklama": "Karda bir kağnı, üstünde cephane ve dokuz aylık bir bebek.\n\nAnlatılana göre Şerife Bacı, 1921'de İnebolu'dan Kastamonu'ya cephane taşırken donarak hayatını kaybetti. Örtüsünü cephanenin ve bebeğinin üstüne sermişti.\n\nBu hikâyeyi bilmeyen birine gönder.\n\nMillî Mücadele Kahramanları.\n\nNot: Olay anılara ve anlatılara dayanır. Ölüm tarihi kaynaklarda Şubat ve Aralık 1921 olarak değişir.", "etiketler": "#tarih #türktarihi #şerifebacı #millimücadele #kastamonu", "sahneler": [
+{"id": "serife-baci", "aciklama": "Karda bir kağnı, üstünde cephane ve dokuz aylık bir bebek.\n\nAnlatılana göre Şerife Bacı, 1921'de İnebolu'dan Kastamonu'ya cephane taşırken donarak hayatını kaybetti. Örtüsünü cephanenin ve bebeğinin üstüne sermişti.\n\nBu hikâyeyi bilmeyen birine gönder.\n\nMillî Mücadele Kahramanları, 6. bölüm. Sıradaki: Gördesli Makbule.\n\nNot: Olay anılara ve anlatılara dayanır. Ölüm tarihi kaynaklarda Şubat ve Aralık 1921 olarak değişir.", "etiketler": "#tarih #türktarihi #şerifebacı #millimücadele #kastamonu", "sahneler": [
   {"ust": "Şerife Bacı", "yazi": "Karda bir anne, *bir kağnı*", "sahne": "yalniz", "palet": "kar", "ses": "Karda bir kağnı. Üstünde cephane ve bir bebek var."},
   {"ust": "1921, İnebolu", "yazi": "Cephane *denizden* geliyordu", "sahne": "inebolu", "palet": "kar", "ses": "Bin dokuz yüz yirmi birde, cephane İnebolu'ya denizden geliyordu."},
   {"ust": "İstiklal Yolu", "yazi": "Oradan *kağnılarla* cepheye", "sahne": "kagni", "palet": "kar", "ses": "Oradan Kastamonu'ya kağnılarla taşınıyordu. Yolda kadınlar, yaşlılar da vardı."},
   {"ust": "Anlatılana göre", "yazi": "Şerife Bacı *bebeğiyle* yola çıktı", "sahne": "kagni", "palet": "kar", "ses": "Anlatılana göre, Şerife Bacı dokuz aylık bebeğiyle yola çıktı."},
   {"ust": "Kar bastırınca", "yazi": "Örtüsünü *cephaneye ve bebeğine* serdi", "sahne": "yalniz", "palet": "kar", "ses": "Örtüsünü, cephanenin ve bebeğinin üstüne serdi."},
   {"ust": "Kastamonu kışlası", "yazi": "O donarak öldü. *Bebeği yaşadı*", "sahne": "kisla", "palet": "kar", "ses": "Kışlanın yakınında donarak can verdi. Bebeği kurtarıldı."},
-  {"yazi": "Bu hikâyeyi *kime anlatırdın?*", "sahne": "kagni", "palet": "kar", "ses": "Adını bugün anıtlar yaşatıyor. Sen bu hikâyeyi kime anlatırdın?"}]}
+  {"yazi": "Bu hikâyeyi *kime anlatırdın?*", "sahne": "kagni", "palet": "kar", "ses": "Adını bugün anıtlar yaşatıyor. Sen bu hikâyeyi kime anlatırdın?"}]},
+{"id": "yoruk-ali-efe", "aciklama": "62 kişi, gece bir demiryolu köprüsüne yürüdü.\n\nYörük Ali Efe ve arkadaşları, 16 Haziran 1919'da Aydın Sultanhisar yakınındaki Malgaç Köprüsü'nü ve karakolu bastı. Efenin Yenipazar'daki evi bugün müze.\n\nSence cesaret bulaşıcı mı?\n\nMillî Mücadele Kahramanları, 1. bölüm. Sıradaki: Sütçü İmam.", "etiketler": "#tarih #türktarihi #millimücadele #yörükaliefe #aydın", "sahneler": [
+  {"ust": "Yörük Ali Efe", "sayi": 62, "yazi": "kişi, bir *köprüye* yürüdü", "sahne": "malgac", "palet": "gece", "ses": "Altmış iki kişi, gece karanlığında bir köprüye yürüdü."},
+  {"ust": "27 Mayıs 1919", "yazi": "Aydın *işgal edildi*", "sahne": "kasaba", "palet": "kizil", "ses": "Yirmi yedi Mayıs bin dokuz yüz on dokuzda, Aydın işgal edildi."},
+  {"ust": "Efeler", "yazi": "Yörük Ali *direnişe katıldı*", "sahne": "efeler", "palet": "safak", "ses": "Genç efe Yörük Ali, arkadaşlarıyla direnişe katıldı."},
+  {"ust": "16 Haziran 1919", "yazi": "Hedef *Malgaç Köprüsü*", "sahne": "malgac", "palet": "deniz", "ses": "Hedef, Malgaç demiryolu köprüsü ve yanındaki karakoldu."},
+  {"ust": "Baskın", "yazi": "Karakol basıldı, *köprü tahrip edildi*", "sahne": "malgacates", "palet": "gece", "ses": "Karakolu bastılar. Köprüyü ve demiryolunu tahrip ettiler."},
+  {"ust": "Yenipazar", "yazi": "Halk ona *Efelerin Efesi* dedi", "sahne": "efeler", "palet": "bozkir", "ses": "Halk ona Efelerin Efesi dedi. Evi bugün müze."},
+  {"yazi": "Cesaret *bulaşıcı mı?*", "sahne": "efeler", "palet": "kizil", "ses": "Sence cesaret bulaşıcı mı?"}]},
+{"id": "sutcu-imam", "aciklama": "Maraş'ta ilk kurşunu, süt satan bir imam attı.\n\n31 Ekim 1919'da askerler, Uzunoluk Hamamı'ndan çıkan kadınlara saldırdı. Sütçü İmam'ın kurşunu, Maraş direnişinin başlangıcı sayılıyor.\n\nSen orada olsan ne yapardın?\n\nMillî Mücadele Kahramanları, 2. bölüm. Sıradaki: Şahin Bey.", "etiketler": "#tarih #türktarihi #millimücadele #sütçüimam #kahramanmaraş", "sahneler": [
+  {"ust": "Sütçü İmam", "yazi": "İlk kurşunu *bir sütçü* attı", "sahne": "sokak", "palet": "safak", "ses": "Maraş'ta ilk kurşunu, süt satan bir imam attı."},
+  {"ust": "31 Ekim 1919", "yazi": "Maraş *işgal altındaydı*", "sahne": "kasaba", "palet": "kizil", "ses": "Otuz bir Ekim bin dokuz yüz on dokuz. Maraş işgal altındaydı."},
+  {"ust": "Uzunoluk", "yazi": "Askerler *kadınlara* saldırdı", "sahne": "sokakolay", "palet": "bozkir", "ses": "Askerler, Uzunoluk Hamamı'ndan çıkan kadınlara saldırdı."},
+  {"ust": "Karşı çıkanlar", "yazi": "Çakmakçı Said *vuruldu*", "sahne": "sokakolay", "palet": "kizil", "ses": "Karşı çıkanlardan Çakmakçı Said vuruldu."},
+  {"ust": "Yandaki dükkân", "yazi": "Sütçü İmam *silahını çekti*", "sahne": "sutcu", "palet": "gece", "ses": "Yandaki dükkândan Sütçü İmam çıktı ve silahını ateşledi."},
+  {"ust": "O günden sonra", "yazi": "Maraş'ta *direniş* başladı", "sahne": "kasaba", "palet": "safak", "ses": "Bu kurşun, Maraş direnişinin başlangıcı sayılıyor."},
+  {"yazi": "Sen olsan *ne yapardın?*", "sahne": "sokak", "palet": "gece", "ses": "Sen orada olsan ne yapardın?"}]},
+{"id": "sahin-bey", "aciklama": "\"Düşman cesedimi çiğnemeden Antep'e giremez.\"\n\nŞahin Bey, Kilis-Antep yolunu tuttu. Dört gün direndi ve 28 Mart 1920'de Elmalı Köprüsü'nde şehit düştü.\n\nBu sözü daha önce duymuş muydun?\n\nMillî Mücadele Kahramanları, 3. bölüm. Sıradaki: Nezahat Onbaşı.", "etiketler": "#tarih #türktarihi #millimücadele #şahinbey #gaziantep", "sahneler": [
+  {"ust": "Şahin Bey", "yazi": "Köprüde *tek başına* kaldı", "sahne": "elmali", "palet": "kizil", "ses": "Köprüde tek başına kaldı, yine de geri çekilmedi."},
+  {"ust": "Antep, 1920", "yazi": "İşgalciler *Kilis'ten* yardım bekliyordu", "sahne": "kasaba", "palet": "bozkir", "ses": "Antep'teki Fransız birlikleri, Kilis'ten yardım bekliyordu."},
+  {"ust": "Kilis yolu", "yazi": "Yolu *Şahin Bey* tuttu", "sahne": "elmalicok", "palet": "safak", "ses": "Bu yolu kapatma görevi Şahin Bey'e verildi."},
+  {"ust": "Şubat 1920", "yazi": "Birlikleri *iki kez* durdurdu", "sahne": "konvoy", "palet": "bozkir", "ses": "Şubat ayında, gelen birlikleri iki kez durdurdu."},
+  {"ust": "Mart 1920", "sayi": 8000, "yazi": "kişilik *kuvvet* yola çıktı", "sahne": "konvoy", "palet": "kizil", "ses": "Martta, yaklaşık sekiz bin kişilik bir kuvvet yola çıktı."},
+  {"ust": "28 Mart 1920", "yazi": "Elmalı Köprüsü'nde *şehit düştü*", "sahne": "elmali", "palet": "gece", "ses": "Dört gün direndi. Elmalı Köprüsü'nde şehit düştü."},
+  {"ust": "Sözü", "yazi": "Cesedimi *çiğnemeden* giremez", "sahne": "elmali", "palet": "safak", "ses": "Düşman cesedimi çiğnemeden Antep'e giremez demişti. Bu sözü duymuş muydun?"}]},
+{"id": "nezahat-onbasi", "aciklama": "70. Alay'da küçük bir kız vardı: Nezahat.\n\nAnnesini kaybedince, alay komutanı babasıyla cephede büyüdü. 12 yaşında onbaşı oldu.\n\n12 yaşında sen ne yapıyordun?\n\nMillî Mücadele Kahramanları, 4. bölüm. Sıradaki: Kara Fatma.\n\nNot: Cepheye gittiği yaş kaynaklarda 8 veya 9 olarak geçer. Madalyasını sonradan alıp almadığı da kaynaklarda farklı anlatılır.", "etiketler": "#tarih #türktarihi #millimücadele #nezahatonbaşı #kadınkahramanlar", "sahneler": [
+  {"ust": "Nezahat Onbaşı", "yazi": "Alayda *küçük bir kız* vardı", "sahne": "nezahat", "palet": "safak", "ses": "Yetmişinci Alay'da küçük bir kız vardı. Adı Nezahat'tı."},
+  {"ust": "Çocukluğu", "yazi": "Annesini *veremden* kaybetti", "sahne": "ordugah", "palet": "gece", "ses": "Annesini veremden kaybetti. Babası onu yanına aldı."},
+  {"ust": "Babası", "yazi": "Babası *alay komutanıydı*", "sahne": "ordugah", "palet": "bozkir", "ses": "Babası Hafız Halit Bey, alayın komutanıydı."},
+  {"ust": "Cephede", "yazi": "Ata binmeyi *cephede* öğrendi", "sahne": "nezahat", "palet": "bozkir", "ses": "Cephede büyüdü. Ata binmeyi ve silah kullanmayı öğrendi."},
+  {"ust": "Rütbesi", "sayi": 12, "yazi": "yaşında *onbaşı* oldu", "sahne": "ordugah", "palet": "kizil", "ses": "On iki yaşında onbaşı oldu. Alayına kızlı alay dediler."},
+  {"ust": "Meclis, 1921", "yazi": "Ona *madalya* önerildi", "sahne": "meclis", "palet": "safak", "ses": "Meclis'te ona madalya verilmesi önerildi. Karar o yıllarda uygulanamadı."},
+  {"yazi": "12 yaşında *ne yapıyordun?*", "sahne": "nezahat", "palet": "kizil", "ses": "Sen on iki yaşında ne yapıyordun?"}]},
+{"id": "kara-fatma", "aciklama": "300 kişilik müfrezenin komutanı bir kadındı.\n\nErzurumlu Fatma Seher Erden, Millî Mücadele'de İzmit ve Bursa çevresinde savaştı, üsteğmenliğe yükseldi. Emekli maaşını Kızılay'a bağışladı.\n\nAdını daha önce duymuş muydun?\n\nMillî Mücadele Kahramanları, 5. bölüm. Sıradaki: Şerife Bacı.", "etiketler": "#tarih #türktarihi #millimücadele #karafatma #kadınkahramanlar", "sahneler": [
+  {"ust": "Kara Fatma", "sayi": 300, "yazi": "kişiye *bir kadın* komuta etti", "sahne": "karafatma", "palet": "kizil", "ses": "Üç yüz kişilik bir müfreze. Komutanı bir kadındı."},
+  {"ust": "Erzurum", "yazi": "Asıl adı *Fatma Seher*", "sahne": "kasaba", "palet": "gece", "ses": "Asıl adı Fatma Seher'di. Erzurum'da doğdu."},
+  {"ust": "Sivas, 1919", "yazi": "Mustafa Kemal'den *görev aldı*", "sahne": "mufreze", "palet": "safak", "ses": "Sivas'ta Mustafa Kemal'le görüştü ve cephe için görev aldı."},
+  {"ust": "Müfrezesi", "yazi": "Kadın erkek *birlikte* savaştılar", "sahne": "mufreze", "palet": "bozkir", "ses": "Müfrezesinde kadınlar ve erkekler birlikte savaştı."},
+  {"ust": "İzmit ve Bursa", "yazi": "*Üsteğmenliğe* yükseldi", "sahne": "karafatma", "palet": "safak", "ses": "İzmit ve Bursa çevresinde çarpıştı. Üsteğmenliğe yükseldi."},
+  {"ust": "Savaştan sonra", "yazi": "Maaşını *Kızılay'a* bağışladı", "sahne": "mufreze", "palet": "gece", "ses": "Savaştan sonra, emekli maaşını Kızılay'a bağışladı."},
+  {"yazi": "Adını *duymuş muydun?*", "sahne": "karafatma", "palet": "bozkir", "ses": "Sen onun adını daha önce duymuş muydun?"}]},
+{"id": "gordesli-makbule", "aciklama": "Eşi savaşa gidiyordu. Makbule evde kalmayı reddetti.\n\nGördesli Makbule, eşi Halil Efe'yle akıncı müfrezesine katıldı. 17 Mart 1922'de Kocayayla'da, henüz 20 yaşındayken şehit düştü.\n\nOnu tek kelimeyle nasıl anlatırsın?\n\nMillî Mücadele Kahramanları, 7. bölüm. Serinin son bölümü.\n\nNot: Doğum yılı 1902 kabul edilirse 20 yaşındadır; bazı kaynaklar 21 der.", "etiketler": "#tarih #türktarihi #millimücadele #gördeslimakbule #kadınkahramanlar", "sahneler": [
+  {"ust": "Gördesli Makbule", "yazi": "Evde kalmayı *reddetti*", "sahne": "makbule", "palet": "safak", "ses": "Eşi savaşa gidiyordu. Makbule evde kalmayı reddetti."},
+  {"ust": "Gördes", "yazi": "Ona *Asker Makbule* derlerdi", "sahne": "akinci", "palet": "bozkir", "ses": "Küçük yaşta ata binmeyi öğrenmişti. Ona Asker Makbule derlerdi."},
+  {"ust": "Akıncılar", "yazi": "Halil Efe'yle *dağa çıktı*", "sahne": "makbule", "palet": "gece", "ses": "Eşi Halil Efe'yle birlikte dağa çıktı."},
+  {"ust": "Dağlarda", "yazi": "Akıncı müfrezesinde *savaştı*", "sahne": "akinci", "palet": "gece", "ses": "Akıncı müfrezesiyle, işgale karşı savaştı."},
+  {"ust": "17 Mart 1922", "yazi": "Arkadaşları için *öne atıldı*", "sahne": "akinci", "palet": "kizil", "ses": "Kocayayla'da, geri çekilen arkadaşlarına cesaret vermek için öne atıldı."},
+  {"ust": "Kocayayla", "sayi": 20, "yazi": "yaşında *şehit düştü*", "sahne": "efeler", "palet": "gece", "ses": "O gün şehit düştü. Henüz yirmi yaşındaydı."},
+  {"yazi": "Onu *tek kelimeyle* anlat", "sahne": "akinci", "palet": "safak", "ses": "Sen Makbule'yi tek kelimeyle nasıl anlatırsın?"}]}
 ]

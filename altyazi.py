@@ -6,6 +6,7 @@ BIR = {"bir":1,"iki":2,"üç":3,"dört":4,"beş":5,"altı":6,"yedi":7,"sekiz":8,
 EK = "den|dan|ten|tan|de|da|te|ta|li|lı|lu|lü"; AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 kucuk = lambda s: s.replace("I", "ı").replace("İ", "i").lower()
 def _sayi(w):
+    if kucuk(w).strip(".,!?:;") in ("ondan", "onda", "onlar", "onları"): return None
     m = re.fullmatch(rf"({'|'.join(sorted(BIR, key=len, reverse=True))})({EK})?([.,!?:;]*)", kucuk(w))
     return (BIR[m[1]], m[2] or "", m[3]) if m else None
 def parcala(metin):
