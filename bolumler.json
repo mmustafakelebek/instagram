@@ -108,5 +108,13 @@
   {"sayi": 158, "yazi": "milletvekili oy verdi. *Hepsi evet.*", "sahne": "sandik", "palet": "kizil", "ses": "Yüz elli sekiz milletvekili oy verdi. Hepsi evet dedi."},
   {"ust": "Aynı akşam", "yazi": "*Mustafa Kemal* ilk cumhurbaşkanı seçildi", "sahne": "meclis", "palet": "safak", "ses": "Aynı akşam Mustafa Kemal, ilk cumhurbaşkanı seçildi."},
   {"sayi": 101, "yazi": "pare top atışı *geceyi* böldü", "sahne": "kasaba", "palet": "kizil", "ses": "Yüz bir pare top atışı geceyi böldü."},
-  {"yazi": "*Yaşasın Cumhuriyet!*", "sahne": "meclis", "palet": "kizil", "ses": "Yaşasın Cumhuriyet!"}]}
+  {"yazi": "*Yaşasın Cumhuriyet!*", "sahne": "meclis", "palet": "kizil", "ses": "Yaşasın Cumhuriyet!"}]},
+{"id": "mete-han", "aciklama": "Çin imparatoru, Mete Han'ın çemberinden nasıl kurtuldu?\n\nMilattan önce 200'de, Baideng'de Han imparatoru Gaozu ordusuyla kuşatıldı. Çin kaynaklarına göre çareyi Mete'nin eşine gizlice hediye göndermekte buldu.\n\nSen olsan çemberi açar mıydın?\n\nBozkırın Hükümdarları, 1. bölüm. Sıradaki: Çiçi Yabgu.\n\nNot: Mete'nin yönettiği Hiung-nu, Türk tarih yazımında Asya Hun Devleti olarak anılır; kökeni tarihçiler arasında tartışmalıdır.", "etiketler": "#tarih #türktarihi #metehan #hunlar #bozkırınhükümdarları", "sahneler": [
+  {"ust": "Mete Han", "yazi": "Çin imparatoru *kuşatıldı.* Kaçış yoktu", "sahne": "cember", "palet": "kizil", "ses": "Çin imparatoru kuşatılmıştı. Karşısında Mete Han vardı."},
+  {"ust": "MÖ 209", "yazi": "Babasını devirip *Hun tahtına* çıktı", "sahne": "otag", "palet": "gece", "ses": "Milattan önce iki yüz dokuzda, babasını devirip Hun tahtına çıktı."},
+  {"ust": "Islıklı ok", "yazi": "O nereye atarsa, ordu *oraya* attı", "sahne": "oklar", "palet": "safak", "ses": "Islık çalan okunu nereye atarsa, bütün ordusu oraya ok atardı."},
+  {"ust": "Onlu sistem", "yazi": "*10, 100, 1.000, 10.000*", "sahne": "atlilar", "palet": "bozkir", "ses": "Ordusunu onlu sisteme göre kurdu. On, yüz, bin, on bin."},
+  {"ust": "Baideng, MÖ 200", "sayi": 7, "yazi": "gün boyunca *çemberde* kaldı", "sahne": "cember", "palet": "gece", "ses": "Han imparatoru, yedi gün boyunca çemberde kaldı."},
+  {"ust": "Son çare", "yazi": "Mete'nin *eşine* gizlice hediye gönderdi", "sahne": "otag", "palet": "safak", "ses": "Son çare olarak, Mete'nin eşine gizlice hediyeler gönderdi."},
+  {"yazi": "Mete çemberi açtı. *Sen açar mıydın?*", "sahne": "atlilar", "palet": "kizil", "ses": "Mete çemberi açtı, imparator kurtuldu. Sen olsan açar mıydın?"}]}
 ]

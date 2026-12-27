@@ -294,5 +294,56 @@ def s_sandik(p, t):
     f = ImageFont.truetype("fontlar/Anton-Regular.ttf", 130 * S); e.text((x*S, 1550*S), "OY", font=f, fill=p[6], anchor="mm")
     g, h = tuval(); pg(h, [(x-60, 1090), (x+130, 1090), (x+130, 1308), (x-60, 1308)], "#f4e8cf"); [rc(h, x-32, yy, x+102, yy+9, "#b59b74") for yy in (1130, 1165, 1200)]
     return [Katman(bitir(b), 8), Katman(bitir(g), 8, 13)]
+def atli(d, x, y, k, c, mizrak=True, yay=False, fl="#c8202f"):
+    """Dörtnala bozkır süvarisi (sağa doğru)."""
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    pg(d, q((-78,-30),(-60,-46),(-20,-44),(20,-46),(48,-60),(70,-92),(80,-112),(88,-126),(93,-112),(112,-100),(132,-80),(128,-70),(112,-72),(98,-76),(88,-60),(78,-34),(66,-12),(40,-2),(0,2),(-40,2),(-66,-4),(-80,-14)), c)
+    for a in (((56,-14),(92,2),(122,-6),(134,4)), ((44,-6),(76,20),(104,26),(112,36)), ((-62,-10),(-92,14),(-122,12),(-134,24)), ((-50,-4),(-72,28),(-104,38),(-112,48))):
+        ln(d, q(*a[:2]), c, 17 * k); ln(d, q(*a[1:]), c, 10 * k); [el(d, *q(p)[0], 5 * k, 5 * k, c) for p in a[1:]]
+    pg(d, q((-74,-36),(-104,-44),(-138,-30),(-152,-10),(-128,-20),(-100,-24),(-76,-20)), c)
+    pg(d, q((66,-94),(84,-116),(60,-104),(40,-76),(24,-52),(46,-56)), c)
+    pg(d, q((-22,-42),(-18,-92),(-8,-108),(14,-108),(22,-90),(18,-42)), c); el(d, *q((5,-122))[0], 14 * k, 15 * k, c); pg(d, q((-12,-124),(5,-156),(21,-124)), c); pg(d, q((-13,-122),(-22,-104),(-8,-112)), c)
+    ln(d, q((4,-50),(26,-26),(14,4)), c, 13 * k)
+    if yay:
+        ln(d, q((10,-98),(52,-104)), c, 9 * k); ln(d, q((46,-146),(60,-128),(56,-104),(60,-80),(46,-62)), c, 5 * k); ln(d, q((46,-146),(14,-104),(46,-62)), c, 2 * k); ln(d, q((14,-104),(78,-106)), c, 3 * k)
+    elif mizrak:
+        ln(d, q((12,-96),(34,-78)), c, 9 * k); ln(d, q((-44,-44),(118,-190)), c, 5 * k); pg(d, q((110,-190),(134,-206),(122,-180)), c); pg(d, q((104,-178),(60,-176),(74,-162),(48,-150),(90,-164)), fl)
+def otag(d, x, y, k, c, acik, isik):
+    q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
+    pg(d, q((-250,0),(-238,-150),(-60,-268),(60,-268),(238,-150),(250,0)), c); pg(d, q((-60,-266),(-40,-292),(40,-292),(60,-266)), c)
+    for v in (-150, -118): ln(d, q((-238,v),(238,v)), acik, 6 * k)
+    for u in range(-222, 223, 37): pg(d, q((u-13,-134),(u,-146),(u+13,-134),(u,-122)), acik)
+    pg(d, q((-52,0),(-52,-104),(52,-104),(52,0)), acik); pg(d, q((-40,0),(-40,-94),(40,-94),(40,0)), isik)
+    for u in (-330, 330):                                                    # tuğ
+        ln(d, q((u,10),(u,-330)), c, 8 * k); el(d, *q((u,-338))[0], 11 * k, 11 * k, acik)
+        for j in range(3): pg(d, q((u-24,-318+j*52),(u+24,-318+j*52),(u+15,-274+j*52),(u,-262+j*52),(u-15,-274+j*52)), c); ln(d, q((u-24,-318+j*52),(u+24,-318+j*52)), acik, 5 * k)
+def s_atlilar(p, t):
+    a, d = tuval(); tepe(d, 1330, 120, _k(p, 0), t)
+    b, e = tuval(); tepe(e, 1535, 34, _k(p, 1), t + 1); [atli(e, x, 1500 + 10 * (i % 2), .62, _k(p, 1), i % 2 == 0) for i, x in enumerate((110, 330, 560, 790, 1010, 1200))]
+    c, f = tuval(); [atli(f, x, y, 1.35, _k(p, 2), i != 1, i == 1) for i, (x, y) in enumerate(((190, 1660), (620, 1690), (1060, 1655)))]; tepe(f, 1755, 26, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 22, 4), Katman(bitir(c), 44, 7)]
+def s_otag(p, t):
+    a, d = tuval(); tepe(d, 1340, 110, _k(p, 0), t)
+    b, e = tuval(); tepe(e, 1600, 24, _k(p, 1), t + 1); [cadir(e, x, y, .72, _k(p, 1), p[6]) for x, y in ((120, 1590), (1120, 1590))]; otag(e, AW / 2, 1680, 1.12, _k(p, 2), karis(rgb(_k(p, 2)), rgb(p[2]), .45), p[6])
+    c, f = tuval(); tepe(f, 1712, 22, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 11), Katman(bitir(c), 24)]
+def s_oklar(p, t):
+    a, d = tuval(); tepe(d, 1340, 110, _k(p, 0), t); r = random.Random(t)
+    b, e = tuval()
+    for i in range(34):
+        x, y, L = r.uniform(-60, AW), r.uniform(1060, 1330), r.uniform(70, 120); y -= x * .06; w = r.uniform(3, 5)
+        ln(e, [(x, y), (x + L, y - L * .3)], p[2], w); pg(e, [(x + L - 4, y - L*.3 - 9), (x + L + 22, y - L*.3 - 7), (x + L + 2, y - L*.3 + 9)], p[2]); [ln(e, [(x + j, y - j * .3), (x + j - 13, y - j * .3 + o)], p[6], 3) for j in (2, 9, 16) for o in (-6, 12)]
+    c, f = tuval(); [atli(f, x, y, k, _k(p, 2), False, True) for x, y, k in ((170, 1640, 1.1), (560, 1680, 1.35), (980, 1645, 1.1))]; tepe(f, 1750, 26, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 5), Katman(bitir(b), 46), Katman(bitir(c), 26, 5)]
+def s_cember(p, t):
+    """Dağdaki kuşatma: ortada sıkışan ordu, iki yanda süvariler."""
+    a, d = tuval(); pg(d, [(0, 1520), (230, 1400), (430, 1210), (AW/2, 1120), (820, 1220), (1020, 1400), (AW, 1500), (AW, H), (0, H)], _k(p, 0))
+    r = random.Random(t)
+    for x in range(470, 790, 26):
+        y = 1222 + abs(x - AW/2) * .32 + r.uniform(-5, 5); ln(d, [(x + 6, y + 14), (x + 6, y - 78)], _k(p, 1), 3); el(d, x, y - 6, 9, 11, _k(p, 1)); el(d, x, y + 20, 14, 24, _k(p, 1))
+    for x in (520, 625, 730): pg(d, [(x + 6, 1130), (x + 62, 1146), (x + 6, 1168)], "#d8a531"); ln(d, [(x + 6, 1240), (x + 6, 1126)], _k(p, 1), 4)
+    b, e = tuval(); tepe(e, 1560, 30, _k(p, 1), t + 1); [atli(e, x, 1525, .66, _k(p, 1), True) for x in (90, 300, 510, 730, 950, 1160)]
+    c, f = tuval(); [atli(f, x, y, 1.25, _k(p, 2), i % 2 == 0, i % 2 == 1) for i, (x, y) in enumerate(((160, 1685), (600, 1705), (1050, 1680)))]; tepe(f, 1765, 22, _k(p, 2), t + 2)
+    return [Katman(bitir(a), 4), Katman(bitir(b), 20, 4), Katman(bitir(c), 40, 6)]
 SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
 GUNESSIZ = {"harita", "tablet", "harfler", "sandik"}

@@ -23,7 +23,7 @@ def parcala(metin):
             if ek or nok: break
         tek = j == i + 1 and (kucuk(ws[i]).startswith("yüzden") or (kucuk(ws[i]) == "bir" and not (j < len(ws) and any(ws[j].startswith(a) for a in AY))))
         if j > i and not tek:
-            v = top + ara; c.append(((f"{v:,}".replace(",", ".") if v > 2100 else str(v)) + ("'" + ek if ek else "") + nok, ag)); i = j
+            v = top + ara; c.append(((f"{v:,}".replace(",", ".") if v > 2100 or v == 1000 else str(v)) + ("'" + ek if ek else "") + nok, ag)); i = j
         else:
             g = ws[i].replace("~", " "); c.append((g, len(g) + (4 if g[:3] in ("II.", "IV.", "8.3") else 0))); i += 1
     return c
