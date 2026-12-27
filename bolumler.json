@@ -123,7 +123,7 @@
   {"ust": "Batıya", "yazi": "Çiçi *boyun eğmedi*", "sahne": "atlilar", "palet": "bozkir", "ses": "Çiçi Yabgu boyun eğmedi, halkıyla batıya yürüdü."},
   {"ust": "Talas yakınları", "sayi": 500, "yazi": "kişi, *iki yıl* çalıştı", "sahne": "kaleyapi", "palet": "bozkir", "ses": "Talas yakınında bir kale yaptırdı. Beş yüz kişi, iki yıl çalıştı."},
   {"ust": "MÖ 36", "sayi": 40000, "yazi": "kişilik *Han ordusu* kapıda", "sahne": "kale", "palet": "gece", "ses": "Milattan önce otuz altıda, kırk bin kişilik Han ordusu kaleye dayandı."},
-  {"ust": "Son direniş", "yazi": "Kale düştü, *Çiçi öldürüldü*", "sahne": "kale", "palet": "kizil", "ses": "Kale düştü. Çiçi Yabgu, son savaşında öldürüldü."},
+  {"ust": "Son direniş", "yazi": "Kale düştü, *Çiçi öldürüldü*", "sahne": "kale", "palet": "kizil", "ses": "Sonunda surlar aşıldı. Çiçi Yabgu, son savaşında öldürüldü."},
   {"yazi": "Anlaşmak mı, *direnmek mi?*", "sahne": "atlilar", "palet": "safak", "ses": "Sen olsan hangisini seçerdin? Anlaşmak mı, direnmek mi?"}]},
 {"id": "attila", "aciklama": "Roma'yı titreten hükümdar, düğün gecesi öldü.\n\nAttila 452'de İtalya'ya girdi, Papa I. Leo ile görüştükten sonra geri döndü. Tarihçiler bu dönüşte kıtlık ve ikmal sorunlarının da payı olduğunu yazar.\n\nSence onu ne döndürdü: Papa mı, açlık mı?\n\nBozkırın Hükümdarları, 3. bölüm. Sıradaki: Bumin Kağan.\n\nNot: Hunların kökeni tarihçiler arasında tartışmalıdır; burada Türk tarih yazımındaki anlatım esas alındı.", "etiketler": "#tarih #türktarihi #attila #hunlar #bozkırınhükümdarları", "sahneler": [
   {"ust": "Attila", "yazi": "Roma'yı titretti, *düğün gecesi* öldü", "sahne": "ordu", "palet": "kizil", "ses": "Roma'yı titreten hükümdar, düğün gecesi öldü."},
@@ -138,7 +138,7 @@
   {"ust": "Evlilik teklifi", "yazi": "Bağlı olduğu *kağanın kızını* istedi", "sahne": "otag", "palet": "gece", "ses": "Bumin, bağlı olduğu Juan-juan kağanının kızını istedi."},
   {"ust": "Hakaret", "yazi": "Kağan onu *aşağılayıp* reddetti", "sahne": "demirci", "palet": "gece", "ses": "Kağan, sen benim demirci kölemsin dedi ve onu reddetti."},
   {"ust": "İttifak", "yazi": "*Batı Wei* prensesiyle evlendi", "sahne": "kervan", "palet": "safak", "ses": "Bumin yüzünü Çin'e döndü. Bir prensesle evlendi, ittifak kurdu."},
-  {"ust": "552", "yazi": "*Göktürk Kağanlığı* kuruldu", "sahne": "atlilar", "palet": "bozkir", "ses": "Beş yüz elli ikide kağanı yendi ve Göktürk Kağanlığı'nı kurdu."},
+  {"ust": "552", "yazi": "*Göktürk Kağanlığı* kuruldu", "sahne": "atlilar", "palet": "bozkir", "ses": "Beş yüz elli ikide onu yendi, Göktürk Devleti'ni kurdu."},
   {"ust": "Aynı yıl", "yazi": "Bumin öldü, *devleti büyüdü*", "sahne": "otag", "palet": "gece", "ses": "Aynı yıl öldü. Ama kurduğu devlet, bozkırın en büyük gücü oldu."},
   {"yazi": "Sen ne *cevap verirdin?*", "sahne": "demirci", "palet": "safak", "ses": "Sana böyle diyen birine, sen ne cevap verirdin?"}]},
 {"id": "istemi-yabgu", "aciklama": "Göktürk elçisi, ipek için İstanbul'a kadar gitti.\n\nİstemi Yabgu, Göktürklerin batı kanadını yönetti. 568'de Soğdlu Maniakh başkanlığındaki elçilik Bizans'a ulaştı, ertesi yıl Bizans elçisi Zemarkhos yola çıktı.\n\nSence bozkırın asıl gücü neydi: kılıç mı, ticaret mi?\n\nBozkırın Hükümdarları, 5. bölüm. Sıradaki: İlteriş Kağan.", "etiketler": "#tarih #türktarihi #istemiyabgu #göktürkler #ipekyolu #bozkırınhükümdarları", "sahneler": [
@@ -146,7 +146,7 @@
   {"ust": "Batı kanadı", "yazi": "Göktürklerin *batısını* yönetti", "sahne": "otag", "palet": "bozkir", "ses": "İstemi Yabgu, Göktürk Kağanlığı'nın batısını yönetiyordu."},
   {"ust": "İttifak", "yazi": "Sasanilerle birleşip *Akhunları* yendi", "sahne": "atlilar", "palet": "kizil", "ses": "Sasanilerle birleşti, Akhunları yendi."},
   {"ust": "İpek Yolu", "yazi": "Sasaniler *ipek ticaretini* engelledi", "sahne": "kervan", "palet": "bozkir", "ses": "Ama Sasaniler ipek ticaretini engelledi. İstemi yeni bir yol aradı."},
-  {"ust": "568", "yazi": "Elçi Maniakh *Bizans'a* ulaştı", "sahne": "elcilik", "palet": "deniz", "ses": "Beş yüz altmış sekizde, elçisi Maniakh Bizans'a ulaştı."},
+  {"ust": "568", "yazi": "Göktürk elçileri *Bizans'a* ulaştı", "sahne": "elcilik", "palet": "deniz", "ses": "Beş yüz altmış sekizde, Göktürk elçileri Bizans'a ulaştı."},
   {"ust": "569", "yazi": "Bizans elçisi *bozkıra* geldi", "sahne": "otag", "palet": "gece", "ses": "Bizans da kendi elçisini İstemi'nin otağına yolladı."},
   {"yazi": "Kılıç mı, *ticaret mi?*", "sahne": "kervan", "palet": "kizil", "ses": "Sence bozkırın asıl gücü neydi? Kılıç mı, ticaret mi?"}]},
 {"id": "ilteris-kagan", "aciklama": "Orhun Yazıtları'na göre 17 kişiyle başladı.\n\nKutluğ, yaklaşık 50 yıllık Çin hâkimiyetinin ardından 682'de Göktürk bağımsızlığını geri aldı ve İlteriş unvanıyla kağan oldu.\n\nSen o 17 kişiden biri olur muydun?\n\nBozkırın Hükümdarları, 6. bölüm. Sıradaki: Bilge Kağan.", "etiketler": "#tarih #türktarihi #ilterişkağan #göktürkler #orhunyazıtları #bozkırınhükümdarları", "sahneler": [
