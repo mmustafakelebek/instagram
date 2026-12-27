@@ -402,6 +402,13 @@ def s_demirci(p, t):
         w, u = r.uniform(3.3, 6.1), r.uniform(30, 230); x, y = X + 20 + math.cos(w) * u, 1474 + math.sin(w) * u * .9; ln(f, [(x, y), (x + math.cos(w) * 15, y + math.sin(w) * 15)], r.choice(("#ffd166", "#ff9a3c", "#fff0c0")), r.uniform(2, 4))
     return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(c), 26)]
 MUREKKEP = "#0c1524"                                                          # kar üstündeki siluetler
+def yukari(kat, *ns):
+    """Katmanları yukarı alır; alt boşluk son satırla dolar (altyazı boş karın üstünde kalsın diye)."""
+    for q, n in zip(kat, ns):
+        q.y0 -= n; q.renk = np.concatenate([q.renk, np.repeat(q.renk[-1:], n, 0)]); q.ters = np.concatenate([q.ters, np.repeat(q.ters[-1:], n, 0)])
+    q = kat[-1]; g = np.clip((np.arange(q.y0, q.y0 + len(q.renk)) - 1430) / 330, 0, 1)[:, None, None] * .86   # Instagram'ın beyaz yazıları okunsun
+    q.renk = (q.renk * (1 - g) + np.array(rgb("#14263d")) * g * (1 - q.ters / 255)).astype(np.uint8)
+    return kat
 def okuz(d, x, y, k, c):
     """Kağnı öküzü (sağa doğru); y = zemin."""
     q = lambda *a: [(x + k * u, y + k * v) for u, v in a]
@@ -445,8 +452,8 @@ def s_kagni(p, t, tek=False):
     if not tek: [(kagni(e, x, 1530, .42, c1, _k(p, 1), karis(rgb("#8a6a3e"), rgb(_k(p, 1)), .3)), kadin(e, x + 225, 1530, .5, c1, "#8d3a45")) for x in (120, 480, 840)]
     c, f = tuval(); tepe(f, 1738, 14, p[5], t + 2)
     kagni(f, 390, 1738, 1.06, MUREKKEP, "#5a7391", "#8a6a3e", tek, "#6d3f52" if tek else None); kadin(f, 985, 1742, 1.18, MUREKKEP, "#b3262e")
-    ln(f, [(0, 1772), (400, 1768)], _k(p, 1), 8); ln(f, [(0, 1812), (300, 1806)], _k(p, 1), 8)
-    return [Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 14), Katman(bitir(c), 24)]
+    ln(f, [(0, 1766), (390, 1762)], _k(p, 1), 6); ln(f, [(0, 1786), (320, 1782)], _k(p, 1), 6)
+    return yukari([Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 14), Katman(bitir(c), 24)], 110, 230, 345)
 def s_yalniz(p, t): return s_kagni(p, t, True)
 def s_inebolu(p, t):
     """İnebolu kıyısı: açıkta vapur, kıyıya cephane taşıyan kayıklar."""
@@ -460,7 +467,7 @@ def s_inebolu(p, t):
     c, f = tuval(); tepe(f, 1740, 16, p[5], t + 2)
     for x, y in ((170, 1744), (262, 1744), (216, 1696), (930, 1744), (1022, 1744)): rc(f, x, y - 46, x + 86, y, "#8a6a3e"); ln(f, [(x, y - 23), (x + 86, y - 23)], MUREKKEP, 4)
     kadin(f, 470, 1748, 1.02, MUREKKEP, "#b3262e"); kadin(f, 760, 1748, 1.0, MUREKKEP, "#e6dcc8")
-    return [Katman(bitir(a), 5), Katman(bitir(b), 16, 5), Katman(bitir(c), 26)]
+    return yukari([Katman(bitir(a), 5), Katman(bitir(b), 16), Katman(bitir(c), 26)], 170, 250, 345)
 def s_kisla(p, t):
     """Kar altında Kastamonu kışlası, kapıda duran kağnı."""
     b, e = tuval(); k = karis(rgb(MUREKKEP), rgb(_k(p, 0)), .35); tepe(e, 1590, 14, _k(p, 1), t + 1)
@@ -472,6 +479,6 @@ def s_kisla(p, t):
     for x in (930, 1030):                                                    # nöbetçiler, ellerinde fener
         el(f, x, 1562, 17, 20, MUREKKEP); pg(f, [(x-20, 1555), (x-16, 1526), (x+16, 1526), (x+20, 1555)], MUREKKEP); pg(f, [(x-24, 1588), (x+24, 1588), (x+36, 1712), (x-36, 1712)], MUREKKEP); rc(f, x-20, 1708, x-6, 1744, MUREKKEP); rc(f, x+6, 1708, x+20, 1744, MUREKKEP); ln(f, [(x-14, 1606), (x-58, 1636)], MUREKKEP, 12)
     el(f, 870, 1664, 34, 34, karis(rgb(p[6]), rgb(p[5]), .55)); rc(f, 860, 1644, 880, 1680, p[6]); ln(f, [(870, 1636), (870, 1646)], MUREKKEP, 4)
-    return [Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 11), Katman(bitir(c), 20)]
+    return yukari([Katman(bitir(_dag(p, t)), 5), Katman(bitir(b), 11), Katman(bitir(c), 20)], 110, 245, 345)
 SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
 GUNESSIZ = {"harita", "tablet", "harfler", "sandik", "kagni", "yalniz", "inebolu", "kisla"}
