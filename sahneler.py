@@ -285,7 +285,7 @@ def s_cephe(p, t):
     for x in range(10, AW + 40, 74):                                          # kalpaklı, süngülü piyade
         y = 1668 + r.uniform(-16, 16); el(f, x, y, 18, 22, k); pg(f, [(x-21, y-8), (x-17, y-40), (x+17, y-40), (x+21, y-8)], k); el(f, x, y + 78, 36, 60, k)
         ln(f, [(x + 28, y + 80), (x + 42, y - 62)], k, 9); ln(f, [(x + 42, y - 62), (x + 48, y - 122)], p[6], 3.5)
-    rc(f, 0, 1750, AW, H, k); bayrak(f, 620, 1405, 150, 330)
+    rc(f, 0, 1750, AW, H, k); bayrak(f, 620, 1262, 165, 480)
     return [Katman(bitir(a), 5), Katman(bitir(b), 12), Katman(bitir(c), 26)]
 def s_sandik(p, t):
     b, e = tuval(); x = AW / 2; c = karis(rgb(_k(p, 0)), rgb(p[2]), .25)
