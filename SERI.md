@@ -14,6 +14,15 @@
 - oktay-sinanoglu
 - kerim-erim
 - namik-kemal
+- necip-fazil
+- ahmet-hamdi-tanpinar
+- yasar-kemal
+- nazim-hikmet
+- cahit-sitki-taranci
+- sabahattin-ali
+- orhan-veli
+- yahya-kemal
+- peyami-safa
 
 Detaylı Osmanlı serisi 10-18 (takvimde, 10-28 Mart 2027)
 
@@ -28,19 +37,10 @@ Detaylı Osmanlı serisi 10-18 (takvimde, 10-28 Mart 2027)
 - dorduncu-murad
 
 
-Üretilecek (30)
+Üretilecek (21)
 
-- Üstat Şair Necip Fazıl Kısakürek
-- Saatleri Ayarlayan Adam Ahmet Hamdi Tanpınar
-- Satır Satır Anadolu Yaşar Kemal
-- “Bu Memleket Bizim.” Nazım Hikmet
-- “Yaş Otuz Beş, Yolun Yarısı Eder.” Cahit Sıtkı Tarancı
-- Hayatı Roman Sabahattin Ali
 - Güzel Adam Cahit Zarifoğlu
 - Kendi Göğünde Tek Yıldız Cemil Meriç
-- Sürrealist Garip Orhan Veli Kanık
-- “Dönülmez Akşamın Ufkundayız.” Yahya Kemal Beyatlı
-- Sosyolojik Tahlillerin Ustası Peyami Safa
 - Hür Şehirlerin İnsanı Kemal Tahir
 - Unutulmaz Kalem Oğuz Atay
 - Kültür Meşalesi Hasan Âli Yücel
