@@ -1440,7 +1440,7 @@
   {"yazi": "Okulda *ders* olsun mu?", "sahne": "minder", "palet": "yesil", "ses": "Sence güreş okullarda ders olmalı mı?"}]},
 {"id": "lefter", "aciklama": "Tribünler \"Ver Lefter'e, yaz deftere\" diye bağırırdı: Lefter Küçükandonyadis.\n\n1925'te Büyükada'da, Rum bir ailede doğdu. Fenerbahçe'de 400'den fazla gol attı, İtalya ve Fransa'da oynadı. Elli millî maça çıktı ve ilk Altın Şeref Madalyası'nı aldı. 13 Ocak 2012'de öldü.\n\nSence Türk futbolunun ordinaryüsü kim?\n\nTürk Büyükleri serisi: Sporcular.", "etiketler": "#tarih #türktarihi #türkbüyükleri #lefter #futboltarihi", "sahneler": [
   {"ust": "Lefter", "yazi": "Futbolun *ordinaryüsü*", "sahne": "maclacivert", "palet": "kizil", "ses": "Tribünler tek ağızdan bağırırdı. Ver Lefter'e, yaz deftere. Lefter Küçükandonyadis."},
-  {"ust": "Büyükada, 1925", "yazi": "Bir *balıkçının* oğlu", "sahne": "adaiskele", "palet": "safak", "ses": "Büyükada'da, kalabalık bir Rum ailesinde doğdu. Topu ada sokaklarında tanıdı."},
+  {"ust": "Büyükada, 1925", "yazi": "Bir *balıkçının* oğlu", "sahne": "adaiskele", "palet": "safak", "ses": "Büyükada'da, kalabalık bir Rum ailesinde dünyaya geldi. Top oynamayı ada sokaklarında öğrendi."},
   {"ust": "Sokak", "yazi": "Top hep *ayağında*", "sahne": "mahalletop", "palet": "yesil", "ses": "Gençliğinde Taksim takımında oynadı. Ardından uzun bir askerlik geldi."},
   {"ust": "1947", "yazi": "*Fenerbahçe*", "sahne": "maclacivert", "palet": "bozkir", "ses": "Bin dokuz yüz kırk yedide Fenerbahçe'ye geldi. Dört yüzden fazla gol attı."},
   {"ust": "Avrupa", "yazi": "*İtalya ve Fransa*", "sahne": "maclacivert", "palet": "gece", "ses": "Floransa'da ve Nis'te oynadı. Sonra yine Fenerbahçe'ye döndü."},

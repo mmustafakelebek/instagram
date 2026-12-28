@@ -88,3 +88,5 @@ Daha önce anlatıldığı için elenenler
 15 Şubat - 28 Mart 2027 dolu. 29 Mart - 22 Nisan 2027: bekleyen 21 Türk Büyükleri videosu eklendi (1 Nisan Namık Kemal, 2 Nisan Sabahattin Ali, 13 Nisan Orhan Veli, 19 Nisan Oktay Sinanoğlu). Çete Ayşe ve Rahime Hatun'un kaynakları yeniden bakıldı.
 
 30 Nisan 2027'ye kadar boş yer yok. Osmanlı Tarihi 27-31: 18, 21, 24, 25, 28 Nisan. Mayısta Osmanlı Tarihi 32'den (Çanakkale) devam.
+
+1-9 Mayıs 2027 dolu (Osmanlı Tarihi 32-34, sporcular, Itrî, Dede Efendi), 19 Mayıs 18.00 özel bölüm. Boş: 8 ve 9 Mayıs 12.30 (Osmanlı 35-36 için), 10-18 Mayıs.
