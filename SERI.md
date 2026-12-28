@@ -41,6 +41,15 @@
 - evliya-celebi
 - aksemseddin
 - ahi-evran
+- kasgarli-mahmud
+- fuzuli
+- karacaoglan
+- namik-kemal
+- mehmet-akif-ersoy
+- omer-seyfettin
+- ziya-gokalp
+- halide-edip-adivar
+- yakup-kadri
 
 Detaylı Osmanlı serisi (bekliyor)
 
@@ -50,21 +59,16 @@ Detaylı Osmanlı serisi (bekliyor)
 - nigbolu-1396
 - musa-celebi
 - varna-1444
+- ikinci-kosova-1448
+- otlukbeli-1473
+- cem-sultan
 
-Üretilecek (39)
+Üretilecek (30)
 
-- Kalplerin Şairi Fuzuli
 - Üstat Şair Necip Fazıl Kısakürek
 - Saatleri Ayarlayan Adam Ahmet Hamdi Tanpınar
-- İlk Türk Dilbilimcisi Kaşgarlı Mahmud
-- “Korkma, Sönmez…” Mehmet Akif Ersoy
-- “Vatan Yahut…” Namık Kemal
-- Millî Öykücü Ömer Seyfettin
 - Satır Satır Anadolu Yaşar Kemal
 - “Bu Memleket Bizim.” Nazım Hikmet
-- Millî Mücadelenin Kalemi Halide Edip Adıvar
-- Ruhsal Çözümlemelerin Yazarı Yakup Kadri Karaosmanoğlu
-- Anadolu’nun Ozanı Karacaoğlan
 - “Yaş Otuz Beş, Yolun Yarısı Eder.” Cahit Sıtkı Tarancı
 - Hayatı Roman Sabahattin Ali
 - Güzel Adam Cahit Zarifoğlu
@@ -74,7 +78,6 @@ Detaylı Osmanlı serisi (bekliyor)
 - Sosyolojik Tahlillerin Ustası Peyami Safa
 - Hür Şehirlerin İnsanı Kemal Tahir
 - Unutulmaz Kalem Oğuz Atay
-- Sosyolojinin Altın Işığı Ziya Gökalp
 - Kültür Meşalesi Hasan Âli Yücel
 - Kara Toprağın Ozanı Âşık Veysel
 - Kaplumbağa Terbiyecisi Osman Hamdi Bey
