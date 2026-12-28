@@ -397,5 +397,16 @@
   {"ust": "Bergama", "yazi": "Surlardan *bir ok* geldi", "sahne": "bergama", "palet": "col", "ses": "Ama Dursun Bey, Bergama surlarından atılan bir okla öldü."},
   {"ust": "Mirası", "yazi": "Topraklar *Osmanlı'nın* oldu", "sahne": "gecis", "palet": "safak", "ses": "Topraklar Osmanlı'ya geçti. Karesi beyleri, Rumeli'ye geçişte büyük destek verdi."},
   {"yazi": "En güçlü beylik *hangisiydi?*", "sahne": "kardesler", "palet": "gece", "ses": "Dokuz beylik anlattık. Sence en güçlüsü hangisiydi?"}
+]},
+{"id": "orhan-gazi", "aciklama": "Bursa hücumla değil, sabırla alındı.\n\nOsman Gazi yolları yıllarca kesti, oğlu Orhan Gazi kuşatmayı sıkılaştırdı. 6 Nisan 1326'da şehir anlaşmayla teslim oldu. Halka dokunulmayacak, isteyen malıyla gidebilecekti.\n\nSence Bursa'yı ne kazandırdı: güç mü, sabır mı?\n\nOsmanlı'nın Dönüm Noktaları, 1. bölüm. Sıradaki: Rumeli'ye geçiş.\n\nNot: Kuşatmanın süresi kaynaklarda farklı verilir. Vasiyet hikâyesi rivayettir.", "etiketler": "#tarih #türktarihi #orhangazi #bursa #osmanlı", "sahneler": [
+  {"ust": "Orhan Gazi", "yazi": "Bursa *hücumla* alınmadı", "sahne": "hisar", "palet": "safak", "ses": "Bursa'nın surları aşılamıyordu. Şehir, hücumla alınmadı."},
+  {"ust": "Osman Gazi", "yazi": "Yolları *yıllarca* kesti", "sahne": "havale", "palet": "bozkir", "ses": "Osman Gazi, şehrin yakınına iki kule yaptırdı. Yolları yıllarca kesti."},
+  {"ust": "1324", "yazi": "Beylik *oğluna* kaldı", "sahne": "kurultay", "palet": "gece", "ses": "Beyliğin başına oğlu Orhan geçti ve kuşatmayı sıkılaştırdı."},
+  {"ust": "6 Nisan 1326", "yazi": "Kapılar *açıldı*", "sahne": "teslim", "palet": "safak", "ses": "Yardım gelmeyince, Bursa kapılarını açtı."},
+  {"ust": "Anlaşma", "yazi": "Halka *zarar verilmeyecek*", "sahne": "ahali", "palet": "yesil", "ses": "Anlaşmaya göre, halka dokunulmayacak, isteyen malıyla gidebilecekti."},
+  {"ust": "1327", "yazi": "Kendi *gümüş akçesi*", "sahne": "sikke", "palet": "kizil", "ses": "Ertesi yıl Orhan Gazi, kendi gümüş akçesini bastırdı."},
+  {"ust": "Yeni merkez", "yazi": "Bursa *surlara sığmadı*", "sahne": "bursa", "palet": "col", "ses": "Bursa beyliğin merkezi oldu. Şehir, surların dışına büyüdü."},
+  {"ust": "Vasiyet", "yazi": "Babası da *Bursa'da* yatıyor", "sahne": "gumuslu", "palet": "gece", "ses": "Osman Gazi de Bursa'da yatıyor. Rivayete göre, bu onun vasiyetiydi."},
+  {"yazi": "Güç mü, *sabır mı?*", "sahne": "hisar", "palet": "kizil", "ses": "Sence Bursa'yı ne kazandırdı? Güç mü, sabır mı?"}
 ]}
 ]
