@@ -48,20 +48,12 @@ Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 17 Nisan 2027) ve 23 Nisan �
 - kirim-savasi
 
 
-Üretilecek (15)
+Üretilecek (7)
 
 - Kaplumbağa Terbiyecisi Osman Hamdi Bey
 - Onun Gözü Başkaydı Ara Güler
 - Görmeden Gören Hafız Kani Karaca
 - Bozkırın Tezenesi Neşet Ertaş
-- Cihan Pehlivanı Koca Yusuf
-- Okçuların Piri Tozkoparan İskender
-- Dünyayı Kaldıran Adam Naim Süleymanoğlu
-- Ordinaryüs Lefter Küçükandonyadis
-- Türk Güreşinin Simgesi Yaşar Doğu
-- Taçsız Kral Metin Oktay
-- Türk Müziği’nin Üstadı Itri
-- Bestekârların Bestekârı Dede Efendi
 - Sihirli Fırça İbrahim Çallı
 - Notaların Üstadı Münir Nurettin Selçuk
 - Halkın Yanık Sesi Erzurumlu Emrah
