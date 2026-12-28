@@ -784,5 +784,72 @@ def s_agac(p, t):
     for _ in range(26): q, z = r.uniform(0, 6.28), r.random() ** .5; el(f, X + math.cos(q) * z * 280, 1080 + math.sin(q) * z * 104, 6, 6, "#fff0b8")
     cadir(f, 940, YER + 8, 1.05, kc, p[6])
     return [Katman(bitir(a), 4), Katman(bitir(c), 14)]
+def gemi(d, x, y, k, c, yelken, flama="#c8202f", yon=1):
+    """Yönlü kadırga: 11. yüzyıl için sade, tek direkli, üçgen yelkenli."""
+    q = lambda *a: [(x + yon * k * u, y + k * v) for u, v in a]
+    for i in range(12): ln(d, q((-105 + i * 17, 8), (-128 + i * 17, 46)), c, 3.2 * k)
+    pg(d, q((-175, -42), (-150, 2), (-120, 28), (110, 28), (150, 4), (235, -14), (150, -14), (-125, -14), (-150, -52)), c)
+    ln(d, q((-15, -10), (-15, -225)), c, 7 * k); ln(d, q((-125, -95), (95, -262)), c, 6 * k)
+    pg(d, q((-122, -92), (92, -258), (62, -120), (50, -42), (-30, -62)), yelken); [ln(d, q((-90 + i * 44, -78 + i * 6), (-52 + i * 44, -148 - i * 28)), karis(rgb(yelken), rgb(c), .22), 2.4 * k) for i in range(3)]
+    pg(d, q((-15, -225), (-15, -252), (-62, -240)), flama)
+def _deniz(p, t, y=1378): f, h = tuval(); su(h, y, rgb(_k(p, 2)), rgb(p[2]), t + 1); return f
+def s_donanma(p, t):
+    """Çaka Bey'in filosu, arkada Ege adaları."""
+    a, d = tuval(); tepe(d, 1215, 120, _k(p, 0), t); rc(d, 0, 1262, AW, H, _k(p, 0))
+    b, e = tuval(); su(e, 1262, rgb(_k(p, 1)), rgb(p[2]), t); kk = karis(rgb(_k(p, 1)), rgb(_k(p, 2)), .6); [gemi(e, x, y, z, kk, "#cdb98f") for x, y, z in ((180, 1284, .4), (420, 1278, .36), (820, 1280, .38), (1060, 1288, .44))]
+    c, f = tuval(); [gemi(f, x, y, z, _k(p, 2), "#ead9b5") for x, y, z in ((210, 1358, .74), (1040, 1360, .8), (600, 1366, 1.2))]
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9, 3), Katman(bitir(c), 20, 7), Katman(bitir(_deniz(p, t)), 28, 5)]
+def s_denizsavasi(p, t):
+    """İki donanma burun buruna: solda Çaka Bey, sağda Bizans."""
+    a, d = tuval(); tepe(d, 1200, 140, _k(p, 0), t); rc(d, 0, 1262, AW, H, _k(p, 0))
+    b, e = tuval(); su(e, 1262, rgb(_k(p, 1)), rgb(p[2]), t); kk = karis(rgb(_k(p, 1)), rgb(_k(p, 2)), .6)
+    [gemi(e, x, 1284, .4, kk, "#cdb98f") for x in (150, 360)]; [gemi(e, x, 1284, .4, kk, "#8d6a9c", "#e0b040", -1) for x in (880, 1090)]
+    sm = duman(1010, 1190, 16, karis(rgb(_k(p, 2)), rgb(p[1]), .4), t)
+    c, f = tuval(); gemi(f, 310, 1362, 1.02, _k(p, 2), "#ead9b5"); g, h = tuval(); gemi(h, 935, 1362, 1.02, _k(p, 2), "#7b4d92", "#e0b040", -1)
+    r = random.Random(t)
+    for i in range(9): x, y = 500 + i * 26 + r.uniform(-12, 12), 1130 + r.uniform(-46, 40); ln(f, [(x, y), (x + 58, y + 7)], _k(p, 2), 4)
+    return [Katman(bitir(a), 4), Katman(bitir(b), 8, 3), Katman(sm, 12), Katman(bitir(g), -16, 7), Katman(bitir(c), 18, 8), Katman(bitir(_deniz(p, t)), 24, 5)]
+def s_saray(p, t, serbest=False):
+    """Konstantinopolis: kubbeli saray, surlar; önde Çaka Bey."""
+    a, d = tuval(); k0 = karis(rgb(_k(p, 0)), rgb(_k(p, 1)), .3); rc(d, 0, 1210, AW, H, k0)
+    for x, z in ((160, 70), (1080, 78), (900, 48)): rc(d, x - z, 1130, x + z, 1220, k0); kubbe(d, x, 1132, z, k0, .8); ln(d, [(x, 1132 - z), (x, 1100 - z)], k0, 4)
+    b, e = tuval(); k = _k(p, 1); rc(e, 0, 1240, AW, H, k); [rc(e, x, 1222, x + 24, 1244, k) for x in range(0, AW, 42)]
+    rc(e, 380, 1120, 860, 1330, k); kubbe(e, 620, 1124, 138, k, .72); [kubbe(e, x, 1124, 66, k, .75) for x in (440, 800)]; ln(e, [(620, 1026), (620, 990)], k, 5); ln(e, [(607, 1002), (633, 1002)], k, 5)
+    for x in (430, 525, 620, 715, 810): pg(e, [(x - 24, 1300), (x - 24, 1192), (x - 14, 1172), (x, 1164), (x + 14, 1172), (x + 24, 1192), (x + 24, 1300)], p[6])
+    [rc(e, x, 1150, x + 70, 1330, k) or rc(e, x + 28, 1186, x + 40, 1216, p[6]) for x in (60, 250, 930, 1120)]
+    c, f = tuval(); _zemin(f, p, t); kc = _k(p, 2)
+    if serbest: kisi(f, 860, YER + 8, 1.35, kc, "sarik", "", "#35a3b0"); [kisi(f, x, YER + 8, 1.08, kc, "kepi", "yer", "#e0b040") for x in (470, 330)]
+    else: kisi(f, 620, YER + 8, 1.3, kc, "sarik", "", "#35a3b0"); [(kisi(f, x, YER + 8, 1.15, kc, "kepi", "", "#e0b040", y), ln(f, [(x + y * 48, YER + 8), (x + y * 48, 1090)], kc, 7), pg(f, [(x + y * 48 - 11, 1094), (x + y * 48, 1050), (x + y * 48 + 11, 1094)], "#c9ced3")) for x, y in ((430, 1), (810, -1), (240, 1), (1000, -1))]; ln(f, [(578, 1256), (662, 1256)], "#c9ced3", 9)
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9), Katman(bitir(c), 20 if serbest else 14)]
+def s_cikis(p, t): return s_saray(p, t, True)
+def s_liman(p, t):
+    """İzmir: körfez, tepede kale (Kadifekale), kıyıda evler ve gemiler."""
+    a, d = tuval(); tepe(d, 1190, 90, _k(p, 0), t); rc(d, 0, 1262, AW, H, _k(p, 0))
+    b, e = tuval(); k = _k(p, 1); kk = karis(rgb(k), rgb(_k(p, 2)), .45); pg(e, [(0, 1390), (0, 1230), (180, 1180), (330, 1096), (560, 1090), (720, 1170), (900, 1270), (1010, 1390)], k)
+    rc(e, 320, 1056, 570, 1110, kk); [rc(e, x, 1042, x + 18, 1060, kk) for x in range(320, 562, 34)]; [(rc(e, x, 1022, x + 54, 1116, kk), [rc(e, x + u, 1006, x + u + 14, 1026, kk) for u in (0, 20, 40)], rc(e, x + 22, 1052, x + 32, 1076, p[6])) for x in (300, 418, 536)]
+    r = random.Random(t)
+    for i in range(17): x, y = 40 + i * 50, 1250 + (i % 3) * 38 + r.uniform(-6, 6); w = r.uniform(26, 36); rc(e, x, y, x + 2 * w, 1390, karis(rgb(k), rgb(p[2]), .10 + .07 * (i % 3))); rc(e, x - 4, y - 7, x + 2 * w + 4, y + 2, kk); [rc(e, x + u, y + 14, x + u + 9, y + 28, p[6]) for u in (12, 36)]
+    c, f = tuval(); [gemi(f, x, y, z, _k(p, 2), "#ead9b5") for x, y, z in ((930, 1364, .92), (330, 1368, .62))]
+    return [Katman(bitir(a), 4), Katman(bitir(b), 9), Katman(bitir(c), 16, 6), Katman(bitir(_deniz(p, t)), 22, 5)]
+def s_tersane(p, t):
+    """Kızakta yarım tekne: kaburgalar, iskele, ustalar; arkada biten gemiler."""
+    a, d = tuval(); su(d, 1250, rgb(_k(p, 0)), rgb(p[2]), t); kk = karis(rgb(_k(p, 0)), rgb(_k(p, 2)), .65); [gemi(d, x, 1282, z, kk, "#cdb98f") for x, z in ((170, .46), (420, .42), (860, .44), (1100, .48))]
+    c, f = tuval(); _zemin(f, p, t); kc = _k(p, 2); th = karis(rgb("#b9793f"), rgb(kc), .15); tk = karis(rgb("#b9793f"), rgb(kc), .5)
+    for x in (330, 900): ln(f, [(x, 1402), (x, 1040)], kc, 10); ln(f, [(x + 60, 1402), (x + 60, 1040)], kc, 10); [ln(f, [(x - 14, y), (x + 74, y)], kc, 8) for y in (1070, 1180, 1290)]
+    for i in range(13): u = i / 12; x = 300 + u * 640; h = 118 + 70 * abs(2 * u - 1) ** 2; ln(f, [(x, 1352), (x - 10 + 20 * u, 1352 - h * .55), (x - 24 + 48 * u, 1352 - h)], tk, 11)
+    pg(f, [(212, 1196), (262, 1300), (330, 1366), (930, 1366), (1010, 1300), (1082, 1210), (1040, 1322), (950, 1384), (310, 1384), (236, 1318)], th); [ln(f, [(270 + i * 14, 1318 + i * 24), (985 - i * 16, 1318 + i * 24)], th, 15) for i in range(2)]
+    ln(f, [(262, 1262), (1016, 1262)], th, 9); [pg(f, [(x - 26, 1404), (x - 10, 1378), (x + 10, 1378), (x + 26, 1404)], kc) for x in (400, 620, 840)]
+    for x, y, z in ((160, YER + 8, 1), (1088, YER + 8, -1)): kisi(f, x, y, 1.12, kc, "sarik", "", "#35a3b0", z); ln(f, [(x + z * 34, 1270), (x + z * 74, 1206)], kc, 9); rc(f, x + z * 74 - 20, 1190, x + z * 74 + 20, 1212, "#8d959c")
+    return [Katman(bitir(a), 5, 2), Katman(bitir(c), 14)]
+def s_ziyafet(p, t):
+    """Otağ içinde sofra: kandiller, kadehler, karşılıklı iki bey."""
+    a, d = tuval(); k0 = _k(p, 1); pg(d, [(0, 1040), (310, 1062), (620, 1020), (930, 1062), (AW, 1040), (AW, H), (0, H)], k0)
+    for i in range(9): x = 60 + i * 145; ln(d, [(x, 1052), (x + (x - 620) * .06, 1402)], karis(rgb(k0), rgb(_k(p, 2)), .4), 9)
+    for x in (300, 620, 940): ln(d, [(x, 1035), (x, 1096)], _k(p, 2), 4); el(d, x, 1112, 54, 54, karis(rgb(k0), rgb(p[6]), .22)); el(d, x, 1112, 31, 31, karis(rgb(k0), rgb(p[6]), .5)); pg(d, [(x-20, 1098), (x+20, 1098), (x+14, 1130), (x-14, 1130)], p[6])
+    c, f = tuval(); _zemin(f, p, t); kc = _k(p, 2); kisi(f, 250, YER + 4, 1.3, kc, "sarik", "", "#35a3b0"); kisi(f, 990, YER + 4, 1.3, kc, "sarik", "", "#c8202f", -1)
+    rc(f, 340, 1300, 900, 1322, karis(rgb("#8a4b26"), rgb(kc), .2)); pg(f, [(352, 1322), (888, 1322), (866, 1402), (374, 1402)], karis(rgb("#7c1f27"), rgb(kc), .25)); [pg(f, [(x, 1322), (x + 38, 1322), (x + 19, 1346)], p[6]) for x in range(360, 860, 44)]
+    for x in (420, 820): pg(f, [(x-16, 1246), (x+16, 1246), (x+7, 1274), (x-7, 1274)], "#d9a43a"); rc(f, x-3, 1272, x+3, 1296, "#d9a43a"); rc(f, x-13, 1294, x+13, 1301, "#d9a43a")
+    pg(f, [(520, 1268), (720, 1268), (690, 1300), (550, 1300)], "#c9ced3"); [el(f, x, y, 22, 20, col) for x, y, col in ((560, 1258, "#a3392d"), (602, 1250, "#d08a2e"), (646, 1252, "#a3392d"), (684, 1258, "#6f8f3a"), (622, 1230, "#d08a2e"))]
+    return [Katman(bitir(a), 6), Katman(bitir(c), 14)]
 SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
-GUNESSIZ = {"harita", "tablet", "harfler", "sandik", "kagni", "rasat", "agac", "kitap", "yalniz", "inebolu", "kisla"}
+GUNESSIZ = {"harita", "tablet", "harfler", "sandik", "kagni", "rasat", "agac", "kitap", "yalniz", "inebolu", "kisla", "ziyafet"}

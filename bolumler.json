@@ -306,5 +306,16 @@
   {"ust": "Kuşatma", "yazi": "İznik ve *Bursa'yı* sıkıştırdı", "sahne": "ani", "palet": "gece", "ses": "İznik ve Bursa'yı abluka altına aldı."},
   {"ust": "1326", "yazi": "Bursa'yı *Orhan* aldı", "sahne": "gazi", "palet": "yesil", "ses": "Bursa'yı ise oğlu Orhan aldı."},
   {"ust": "Mirası", "yazi": "Adı *devletin adı* oldu", "sahne": "agac", "palet": "safak", "ses": "Onun adı, altı yüz yıl yaşayacak devletin adı oldu."},
-  {"yazi": "Rüya mı, *zafer mi?*", "sahne": "gazi", "palet": "safak", "ses": "Sence bir devlet neyle başlar? Rüyayla mı, zaferle mi?"}]}
+  {"yazi": "Rüya mı, *zafer mi?*", "sahne": "gazi", "palet": "safak", "ses": "Sence bir devlet neyle başlar? Rüyayla mı, zaferle mi?"}]},
+{"id": "caka-bey", "aciklama": "Bizans'ın esiriydi, sonra Ege'de Bizans'ın rakibi oldu.\n\nÇaka Bey İzmir'de beylik kurdu ve 40 gemilik bir donanma yaptırdı. Bu, açık denize çıkan ilk Türk donanması sayılıyor. Midilli ve Sakız'ı aldı, üzerine gelen Bizans donanmasını yendi.\n\nSence damadı Kılıç Arslan haklı mıydı?\n\nAnadolu Beylikleri, 1. bölüm. Sıradaki: Danişmendliler.\n\nNot: Ölüm yılı kaynaklarda 1095 veya 1097 olarak geçer.", "etiketler": "#tarih #türktarihi #çakabey #izmir #anadolubeylikleri", "sahneler": [
+  {"ust": "Çaka Bey", "yazi": "Bizans'ın esiriydi, *rakibi oldu*", "sahne": "donanma", "palet": "deniz", "ses": "Bizans'ın esiriydi. Sonra Bizans'ın karşısına, kendi donanmasıyla çıktı."},
+  {"ust": "1078", "yazi": "*Esir düştü*, saraya götürüldü", "sahne": "saray", "palet": "gece", "ses": "Savaşta esir düştü ve İstanbul'a, imparatorun sarayına götürüldü."},
+  {"ust": "1081", "yazi": "Yeni imparator *her şeyini aldı*", "sahne": "cikis", "palet": "safak", "ses": "Yeni imparator tahta çıkınca, sarayda kazandığı her şeyi kaybetti."},
+  {"ust": "İzmir", "yazi": "Kendi *beyliğini* kurdu", "sahne": "liman", "palet": "bozkir", "ses": "O da İzmir'i aldı ve kendi beyliğini kurdu."},
+  {"ust": "40 gemi", "yazi": "Açık denizde ilk *Türk donanması*", "sahne": "tersane", "palet": "col", "ses": "Kırk gemi yaptırdı. Bu, açık denize çıkan ilk Türk donanmasıydı."},
+  {"ust": "Ege", "yazi": "*Midilli* ve *Sakız'ı* aldı", "sahne": "denizsavasi", "palet": "deniz", "ses": "Midilli'yi ve Sakız'ı aldı. Üzerine gelen Bizans donanmasını yendi."},
+  {"ust": "Gözü tahttaydı", "yazi": "Kendini *imparator* ilan etti", "sahne": "donanma", "palet": "kizil", "ses": "Bir Bizans prensesinin yazdığına göre, kendini imparator ilan etti."},
+  {"ust": "Sonu", "yazi": "Damadı onu *ziyafette* öldürttü", "sahne": "ziyafet", "palet": "gece", "ses": "Sonunu damadı getirdi. Kılıç Arslan, onu bir ziyafette öldürttü."},
+  {"yazi": "Damadı *haklı mıydı?*", "sahne": "liman", "palet": "safak", "ses": "Sence damadı haklı mıydı?"}
+]}
 ]
