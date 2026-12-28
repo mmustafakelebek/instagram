@@ -15,7 +15,17 @@
 - kerim-erim
 - namik-kemal
 
-Detaylı Osmanlı serisi (bekliyor)
+Detaylı Osmanlı serisi 10-18 (takvimde, 10-28 Mart 2027)
+
+- caldiran-1514
+- mohac-1526
+- barbaros-hayreddin
+- hurrem-sultan
+- sehzade-mustafa
+- zigetvar-1566
+- inebahti-1571
+- genc-osman
+- dorduncu-murad
 
 
 Üretilecek (30)
