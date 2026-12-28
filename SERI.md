@@ -15,26 +15,32 @@
 - fevzi-cakmak
 - kazim-dirik
 - mursel-baku
+- biruni
+- farabi
+- ibn-i-sina
+- kadizade-i-rumi
+- ulug-bey
+- ali-kuscu
+- mirim-celebi
+- takiyuddin
+- katip-celebi
+- lagari-hasan
+- cahit-arf
+- vecihi-hurkus
+- hulusi-behcet
+- aziz-sancar
+- oktay-sinanoglu
+- fuat-sezgin
+- kerim-erim
 
-Üretilecek (65)
+Detaylı Osmanlı serisi (bekliyor)
 
-- Astronominin Yıldızı Biruni
-- Nobelli Gururumuz Aziz Sancar
-- Yıldızların En Yakın Dostu Ali Kuşçu
-- Matematik Dehası Uluğ Bey
-- Türkçe Savaşçısı Oktay Sinanoğlu
-- Roket Adam Lagari Hasan Çelebi
-- İslam’la Bilimi Buluşturan Adam Fuat Sezgin
-- Hekimlerin Hekimi İbn-i Sina
-- Felsefenin Kutbu Farabi
-- Matematiği Sevdiren Bilge Cahit Arf
-- Orta Çağ’ı Aydınlatan Adam Kadızade-i Rumi
-- Osmanlı’nın Bilim Otoritesi Mirim Çelebi
-- İstanbul Rasathanesi’nin Kurucusu Takiyüddin
-- Bilime Adanmış Bir Ömür Katip Çelebi
-- Cumhuriyet’in İlk Uçak Tasarımcısı Vecihi Hürkuş
-- Onun İşi Matematik Ord. Prof. Kerim Erim
-- Dermatolojinin Babası Ord. Prof. Hulusi Behçet
+- koyunhisar-1302
+- iznik-1331
+- murad-hudavendigar
+
+Üretilecek (48)
+
 - “Kim Olursan Ol, Gel.” Mevlâna Celaleddin-i Rumi
 - “İlim Kendini Bilmektir.” Yunus Emre
 - Anadolu’nun Manevi Mimarı Ahmed Yesevi
