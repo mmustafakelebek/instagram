@@ -479,7 +479,7 @@
   {"ust": "25 Aralık", "yazi": "Paşa *idam* edildi", "sahne": "esaret", "palet": "gece", "ses": "Kara Mustafa Paşa, aynı yılın sonunda Belgrad'da idam edildi."},
   {"yazi": "Viyana *alınabilir miydi?*", "sahne": "viyana", "palet": "safak", "ses": "Sence Viyana alınabilir miydi?"}
 ]},
-{"id": "saltanatin-sonu-1922", "aciklama": "600 yılı aşan saltanat, 1 Kasım 1922'de bitti.\n\nTürkiye Büyük Millet Meclisi saltanatı kaldırdı. Son padişah Vahdettin 17 Kasım'da bir İngiliz gemisiyle İstanbul'dan ayrıldı. Bir yıl sonra Cumhuriyet ilan edildi.\n\nSırada daha detaylı bir Osmanlı serisi var. Önce hangi padişahı anlatalım?\n\nOsmanlı'nın Dönüm Noktaları, 9. bölüm. Serinin son bölümü.", "etiketler": "#tarih #türktarihi #saltanat #cumhuriyet #1922 #osmanlı", "sahneler": [
+{"id": "saltanatin-sonu-1922", "aciklama": "600 yılı aşan saltanat, 1 Kasım 1922'de bitti.\n\nTürkiye Büyük Millet Meclisi saltanatı kaldırdı. Son padişah Vahdettin 17 Kasım'da bir İngiliz gemisiyle İstanbul'dan ayrıldı. Bir yıl sonra Cumhuriyet ilan edildi.\n\nSırada Türk Büyükleri serisi var. En çok kimi merak ediyorsun?\n\nOsmanlı'nın Dönüm Noktaları, 9. bölüm. Serinin son bölümü.", "etiketler": "#tarih #türktarihi #saltanat #cumhuriyet #1922 #osmanlı", "sahneler": [
   {"ust": "1 Kasım 1922", "yazi": "*600 yıllık* saltanat bitti", "sahne": "dolmabahce", "palet": "gece", "ses": "Altı yüz yılı aşan saltanat, tek bir kararla bitti."},
   {"ust": "Kurtuluş Savaşı", "yazi": "Zaferi *Meclis* kazandı", "sahne": "ankarameclis", "palet": "safak", "ses": "Kurtuluş Savaşı'nı, Ankara'daki Meclis yönetmiş ve kazanmıştı."},
   {"ust": "Lozan daveti", "yazi": "Barışa *iki hükümet* çağrıldı", "sahne": "mektup", "palet": "gece", "ses": "Ama barış görüşmelerine, İstanbul hükümeti de çağrıldı."},
@@ -487,7 +487,7 @@
   {"ust": "17 Kasım 1922", "yazi": "Son padişah *ayrıldı*", "sahne": "sonyolcu", "palet": "safak", "ses": "Son padişah Vahdettin, bir İngiliz gemisiyle İstanbul'dan ayrıldı."},
   {"ust": "36 padişah", "yazi": "Taht *boş* kaldı", "sahne": "bostaht", "palet": "kizil", "ses": "Otuz altı padişahın oturduğu taht, artık boştu."},
   {"ust": "29 Ekim 1923", "yazi": "Sırada *Cumhuriyet* vardı", "sahne": "ankarameclis", "palet": "yesil", "ses": "Bir yıl sonra, Cumhuriyet ilan edildi."},
-  {"yazi": "Önce *hangi padişah?*", "sahne": "istanbul", "palet": "safak", "ses": "Sırada daha detaylı bir Osmanlı serisi var. Önce hangi padişahı anlatalım?"}
+  {"yazi": "Sırada *Türk Büyükleri* var", "sahne": "istanbul", "palet": "safak", "ses": "Sırada Türk Büyükleri var. En çok kimi merak ediyorsun?"}
 ]},
 {"id": "tomris-hatun", "aciklama": "Pers İmparatorluğu'nun kurucusuna boyun eğmeyen kadın hükümdar.\n\nHerodot'a göre Massagetlerin hükümdarı Tomris, MÖ 530 civarında topraklarına giren Büyük Kiros'u yendi. Oğlu, Perslerin kurduğu tuzakta esir düşmüştü.\n\nSence bu hikâyenin ne kadarı gerçek?\n\nTürk Büyükleri, 1. bölüm. Sıradaki: Oğuz Kağan.\n\nNot: Kiros'un ölümünü farklı anlatan antik kaynaklar da var. Massagetlerin kökeni tarihçiler arasında tartışmalıdır.", "etiketler": "#tarih #türktarihi #tomrishatun #sakalar #türkbüyükleri", "sahneler": [
   {"ust": "Tomris Hatun", "yazi": "Pers kralına *boyun eğmedi*", "sahne": "tomris", "palet": "kizil", "ses": "Dünyanın en güçlü kralı, onun topraklarına göz dikti."},
@@ -498,5 +498,80 @@
   {"ust": "Yemin", "yazi": "*Güneşe* yemin etti", "sahne": "yemin", "palet": "safak", "ses": "Tomris haber saldı. Oğlumu geri ver. Yoksa güneşe yemin olsun, seni kana doyururum."},
   {"ust": "Son savaş", "yazi": "Kiros *geri dönemedi*", "sahne": "sakasavas", "palet": "kizil", "ses": "Oğlu esarette öldü. Tomris bütün gücüyle saldırdı ve Kiros savaşta öldü."},
   {"ust": "Kaynak", "yazi": "Bunu *Herodot* yazdı", "sahne": "kitap", "palet": "gece", "ses": "Bunları Herodot yazdı. Başka kaynaklar, Kiros'un ölümünü farklı anlatır."},
-  {"yazi": "Gerçek mi, *efsane mi?*", "sahne": "tomris", "palet": "safak", "ses": "Sence bu hikâye gerçek mi, efsane mi?"}]}
+  {"yazi": "Gerçek mi, *efsane mi?*", "sahne": "tomris", "palet": "safak", "ses": "Sence bu hikâye gerçek mi, efsane mi?"}]},
+{"id": "oguz-kagan", "aciklama": "Oğuz boylarının atası sayılan bir kağan. Peki gerçekten yaşadı mı?\n\nOğuz Kağan Destanı'nda gergedan avı, gökten inen ışık, yol gösteren bir kurt ve altı oğul vardır. Uygur harfli nüshası Paris'te, Fransa Millî Kütüphanesi'nde.\n\nSence Oğuz Kağan yaşadı mı?\n\nTürk Büyükleri, 2. bölüm. Sıradaki: Satuk Buğra Han.\n\nNot: Bu bir destandır. Bazı araştırmacılar Oğuz Kağan'ı Mete Han'la ilişkilendirir, kesin kanıt yoktur.", "etiketler": "#tarih #türktarihi #türkbüyükleri #oğuzkağan #destan", "sahneler": [
+  {"ust": "Oğuz Kağan", "yazi": "Boyların *efsanevi* atası", "sahne": "oguz", "palet": "kizil", "ses": "Oğuz boyları, soyunu tek bir kağana bağlar. Oğuz Kağan."},
+  {"ust": "Destan", "yazi": "*Canavarı* tek başına avladı", "sahne": "gergedan", "palet": "yesil", "ses": "Destana göre, ormanda insanları yiyen bir gergedanı avladı."},
+  {"ust": "Gökten inen ışık", "yazi": "İçinde bir *kız* vardı", "sahne": "isik", "palet": "gece", "ses": "Bir gün gökten bir ışık indi. Işığın içindeki kızla evlendi."},
+  {"ust": "Altı oğul", "yazi": "Gün, Ay, Yıldız, *Gök, Dağ, Deniz*", "sahne": "altiogul", "palet": "safak", "ses": "Altı oğlu oldu. Gün, Ay, Yıldız, Gök, Dağ ve Deniz."},
+  {"ust": "Yol gösteren", "yazi": "Orduya *bozkurt* yol açtı", "sahne": "bozkurt", "palet": "bozkir", "ses": "Seferde ordunun önünde, gök yeleli bir kurt yürüdü."},
+  {"ust": "Miras", "yazi": "Bir altın yay, *üç gümüş ok*", "sahne": "yayok", "palet": "gece", "ses": "Oğulları bir altın yay ve üç gümüş ok buldu. Yurdunu onlara paylaştırdı."},
+  {"ust": "Elimizdeki nüsha", "yazi": "Bugün *Paris'te*", "sahne": "kitap", "palet": "gece", "ses": "Destanın Uygur harfli nüshası, bugün Paris'te saklanıyor."},
+  {"yazi": "Efsane mi, *gerçek mi?*", "sahne": "oguz", "palet": "safak", "ses": "Sence Oğuz Kağan gerçekten yaşadı mı?"}]},
+{"id": "satuk-bugra-han", "aciklama": "Karahanlıların ilk Müslüman hakanı: Satuk Buğra Han.\n\nBabası ölünce amcasının yanına, Kâşgar'a gitti. İslam'ı Artuç'ta tanıdı, Abdülkerim adını aldı ve tahtı amcasından devraldı. 955'te öldü.\n\nSence tarihi ne değiştirir: inanç mı, güç mü?\n\nTürk Büyükleri, 3. bölüm. Sıradaki: Alp Tegin.\n\nNot: Müslüman oluş tarihi kaynaklarda 920 ile 945 arasında değişir. Hayatının bazı kısımları menkıbelere dayanır.", "etiketler": "#tarih #türktarihi #türkbüyükleri #satukbuğrahan #karahanlılar", "sahneler": [
+  {"ust": "Satuk Buğra Han", "yazi": "İlk *Müslüman* Karahanlı hakanı", "sahne": "kent", "palet": "safak", "ses": "Karahanlıların ilk Müslüman hakanıydı. Satuk Buğra Han."},
+  {"ust": "Kâşgar", "yazi": "Amcasına *sığındı*", "sahne": "kurultay", "palet": "gece", "ses": "Babası ölünce, annesiyle birlikte amcasının yanına sığındı."},
+  {"ust": "Artuç", "yazi": "Namaz kılanları *gördü*", "sahne": "artuc", "palet": "bozkir", "ses": "Vergi toplamaya gittiği yerde, namaz kılan insanlar gördü."},
+  {"ust": "Yeni inanç", "yazi": "Bir *sürgünden* öğrendi", "sahne": "artuc", "palet": "yesil", "ses": "İslam'ı, oraya sığınmış bir Samanlı soylusundan öğrendi."},
+  {"ust": "Yeni adı", "yazi": "*Abdülkerim*", "sahne": "kitap", "palet": "gece", "ses": "Müslüman oldu ve Abdülkerim adını aldı."},
+  {"ust": "Taht", "yazi": "Kâşgar'ı amcasından *aldı*", "sahne": "kent", "palet": "kizil", "ses": "Müslüman gönüllülerle Kâşgar'ı aldı ve amcasını tahttan indirdi."},
+  {"ust": "955", "yazi": "Mezarı *hâlâ* ziyaret ediliyor", "sahne": "turbe", "palet": "gece", "ses": "Dokuz yüz elli beşte öldü. Mezarı bugün hâlâ ziyaret ediliyor."},
+  {"yazi": "İnanç mı, *güç mü?*", "sahne": "kent", "palet": "safak", "ses": "Sence tarihi ne değiştirir? İnanç mı, güç mü?"}]},
+{"id": "alp-tegin", "aciklama": "Köle olarak satıldı, bir devletin temelini attı.\n\nAlp Tegin Samanlı sarayında muhafızdı. Azat edildi, Horasan ordularının başına kadar yükseldi. Taht mücadelesini kaybedince Gazne'yi aldı ve 963'te öldü.\n\nSence onu ne yükseltti: şans mı, azim mi?\n\nTürk Büyükleri, 4. bölüm. Sıradaki: Mama Hatun.\n\nNot: Gazneli Devleti'ni bağımsız bir güce dönüştüren kişi, damadı Sebük Tegin'dir.", "etiketler": "#tarih #türktarihi #türkbüyükleri #alptegin #gazneliler", "sahneler": [
+  {"ust": "Alp Tegin", "yazi": "Köle olarak satıldı, *devlet* kurdu", "sahne": "gulam", "palet": "kizil", "ses": "Köle olarak satıldı. Sonunda bir devletin temelini attı."},
+  {"ust": "Samanlı sarayı", "yazi": "Muhafızlıktan *komutanlığa*", "sahne": "gulam", "palet": "gece", "ses": "Samanlı sarayında muhafızdı. Azat edildi ve komutan oldu."},
+  {"ust": "Horasan", "yazi": "Orduların *başına* geçti", "sahne": "akin", "palet": "bozkir", "ses": "Yıllar sonra, Horasan ordularının başına geçti."},
+  {"ust": "961", "yazi": "Taht oyununu *kaybetti*", "sahne": "kurultay", "palet": "gece", "ses": "Tahta kendi adayını çıkarmak istedi, ama başaramadı."},
+  {"ust": "Belh", "yazi": "Peşine *ordu* gönderildi", "sahne": "nehir", "palet": "kizil", "ses": "Üzerine gönderilen orduyu yendi ve doğuya yürüdü."},
+  {"ust": "Gazne", "yazi": "Az askerle *şehri* aldı", "sahne": "kent", "palet": "safak", "ses": "Az bir kuvvetle Gazne'yi aldı. Bir yıl sonra da öldü."},
+  {"ust": "Sonrası", "yazi": "Yolları *Hindistan'a* uzandı", "sahne": "gazneli", "palet": "col", "ses": "Onun açtığı yolda, Gazneliler Hindistan'a kadar uzandı."},
+  {"yazi": "Şans mı, *azim mi?*", "sahne": "gulam", "palet": "safak", "ses": "Sence onu ne yükseltti? Şans mı, azim mi?"}]},
+{"id": "mama-hatun", "aciklama": "12. yüzyılda Erzurum'u bir kadın yönetti.\n\nMama Hatun 1191'de Saltuklu Beyliği'nin başına geçti. Askerinin başında Malazgirt kuşatmasına katıldı, Tercan'da bir kervansaray yaptırdı. Yeğenleriyle girdiği mücadelede tahtını kaybetti.\n\nOnu daha önce duymuş muydun?\n\nTürk Büyükleri, 5. bölüm. Sıradaki: Turgut Reis.", "etiketler": "#tarih #türktarihi #türkbüyükleri #mamahatun #saltuklular #tercan", "sahneler": [
+  {"ust": "Mama Hatun", "yazi": "Erzurum'u bir *kadın* yönetti", "sahne": "melike", "palet": "safak", "ses": "On ikinci yüzyılda, Erzurum'u bir kadın yönetiyordu."},
+  {"ust": "1191", "yazi": "Tahta *o geçti*", "sahne": "kurultay", "palet": "gece", "ses": "Ağabeyinden sonra, Saltuklu Beyliği'nin başına geçti."},
+  {"ust": "Malazgirt", "yazi": "Askerinin *başındaydı*", "sahne": "melikeakin", "palet": "kizil", "ses": "Malazgirt kuşatmasına, kendi askerinin başında katıldı."},
+  {"ust": "Tercan", "yazi": "Yolculara *kervansaray*", "sahne": "kervansaray", "palet": "bozkir", "ses": "Tercan'da, yolcular için büyük bir kervansaray yaptırdı."},
+  {"ust": "Taht kavgası", "yazi": "Yeğenleri *karşısına* çıktı", "sahne": "kardesler", "palet": "kizil", "ses": "Sonra yeğenleriyle taht kavgasına düştü."},
+  {"ust": "1201", "yazi": "Güçlü bir *müttefik* aradı", "sahne": "ferman", "palet": "gece", "ses": "Eyyubilere haber gönderdi. Güçlü biriyle evlenmek istiyordu."},
+  {"ust": "Son", "yazi": "Tahttan *indirildi*", "sahne": "zindan", "palet": "gece", "ses": "Yardım yetişmeden tahttan indirildi ve hapsedildi."},
+  {"ust": "Mirası", "yazi": "Adı *Tercan'da* yaşıyor", "sahne": "kervansaray", "palet": "yesil", "ses": "Tercan'ın eski adı Mamahatun'du. Kervansarayı hâlâ ayakta."},
+  {"yazi": "Onu *duymuş muydun?*", "sahne": "melike", "palet": "safak", "ses": "Onu daha önce duymuş muydun?"}]},
+{"id": "turgut-reis", "aciklama": "Esir düştü, sonra Trablusgarp'ın beylerbeyi oldu.\n\nTurgut Reis Preveze'de kendi gemisiyle savaştı, 1540'ta Cenevizlilere esir düştü. Barbaros'un baskısıyla kurtuldu. 1551'de Trablusgarp'ın fethinde rol aldı, 1565'te Malta kuşatmasında öldü.\n\nBodrum Turgutreis'e gittin mi?\n\nTürk Büyükleri, 6. bölüm. Sıradaki: II. Abdülhamid.", "etiketler": "#tarih #türktarihi #türkbüyükleri #turgutreis #osmanlı #akdeniz", "sahneler": [
+  {"ust": "Turgut Reis", "yazi": "Esaretten *beylerbeyliğine*", "sahne": "donanma", "palet": "safak", "ses": "Esir düştü. Ama Akdeniz'in en ünlü denizcilerinden biri oldu."},
+  {"ust": "Preveze, 1538", "yazi": "Kendi *gemisiyle* savaştı", "sahne": "denizsavasi", "palet": "kizil", "ses": "Preveze'de, kendi gemisiyle savaşa katıldı."},
+  {"ust": "1540", "yazi": "Cenevizlilere *esir* düştü", "sahne": "zindan", "palet": "gece", "ses": "İki yıl sonra, Korsika'da Cenevizlilere esir düştü."},
+  {"ust": "Barbaros", "yazi": "Cenova'yı *tehdit etti*", "sahne": "donanma", "palet": "kizil", "ses": "Barbaros Cenova'yı tehdit edince, serbest bırakıldı."},
+  {"ust": "Cerbe", "yazi": "*150 gemilik* kuşatma", "sahne": "haclideniz", "palet": "gece", "ses": "Cerbe'de yüz elli gemiyle kuşatıldı. Adayı iyi bildiği için kurtuldu."},
+  {"ust": "Trablusgarp", "yazi": "Önce *fetih*, sonra beylerbeyi", "sahne": "kaletop", "palet": "col", "ses": "Trablusgarp'ın fethine katıldı. Sonra oranın beylerbeyi oldu."},
+  {"ust": "Malta, 1565", "yazi": "Kuşatmada *yaralandı*", "sahne": "merdiven", "palet": "kizil", "ses": "Malta kuşatmasında başından yaralandı. Beş gün sonra öldü."},
+  {"yazi": "Bugün *Bodrum'da* yaşıyor", "sahne": "liman", "palet": "safak", "ses": "Bodrum'daki Turgutreis, adını ondan alıyor. Oraya gittin mi?"}]},
+{"id": "abdulhamid-ii", "aciklama": "33 yıl tahtta kaldı ve bugün hâlâ tartışılıyor.\n\nII. Abdülhamid döneminde ilk anayasa ilan edildi, Meclis 30 yıl kapalı kaldı. Basına sansür uygulandı; öte yandan yeni okullar açıldı, Hicaz Demiryolu yapıldı. 1909'da tahttan indirildi.\n\nSence en çok hangi yönüyle hatırlanmalı?\n\nTürk Büyükleri, 7. bölüm. Sıradaki: Nene Hatun.\n\nYorumlarda saygılı bir tartışma bekliyoruz.", "etiketler": "#tarih #türktarihi #türkbüyükleri #abdülhamid #osmanlı", "sahneler": [
+  {"ust": "II. Abdülhamid", "yazi": "*33 yıl* tahtta kaldı", "sahne": "dolmabahce", "palet": "safak", "ses": "Otuz üç yıl tahtta kaldı. Bugün hâlâ tartışılıyor."},
+  {"ust": "1876", "yazi": "İlk *anayasa*", "sahne": "ferman", "palet": "gece", "ses": "Tahta çıktığı yıl, ilk Osmanlı anayasası ilan edildi."},
+  {"ust": "1878", "yazi": "Meclis *30 yıl* kapalı kaldı", "sahne": "mebusan", "palet": "kizil", "ses": "İki yıl sonra Meclis'i tatil etti. Meclis otuz yıl toplanmadı."},
+  {"ust": "Yıldız Sarayı", "yazi": "*Sansür* ve hafiyeler", "sahne": "mektup", "palet": "gece", "ses": "Basına sansür uyguladı ve geniş bir hafiye ağı kurdu."},
+  {"ust": "Eğitim", "yazi": "Çok sayıda *yeni okul*", "sahne": "okul", "palet": "yesil", "ses": "Aynı dönemde, ülkenin dört yanında yeni okullar açıldı."},
+  {"ust": "1900-1908", "yazi": "*Hicaz* Demiryolu", "sahne": "tren", "palet": "col", "ses": "Şam'ı Medine'ye bağlayan demiryolu yapıldı."},
+  {"ust": "1909", "yazi": "Tahttan *indirildi*", "sahne": "marangoz", "palet": "kizil", "ses": "Tahttan indirildi ve Selanik'e gönderildi. Orada marangozlukla uğraştı."},
+  {"yazi": "Nasıl *hatırlanmalı?*", "sahne": "dolmabahce", "palet": "gece", "ses": "Sence en çok hangi yönüyle hatırlanmalı?"}]},
+{"id": "nene-hatun", "aciklama": "Üç aylık bebeğini evde bıraktı, tabyaya koştu.\n\nKasım 1877'de Aziziye Tabyası düşünce Erzurum halkı savunmaya katıldı. Nene Hatun 20 yaşındaydı. 1955'te Yılın Annesi seçildi ve aynı ay 98 yaşında öldü.\n\nBu hikâyeyi kime anlatmak isterdin?\n\nTürk Büyükleri, 8. bölüm. Sıradaki: Mustafa Kemal Atatürk.\n\nNot: Yaşı bazı kaynaklarda 22 olarak geçer.", "etiketler": "#tarih #türktarihi #türkbüyükleri #nenehatun #erzurum #aziziye", "sahneler": [
+  {"ust": "Nene Hatun", "yazi": "Bebeğini bıraktı, *tabyaya* koştu", "sahne": "nene", "palet": "kizil", "ses": "Bebeğini evde bıraktı ve tabyaya koştu. Nene Hatun."},
+  {"ust": "Erzurum, 1877", "yazi": "Rus ordusu *kapıdaydı*", "sahne": "tabya", "palet": "safak", "ses": "Osmanlı Rus Savaşı'nda, Rus ordusu Erzurum'a dayanmıştı."},
+  {"ust": "8 Kasım gecesi", "yazi": "*Aziziye* düştü", "sahne": "tabya", "palet": "gece", "ses": "Bir gece, Aziziye Tabyası ele geçirildi."},
+  {"ust": "Sabah ezanı", "yazi": "Haber *minarelerden* geldi", "sahne": "erzurum", "palet": "safak", "ses": "Haber, sabah ezanında minarelerden duyuruldu."},
+  {"ust": "Halk", "yazi": "*Taş, sopa,* balta", "sahne": "erzurum", "palet": "kizil", "ses": "Halk, eline ne geçtiyse alıp tabyaya koştu."},
+  {"ust": "20 yaşında", "yazi": "Kucağındaki *üç aylıktı*", "sahne": "nene", "palet": "gece", "ses": "Yirmi yaşındaki Nene Hatun da, üç aylık bebeğini bırakıp katıldı."},
+  {"ust": "Aziziye", "yazi": "Tabya *geri alındı*", "sahne": "tabyageri", "palet": "safak", "ses": "Askerler ve halk, tabyayı geri aldı."},
+  {"ust": "1955", "yazi": "*Yılın Annesi* seçildi", "sahne": "nine", "palet": "yesil", "ses": "Yetmiş sekiz yıl sonra, Yılın Annesi seçildi. Aynı ay hayata veda etti."},
+  {"yazi": "Bu hikâyeyi *kime anlatırdın?*", "sahne": "tabyageri", "palet": "kizil", "ses": "Bu hikâyeyi kime anlatmak isterdin?"}]},
+{"id": "ataturk", "aciklama": "Bir asker, bir cumhuriyet kurdu.\n\nMustafa Kemal Atatürk 1881'de Selanik'te doğdu. Çanakkale'de göğsündeki saat hayatını kurtardı. 1919'da Samsun'a çıktı, 1923'te Cumhuriyet'in ilk cumhurbaşkanı oldu. 1937'de bir geometri kitabı yayımladı.\n\nOna tek cümle yazsan, ne yazardın?\n\nTürk Büyükleri, 9. bölüm. Seri devam ediyor.", "etiketler": "#tarih #türktarihi #türkbüyükleri #atatürk #cumhuriyet", "sahneler": [
+  {"ust": "Mustafa Kemal Atatürk", "yazi": "Bir asker, bir *cumhuriyet* kurdu", "sahne": "ankarameclis", "palet": "kizil", "ses": "Bir asker, bir cumhuriyet kurdu. Mustafa Kemal Atatürk."},
+  {"ust": "Selanik, 1881", "yazi": "*Kemal* adını öğretmeni verdi", "sahne": "selanik", "palet": "safak", "ses": "Selanik'te doğdu. Kemal adını, matematik öğretmeni verdi."},
+  {"ust": "Çanakkale, 1915", "yazi": "Saati *hayatını* kurtardı", "sahne": "saat", "palet": "gece", "ses": "Çanakkale'de bir şarapnel, göğsündeki saate çarptı. Saat hayatını kurtardı."},
+  {"ust": "19 Mayıs 1919", "yazi": "*Samsun'a* çıktı", "sahne": "samsun", "palet": "safak", "ses": "On dokuz Mayıs'ta Samsun'a çıktı. Millî Mücadele başlıyordu."},
+  {"ust": "9 Eylül 1922", "yazi": "Zafer *İzmir'e* ulaştı", "sahne": "zaferatli", "palet": "kizil", "ses": "Üç yıl sonra, Türk ordusu İzmir'e girdi."},
+  {"ust": "29 Ekim 1923", "yazi": "İlk *cumhurbaşkanı*", "sahne": "ankarameclis", "palet": "yesil", "ses": "Cumhuriyet ilan edildi. İlk cumhurbaşkanı o oldu."},
+  {"ust": "1937", "yazi": "*Geometri* kitabı yazdı", "sahne": "geometri", "palet": "gece", "ses": "Bir de geometri kitabı yazdı. Üçgen kelimesi, o kitapla yerleşti."},
+  {"ust": "10 Kasım 1938", "yazi": "*Dolmabahçe'de* veda etti", "sahne": "dolmabahce", "palet": "gece", "ses": "On Kasım'da, Dolmabahçe Sarayı'nda hayata veda etti."},
+  {"yazi": "Ona *ne yazardın?*", "sahne": "ankarameclis", "palet": "safak", "ses": "Ona tek bir cümle yazsan, ne yazardın?"}]}
 ]
