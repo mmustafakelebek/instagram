@@ -408,5 +408,85 @@
   {"ust": "Yeni merkez", "yazi": "Bursa *surlara sığmadı*", "sahne": "bursa", "palet": "col", "ses": "Bursa beyliğin merkezi oldu. Şehir, surların dışına büyüdü."},
   {"ust": "Vasiyet", "yazi": "Babası da *Bursa'da* yatıyor", "sahne": "gumuslu", "palet": "gece", "ses": "Osman Gazi de Bursa'da yatıyor. Rivayete göre, bu onun vasiyetiydi."},
   {"yazi": "Güç mü, *sabır mı?*", "sahne": "hisar", "palet": "kizil", "ses": "Sence Bursa'yı ne kazandırdı? Güç mü, sabır mı?"}
+]},
+{"id": "rumeliye-gecis", "aciklama": "Osmanlı Rumeli'ye önce Bizans'ın müttefiki olarak geçti.\n\nOrhan Gazi'nin oğlu Süleyman Paşa, Kantakuzenos'a yardıma gitti ve Çimpe Kalesi'ne yerleşti. 2 Mart 1354'teki deprem Gelibolu'yu yıkınca şehre girdi.\n\nSence kaderi ne değiştirdi: davet mi, deprem mi?\n\nOsmanlı'nın Dönüm Noktaları, 2. bölüm. Sıradaki: Yıldırım Bayezid.\n\nNot: Çimpe'nin alınışı kaynaklarda farklı anlatılır, sallarla geçiş hikâyesi rivayettir. Süleyman Paşa'nın ölüm yılı 1357, 1359 veya 1360 olarak geçer.", "etiketler": "#tarih #türktarihi #süleymanpaşa #gelibolu #rumeli #osmanlı", "sahneler": [
+  {"ust": "Rumeli'ye geçiş", "yazi": "Avrupa'ya *davetle* geçtiler", "sahne": "gecis", "palet": "gece", "ses": "Osmanlı askerleri, Avrupa'ya Bizans'ın davetiyle geçti."},
+  {"ust": "Süleyman Paşa", "yazi": "Bizans *yardım* istedi", "sahne": "bulusma", "palet": "safak", "ses": "Taht kavgasındaki Kantakuzenos, Orhan Gazi'den yardım istedi. Oğlu Süleyman Paşa yola çıktı."},
+  {"ust": "1352", "yazi": "Edirne'ye *yetişti*", "sahne": "gazi", "palet": "kizil", "ses": "Süleyman Paşa, kuşatılan Edirne'nin yardımına yetişti."},
+  {"ust": "Çimpe Kalesi", "yazi": "Yerleşti ve *çıkmadı*", "sahne": "cimpe", "palet": "bozkir", "ses": "Sonra Çimpe Kalesi'ne yerleşti. Bizans kaleyi geri istedi, ama alamadı."},
+  {"ust": "2 Mart 1354", "yazi": "Deprem *surları* yıktı", "sahne": "deprem", "palet": "kizil", "ses": "Sonra büyük bir deprem oldu. Gelibolu'nun surları yıkıldı."},
+  {"ust": "Gelibolu", "yazi": "Boşalan şehre *girdi*", "sahne": "gelibolu", "palet": "yesil", "ses": "Süleyman Paşa hemen şehre girdi. Surları onardı, Türkmenleri yerleştirdi."},
+  {"ust": "Bolayır", "yazi": "Avda *atından* düştü", "sahne": "turbe", "palet": "gece", "ses": "Birkaç yıl sonra, avda atından düşüp öldü. Mezarı Bolayır'da."},
+  {"yazi": "Davet mi, *deprem mi?*", "sahne": "cimpe", "palet": "safak", "ses": "Sence kaderi ne değiştirdi? Davet mi, deprem mi?"}
+]},
+{"id": "yildirim-bayezid", "aciklama": "Haçlıları yendi, Timur'a yenildi.\n\nYıldırım Bayezid 1396'da Niğbolu'da büyük bir Haçlı ordusunu bozguna uğrattı. 28 Temmuz 1402'de Ankara'da Timur'a esir düştü, 1403'te Akşehir'de öldü.\n\nTimur gelmeseydi, İstanbul daha mı erken alınırdı?\n\nOsmanlı'nın Dönüm Noktaları, 3. bölüm. Sıradaki: Çelebi Mehmed.\n\nNot: Demir kafese konduğu hikâyesi tarihçiler arasında tartışmalıdır.", "etiketler": "#tarih #türktarihi #yıldırımbayezid #ankarasavaşı #timur #osmanlı", "sahneler": [
+  {"ust": "Yıldırım Bayezid", "yazi": "Haçlıları yendi, *Timur'a* yenildi", "sahne": "yildirim", "palet": "kizil", "ses": "Haçlıları yenen sultan, Timur'a yenildi."},
+  {"ust": "Lakabı", "yazi": "Neden *Yıldırım?*", "sahne": "yildirim", "palet": "gece", "ses": "Savaştaki atılganlığı yüzünden, ona Yıldırım dediler."},
+  {"ust": "Niğbolu, 1396", "yazi": "*Haçlı ordusunu* bozdu", "sahne": "hacli", "palet": "safak", "ses": "Niğbolu'da, büyük bir Haçlı ordusunu bozguna uğrattı."},
+  {"ust": "İstanbul", "yazi": "Şehri *yıllarca* kuşattı", "sahne": "istanbulsur", "palet": "bozkir", "ses": "İstanbul'u yıllarca abluka altında tuttu."},
+  {"ust": "28 Temmuz 1402", "yazi": "Karşısına *Timur* çıktı", "sahne": "gazneli", "palet": "col", "ses": "Sonra Timur, filleriyle Anadolu'ya geldi. İki ordu, Ankara'da karşılaştı."},
+  {"ust": "Savaşın kaderi", "yazi": "Askerler *saf değiştirdi*", "sahne": "arada", "palet": "kizil", "ses": "Savaş sırasında bazı birlikler, Timur'un tarafına geçti."},
+  {"ust": "Esaret", "yazi": "Akşehir'de *esir* öldü", "sahne": "esaret", "palet": "gece", "ses": "Bayezid esir düştü. Ertesi yıl, Akşehir'de öldü."},
+  {"yazi": "Timur *gelmeseydi?*", "sahne": "istanbulsur", "palet": "safak", "ses": "Timur gelmeseydi, sence İstanbul daha erken alınır mıydı?"}
+]},
+{"id": "celebi-mehmed", "aciklama": "Dağılan devleti yeniden bir araya getirdi.\n\nAnkara Savaşı'ndan sonra Yıldırım'ın oğulları on bir yıl boyunca taht için savaştı. Çelebi Mehmed, 5 Temmuz 1413'te kardeşi Musa'yı yenip tek sultan oldu.\n\nSence ona devletin ikinci kurucusu denir mi?\n\nOsmanlı'nın Dönüm Noktaları, 4. bölüm. Sıradaki: Fatih'in fetihten sonrası.", "etiketler": "#tarih #türktarihi #çelebimehmed #fetretdevri #bursa #osmanlı", "sahneler": [
+  {"ust": "Çelebi Mehmed", "yazi": "Dağılan devleti *topladı*", "sahne": "sehzadeler", "palet": "safak", "ses": "Devlet dağılmıştı. Onu yeniden toplayan, Çelebi Mehmed oldu."},
+  {"ust": "1402", "yazi": "Taht *boş* kaldı", "sahne": "bostaht", "palet": "gece", "ses": "Ankara Savaşı'nda sultan esir düşünce, taht boş kaldı."},
+  {"ust": "Fetret Devri", "yazi": "Kardeşler *birbirine* düştü", "sahne": "kardesler", "palet": "kizil", "ses": "Yıldırım'ın oğulları, on bir yıl taht için savaştı."},
+  {"ust": "Amasya", "yazi": "Gücünü *burada* topladı", "sahne": "amasya", "palet": "bozkir", "ses": "Çelebi Mehmed, gücünü Amasya ve Tokat'ta topladı."},
+  {"ust": "Rakipler", "yazi": "Sırayla *elendiler*", "sahne": "gazi", "palet": "col", "ses": "Önce kardeşi İsa'yı yendi. Süleyman'ı ise öbür kardeşi Musa ortadan kaldırdı."},
+  {"ust": "5 Temmuz 1413", "yazi": "Artık *tek sultan*", "sahne": "divan", "palet": "safak", "ses": "Son savaşta Musa'yı da yendi ve tek sultan oldu."},
+  {"ust": "Yeşil Türbe", "yazi": "*Bursa'da* yatıyor", "sahne": "yesilturbe", "palet": "yesil", "ses": "Sekiz yıl sonra öldü. Bursa'daki Yeşil Türbe'de yatıyor."},
+  {"yazi": "İkinci kurucu *o mu?*", "sahne": "sehzadeler", "palet": "gece", "ses": "Sence ona, devletin ikinci kurucusu denir mi?"}
+]},
+{"id": "fatih-fetihten-sonra", "aciklama": "İstanbul'u aldı. Peki sonra ne yaptı?\n\nFatih, boşalmış şehre aileler getirtti, Ortodoks patriğini atadı, Topkapı Sarayı'nı ve medreseleri yaptırdı. Venedikli ressam Bellini sarayında portresini çizdi.\n\nSence hangisi daha zor: bir şehri almak mı, yaşatmak mı?\n\nOsmanlı'nın Dönüm Noktaları, 5. bölüm. Sıradaki: Yavuz Sultan Selim.", "etiketler": "#tarih #türktarihi #fatihsultanmehmed #istanbul #topkapısarayı #osmanlı", "sahneler": [
+  {"ust": "Fatih Sultan Mehmed", "yazi": "Asıl iş *fetihten sonra* başladı", "sahne": "istanbul", "palet": "safak", "ses": "Fetih bitti. Ama Fatih'in asıl işi, ondan sonra başladı."},
+  {"ust": "1453", "yazi": "Şehir *yarı boştu*", "sahne": "bossehir", "palet": "gece", "ses": "Aldığı şehrin büyük bölümü boştu ve yoksuldu."},
+  {"ust": "Yeni sakinler", "yazi": "Gelene *ev* verildi", "sahne": "iskan", "palet": "yesil", "ses": "Yeni gelenlere boş evler verildi. Kimi isteyerek geldi, kimi zorla getirildi."},
+  {"ust": "1454", "yazi": "Ortodoks *patriğini* atadı", "sahne": "patrik", "palet": "gece", "ses": "Ortodoks patriğini atadı. Rumların şehre dönmesini istiyordu."},
+  {"ust": "Yeni başkent", "yazi": "Saray, çarşı, *medrese*", "sahne": "topkapi", "palet": "bozkir", "ses": "Topkapı Sarayı'nı, büyük bir çarşıyı ve medreseleri yaptırdı."},
+  {"ust": "Ressam Bellini", "yazi": "Portresini *Venedikliye* çizdirdi", "sahne": "ressam", "palet": "col", "ses": "Venedikli ressam Bellini'yi sarayına çağırdı ve portresini yaptırdı."},
+  {"ust": "3 Mayıs 1481", "yazi": "*Sefer yolunda* öldü", "sahne": "kurultay", "palet": "kizil", "ses": "Kırk dokuz yaşındaydı. Yeni bir sefere çıkmışken öldü."},
+  {"yazi": "Almak mı zor, *yaşatmak mı?*", "sahne": "istanbul", "palet": "gece", "ses": "Sence hangisi daha zor? Bir şehri almak mı, yaşatmak mı?"}
+]},
+{"id": "yavuz-sultan-selim", "aciklama": "Yalnızca sekiz yıl tahtta kaldı, ama haritayı değiştirdi.\n\nYavuz Sultan Selim 1514'te Çaldıran'ı, 1516'da Mercidabık'ı, 1517'de Ridaniye'yi kazandı. Suriye ve Mısır Osmanlı'ya geçti.\n\nSekiz yıl daha yaşasaydı sence ne olurdu?\n\nOsmanlı'nın Dönüm Noktaları, 6. bölüm. Sıradaki: Kanuni Sultan Süleyman.\n\nNot: Çölün Gazze ile Salihiye arasındaki bölümü 9-16 Ocak 1517'de geçildi.", "etiketler": "#tarih #türktarihi #yavuzsultanselim #çaldıran #mısır #osmanlı", "sahneler": [
+  {"ust": "Yavuz Sultan Selim", "yazi": "*Sekiz yılda* haritayı değiştirdi", "sahne": "colgecis", "palet": "safak", "ses": "Yalnızca sekiz yıl tahtta kaldı. Ama haritayı değiştirdi."},
+  {"ust": "1512", "yazi": "*Babasını* tahttan indirdi", "sahne": "divan", "palet": "gece", "ses": "Babası İkinci Bayezid'i, tahttan çekilmeye zorladı."},
+  {"ust": "Çaldıran, 1514", "yazi": "*Toplar* konuştu", "sahne": "topcu", "palet": "kizil", "ses": "Çaldıran'da Safevi atlılarını, top ve tüfekle yendi."},
+  {"ust": "Mercidabık, 1516", "yazi": "*Suriye* yolu açıldı", "sahne": "topcu", "palet": "bozkir", "ses": "Mercidabık'ta Memlük ordusunu yendi. Suriye'nin yolu açıldı."},
+  {"ust": "Ocak 1517", "yazi": "Çölü *bir haftada* geçti", "sahne": "colgecis", "palet": "col", "ses": "Ordusu, Sina Çölü'nü yaklaşık bir haftada geçti."},
+  {"ust": "1517", "yazi": "*Kahire* alındı", "sahne": "kahire", "palet": "safak", "ses": "Ridaniye zaferinden sonra Kahire'ye girdi. Memlük Devleti yıkıldı."},
+  {"ust": "Halifelik", "yazi": "Devir töreni *efsane*", "sahne": "kitap", "palet": "gece", "ses": "Halifeliği törenle devraldığı anlatılır. Tarihçilere göre, böyle bir tören olmadı."},
+  {"yazi": "Sekiz yıl daha *yaşasaydı?*", "sahne": "kahire", "palet": "col", "ses": "Sekiz yıl daha yaşasaydı, sence ne olurdu?"}
+]},
+{"id": "kanuni-sultan-suleyman", "aciklama": "46 yıl hüküm sürdü. Ama sağlığında ona Kanuni denmiyordu.\n\nBelgrad, Rodos, Mohaç ve Viyana kapıları. On üç büyük sefere çıktı ve 1566'da Zigetvar önünde öldü. Ölümü ordudan gizlendi.\n\nSence ona hangisi daha çok yakışıyor: Kanuni mi, Muhteşem mi?\n\nOsmanlı'nın Dönüm Noktaları, 7. bölüm. Sıradaki: İkinci Viyana Kuşatması.", "etiketler": "#tarih #türktarihi #kanunisultansüleyman #mohaç #süleymaniye #osmanlı", "sahneler": [
+  {"ust": "Sultan Süleyman", "yazi": "*46 yıl* tahtta kaldı", "sahne": "suleymaniye", "palet": "safak", "ses": "Kırk altı yıl hüküm sürdü. Tahtta en uzun kalan padişah oydu."},
+  {"ust": "1520", "yazi": "Tahta *25 yaşında* çıktı", "sahne": "divan", "palet": "gece", "ses": "Tahta çıktığında, yirmi beş yaşındaydı."},
+  {"ust": "İlk seferler", "yazi": "Önce *Belgrad*, sonra Rodos", "sahne": "kaletop", "palet": "bozkir", "ses": "Önce Belgrad'ı, ertesi yıl da Rodos'u aldı."},
+  {"ust": "Mohaç, 1526", "yazi": "*Birkaç saatte* zafer", "sahne": "topcu", "palet": "kizil", "ses": "Mohaç'ta, Macar ordusunu birkaç saatte yendi."},
+  {"ust": "1529", "yazi": "*Viyana* önünde durdu", "sahne": "viyana", "palet": "gece", "ses": "Viyana'yı on yedi gün kuşattı, ama alamadı."},
+  {"ust": "Lakabı", "yazi": "Kanuni adı *sonradan* geldi", "sahne": "kitap", "palet": "bozkir", "ses": "Kanuni lakabı ise, ölümünden çok sonra yaygınlaştı."},
+  {"ust": "Zigetvar, 1566", "yazi": "Ölümünü *gizlediler*", "sahne": "kurultay", "palet": "gece", "ses": "Son seferinde, Zigetvar önünde öldü. Ölümü haftalarca gizlendi."},
+  {"yazi": "Kanuni mi, *Muhteşem mi?*", "sahne": "suleymaniye", "palet": "yesil", "ses": "Avrupa ona Muhteşem dedi. Sence hangisi daha çok yakışıyor?"}
+]},
+{"id": "ikinci-viyana-1683", "aciklama": "İki ay kuşattılar, bir günde kaybettiler.\n\nKara Mustafa Paşa'nın ordusu 14 Temmuz 1683'te Viyana önüne geldi. 12 Eylül'de Polonya Kralı Sobieski'nin yardım ordusu Kahlenberg tepelerinden indi ve kuşatma bozgunla bitti.\n\nSence Viyana alınabilir miydi?\n\nOsmanlı'nın Dönüm Noktaları, 8. bölüm. Sıradaki: Saltanatın sonu.", "etiketler": "#tarih #türktarihi #viyanakuşatması #karamustafapaşa #1683 #osmanlı", "sahneler": [
+  {"ust": "İkinci Viyana", "yazi": "İki ay kuşattı, *bir günde* kaybetti", "sahne": "viyana", "palet": "kizil", "ses": "İki ay kuşattılar. Bir günde kaybettiler."},
+  {"ust": "Kara Mustafa Paşa", "yazi": "İlk hedef *Viyana değildi*", "sahne": "divan", "palet": "gece", "ses": "Seferin ilk hedefi başka kalelerdi. Sadrazam Kara Mustafa Paşa, Viyana'yı seçti."},
+  {"ust": "14 Temmuz 1683", "yazi": "Kuşatma *başladı*", "sahne": "kaletop", "palet": "safak", "ses": "Ordu, temmuz ortasında Viyana önüne geldi."},
+  {"ust": "İki ay", "yazi": "Şehir *direndi*", "sahne": "viyana", "palet": "gece", "ses": "Şehir direndi. Kuşatma uzadı, ordugâhta yiyecek azaldı."},
+  {"ust": "Kahlenberg", "yazi": "Yardım *tepeden* indi", "sahne": "husar", "palet": "safak", "ses": "Polonya Kralı, büyük bir orduyla yardıma geldi ve tepeleri tuttu."},
+  {"ust": "12 Eylül", "yazi": "Ordu *bozguna* uğradı", "sahne": "husar", "palet": "kizil", "ses": "Onları durdurması beklenen Kırım kuvvetleri, savaşa girmedi. Osmanlı ordusu bozuldu."},
+  {"ust": "25 Aralık", "yazi": "Paşa *idam* edildi", "sahne": "esaret", "palet": "gece", "ses": "Kara Mustafa Paşa, aynı yılın sonunda Belgrad'da idam edildi."},
+  {"yazi": "Viyana *alınabilir miydi?*", "sahne": "viyana", "palet": "safak", "ses": "Sence Viyana alınabilir miydi?"}
+]},
+{"id": "saltanatin-sonu-1922", "aciklama": "600 yılı aşan saltanat, 1 Kasım 1922'de bitti.\n\nTürkiye Büyük Millet Meclisi saltanatı kaldırdı. Son padişah Vahdettin 17 Kasım'da bir İngiliz gemisiyle İstanbul'dan ayrıldı. Bir yıl sonra Cumhuriyet ilan edildi.\n\nSırada daha detaylı bir Osmanlı serisi var. Önce hangi padişahı anlatalım?\n\nOsmanlı'nın Dönüm Noktaları, 9. bölüm. Serinin son bölümü.", "etiketler": "#tarih #türktarihi #saltanat #cumhuriyet #1922 #osmanlı", "sahneler": [
+  {"ust": "1 Kasım 1922", "yazi": "*600 yıllık* saltanat bitti", "sahne": "dolmabahce", "palet": "gece", "ses": "Altı yüz yılı aşan saltanat, tek bir kararla bitti."},
+  {"ust": "Kurtuluş Savaşı", "yazi": "Zaferi *Meclis* kazandı", "sahne": "ankarameclis", "palet": "safak", "ses": "Kurtuluş Savaşı'nı, Ankara'daki Meclis yönetmiş ve kazanmıştı."},
+  {"ust": "Lozan daveti", "yazi": "Barışa *iki hükümet* çağrıldı", "sahne": "mektup", "palet": "gece", "ses": "Ama barış görüşmelerine, İstanbul hükümeti de çağrıldı."},
+  {"ust": "Meclis'in kararı", "yazi": "Saltanat *kaldırıldı*", "sahne": "ankarameclis", "palet": "kizil", "ses": "Meclis, bir Kasım'da saltanatı kaldırdı. Halifelik bir süre daha sürdü."},
+  {"ust": "17 Kasım 1922", "yazi": "Son padişah *ayrıldı*", "sahne": "sonyolcu", "palet": "safak", "ses": "Son padişah Vahdettin, bir İngiliz gemisiyle İstanbul'dan ayrıldı."},
+  {"ust": "36 padişah", "yazi": "Taht *boş* kaldı", "sahne": "bostaht", "palet": "kizil", "ses": "Otuz altı padişahın oturduğu taht, artık boştu."},
+  {"ust": "29 Ekim 1923", "yazi": "Sırada *Cumhuriyet* vardı", "sahne": "ankarameclis", "palet": "yesil", "ses": "Bir yıl sonra, Cumhuriyet ilan edildi."},
+  {"yazi": "Önce *hangi padişah?*", "sahne": "istanbul", "palet": "safak", "ses": "Sırada daha detaylı bir Osmanlı serisi var. Önce hangi padişahı anlatalım?"}
 ]}
 ]
