@@ -336,7 +336,7 @@
   {"ust": "Ahlatlı Hürremşah", "yazi": "Taşa *can veren* mimar", "sahne": "tasci", "palet": "col", "ses": "Taşa can veren mimar, Ahlatlı Hürremşah'tı."},
   {"ust": "Gölge oyunu", "yazi": "Kapıda *namaz kılan* siluet", "sahne": "tackapi", "palet": "col", "ses": "Yazın ikindi vakti, kapıda namaz kılan bir insanı andıran gölge beliriyor."},
   {"ust": "1985", "yazi": "*Dünya Mirası* Listesi'nde", "sahne": "divrigi", "palet": "gece", "ses": "Bu eser bugün, Dünya Mirası Listesi'nde."},
-  {"yazi": "Divriği'ye *gittin mi?*", "sahne": "divrigi", "palet": "safak", "ses": "Sen Divriği'ye gittin mi?"}
+  {"yazi": "Divriği'ye *gittin mi?*", "sahne": "divrigi", "palet": "safak", "ses": "Sen, hiç Divriği'ye gittin mi?"}
 ]},
 {"id": "artuklular", "aciklama": "800 yıl önce, Diyarbakır'daki bir sarayda çalışan makineler vardı.\n\nCezerî, Artuklu sarayında yaklaşık 25 yıl çalıştı. 50 düzeneği, nasıl yapılacağıyla birlikte kitabında anlattı.\n\nHangisini evinde isterdin: fil saati mi, makine hizmetkâr mı?\n\nAnadolu Beylikleri, 4. bölüm. Sıradaki: Karamanoğulları.\n\nNot: Çizimler temsilîdir. Kitabın tamamlanma tarihi kaynaklarda 1205 veya 1206 olarak geçer.", "etiketler": "#tarih #türktarihi #artuklular #cezeri #diyarbakır #anadolubeylikleri", "sahneler": [
   {"ust": "Artuklular", "yazi": "800 yıl önce *saray makineleri*", "sahne": "otomat", "palet": "gece", "ses": "Sekiz yüz yıl önce, bu sarayda makineler çalışıyordu."},
@@ -364,7 +364,7 @@
   {"ust": "1299", "yazi": "Gölün yanına *cami* yaptırdı", "sahne": "beysehir", "palet": "safak", "ses": "Gölün yanına büyük bir cami yaptırdı."},
   {"ust": "Ahşap direkler", "yazi": "Çatıyı *ağaçlar* taşıyor", "sahne": "ahsapcami", "palet": "col", "ses": "Çatısını, kırktan fazla ahşap direk taşıyor."},
   {"ust": "Karlık", "yazi": "Ortasına *kar* doldurulurdu", "sahne": "karlik", "palet": "gece", "ses": "Anlatılana göre, ortadaki çukura kar doldurulur, nemi ahşabı korurdu."},
-  {"ust": "1326", "yazi": "Moğol valisi beyliği *bitirdi*", "sahne": "akin", "palet": "kizil", "ses": "Beylik uzun sürmedi. Moğol valisi, son beyi öldürttü."},
+  {"ust": "1326", "yazi": "Moğol valisi beyliği *bitirdi*", "sahne": "akin", "palet": "kizil", "ses": "Beylik uzun sürmedi. Moğolların valisi, son beyi öldürttü."},
   {"ust": "700 yıl sonra", "yazi": "Cami hâlâ *ayakta*", "sahne": "beysehir", "palet": "yesil", "ses": "Ama cami, yedi yüz yıldır ayakta. Bugün, Dünya Mirası Listesi'nde."},
   {"yazi": "Taş mı, *ahşap mı?*", "sahne": "ahsapcami", "palet": "safak", "ses": "Sence hangisi daha etkileyici? Taş mı, ahşap mı?"}
 ]},
@@ -384,8 +384,8 @@
   {"ust": "Denge oyunu", "yazi": "Osmanlı mı, *Memlük mü?*", "sahne": "arada", "palet": "col", "ses": "Bir yanda Osmanlı, öbür yanda Memlükler vardı. Sık sık taraf değiştirdiler."},
   {"ust": "Düğün siyaseti", "yazi": "Üç kız, *üç Osmanlı*", "sahne": "gelin", "palet": "safak", "ses": "Üç kızları, Osmanlı hanedanına gelin gitti."},
   {"ust": "Damatlar", "yazi": "Biri *Fatih Sultan Mehmed*", "sahne": "gelin", "palet": "gece", "ses": "Damatları Çelebi Mehmed, Fatih ve İkinci Bayezid'di."},
-  {"ust": "1514", "yazi": "Çaldıran'a *katılmadı*", "sahne": "kurultay", "palet": "kizil", "ses": "Yavuz, Çaldıran Seferi için destek istedi. Alaüddevle Bey katılmadı."},
-  {"ust": "1515", "yazi": "Yavuz *ordusunu* gönderdi", "sahne": "gazi", "palet": "safak", "ses": "Ertesi yıl, Osmanlı ordusu geldi. Alaüddevle Bey savaşta öldü."},
+  {"ust": "1514, Alaüddevle Bey", "yazi": "Çaldıran'a *katılmadı*", "sahne": "kurultay", "palet": "kizil", "ses": "Yavuz, Çaldıran Seferi için destek istedi. Dulkadir beyi katılmadı."},
+  {"ust": "1515", "yazi": "Yavuz *ordusunu* gönderdi", "sahne": "gazi", "palet": "safak", "ses": "Ertesi yıl, Osmanlı ordusu geldi. Dulkadir beyi savaşta öldü."},
   {"yazi": "Sen kimi *seçerdin?*", "sahne": "arada", "palet": "safak", "ses": "Sen olsan, hangi tarafı seçerdin?"}
 ]},
 {"id": "karesiogullari", "aciklama": "Osmanlı'ya katıldılar ve Rumeli yolunda yanında oldular.\n\nKaresioğulları Balıkesir, Bergama ve Çanakkale çevresinde hüküm sürdü. Aile içindeki taht kavgası beyliğin sonunu getirdi. Karesi beyleri, Osmanlı'nın Rumeli'ye geçişine büyük destek verdi.\n\nDokuz beylik anlattık. Sence en güçlüsü hangisiydi?\n\nAnadolu Beylikleri, 9. bölüm. Serinin son bölümü. Sıradaki seri: Osmanlı.\n\nNot: Beyliğin Osmanlı'ya katılışı 1345 veya hemen sonrasına tarihlenir.", "etiketler": "#tarih #türktarihi #karesioğulları #balıkesir #osmanlı #anadolubeylikleri", "sahneler": [
