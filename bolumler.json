@@ -317,5 +317,85 @@
   {"ust": "Gözü tahttaydı", "yazi": "Kendini *imparator* ilan etti", "sahne": "donanma", "palet": "kizil", "ses": "Bir Bizans prensesinin yazdığına göre, kendini imparator ilan etti."},
   {"ust": "Sonu", "yazi": "Damadı onu *ziyafette* öldürttü", "sahne": "ziyafet", "palet": "gece", "ses": "Sonunu damadı getirdi. Kılıç Arslan, onu bir ziyafette öldürttü."},
   {"yazi": "Damadı *haklı mıydı?*", "sahne": "liman", "palet": "safak", "ses": "Sence damadı haklı mıydı?"}
+]},
+{"id": "danismendliler", "aciklama": "Haçlıların ünlü komutanı, üç yıl Anadolu'da tutsak kaldı.\n\nDanişmendli Gümüştegin, 1100'de Antakya'nın Haçlı hükümdarı Bohemund'u pusuya düşürdü. Onu kurtarmaya gelen Haçlı ordusu 1101'de Merzifon yakınında bozguna uğradı.\n\nSen olsan fidyeyi kabul eder miydin?\n\nAnadolu Beylikleri, 2. bölüm. Sıradaki: Mengücekliler.", "etiketler": "#tarih #türktarihi #danişmendliler #haçlıseferleri #niksar #anadolubeylikleri", "sahneler": [
+  {"ust": "Danişmendliler", "yazi": "Haçlı komutanını *hapsettiler*", "sahne": "zindan", "palet": "gece", "ses": "Haçlıların ünlü komutanını, üç yıl hapiste tuttular."},
+  {"ust": "Danişmend Gazi", "yazi": "Sivas'ta *beylik* kurdu", "sahne": "akin", "palet": "bozkir", "ses": "Danişmend Gazi, Malazgirt'ten sonra Sivas'ta bir beylik kurdu."},
+  {"ust": "1100", "yazi": "Bohemund *pusuya* düştü", "sahne": "pusu", "palet": "safak", "ses": "Oğlu Gümüştegin, Malatya'ya yardıma gelen Bohemund'u pusuya düşürdü."},
+  {"ust": "Niksar", "yazi": "Kale zindanında *üç yıl*", "sahne": "zindan", "palet": "kizil", "ses": "Antakya'nın Haçlı hükümdarı, Niksar'da hapsedildi."},
+  {"ust": "1101", "yazi": "Kurtarmaya *yeni ordu* geldi", "sahne": "hacli", "palet": "gece", "ses": "Onu kurtarmak için, Avrupa'dan yeni bir Haçlı ordusu geldi."},
+  {"ust": "Merzifon", "yazi": "Türk beyleri *birleşti*", "sahne": "gazi", "palet": "kizil", "ses": "Türk beyleri birleşti ve bu orduyu, Merzifon yakınında yendi."},
+  {"ust": "1103", "yazi": "*Fidye* karşılığı serbest", "sahne": "fidye", "palet": "col", "ses": "Bohemund sonunda, fidye karşılığında serbest bırakıldı."},
+  {"yazi": "Sen olsan *bırakır mıydın?*", "sahne": "fidye", "palet": "safak", "ses": "Sen olsan, fidyeyi alıp bırakır mıydın?"}
+]},
+{"id": "mengucekliler", "aciklama": "Küçük bir beylik, taşı dantel gibi işletti.\n\nDivriği Ulu Camii'ni 1228'de Mengücekli Ahmed Şah, bitişiğindeki hastaneyi eşi Turan Melek yaptırdı. Başmimarı Ahlatlı Hürremşah'tı. Yapı 1985'ten beri UNESCO Dünya Mirası Listesi'nde.\n\nDivriği'ye gittin mi?\n\nAnadolu Beylikleri, 3. bölüm. Sıradaki: Artuklular.\n\nNot: Gölge, güneşin açısına bağlı oluşur. Bilerek mi tasarlandığı kesin olarak bilinmiyor.", "etiketler": "#tarih #türktarihi #mengücekliler #divriğiulucamii #sivas #anadolubeylikleri", "sahneler": [
+  {"ust": "Mengücekliler", "yazi": "Taşı *dantel gibi* işlettiler", "sahne": "tackapi", "palet": "bozkir", "ses": "Küçük bir beylik, taşı dantel gibi işletti."},
+  {"ust": "Erzincan ve Divriği", "yazi": "Küçük bir *Anadolu beyliği*", "sahne": "akin", "palet": "safak", "ses": "Mengücekliler, Erzincan ve Divriği çevresinde hüküm sürdü."},
+  {"ust": "1228", "yazi": "Ahmed Şah *cami* yaptırdı", "sahne": "divrigi", "palet": "bozkir", "ses": "Ahmed Şah, Divriği'de büyük bir cami yaptırdı."},
+  {"ust": "Turan Melek", "yazi": "Eşi *hastane* yaptırdı", "sahne": "sifahane", "palet": "yesil", "ses": "Eşi Turan Melek ise, caminin bitişiğine bir hastane yaptırdı."},
+  {"ust": "Ahlatlı Hürremşah", "yazi": "Taşa *can veren* mimar", "sahne": "tasci", "palet": "col", "ses": "Taşa can veren mimar, Ahlatlı Hürremşah'tı."},
+  {"ust": "Gölge oyunu", "yazi": "Kapıda *namaz kılan* siluet", "sahne": "tackapi", "palet": "col", "ses": "Yazın ikindi vakti, kapıda namaz kılan bir insanı andıran gölge beliriyor."},
+  {"ust": "1985", "yazi": "*Dünya Mirası* Listesi'nde", "sahne": "divrigi", "palet": "gece", "ses": "Bu eser bugün, Dünya Mirası Listesi'nde."},
+  {"yazi": "Divriği'ye *gittin mi?*", "sahne": "divrigi", "palet": "safak", "ses": "Sen Divriği'ye gittin mi?"}
+]},
+{"id": "artuklular", "aciklama": "800 yıl önce, Diyarbakır'daki bir sarayda çalışan makineler vardı.\n\nCezerî, Artuklu sarayında yaklaşık 25 yıl çalıştı. 50 düzeneği, nasıl yapılacağıyla birlikte kitabında anlattı.\n\nHangisini evinde isterdin: fil saati mi, makine hizmetkâr mı?\n\nAnadolu Beylikleri, 4. bölüm. Sıradaki: Karamanoğulları.\n\nNot: Çizimler temsilîdir. Kitabın tamamlanma tarihi kaynaklarda 1205 veya 1206 olarak geçer.", "etiketler": "#tarih #türktarihi #artuklular #cezeri #diyarbakır #anadolubeylikleri", "sahneler": [
+  {"ust": "Artuklular", "yazi": "800 yıl önce *saray makineleri*", "sahne": "otomat", "palet": "gece", "ses": "Sekiz yüz yıl önce, bu sarayda makineler çalışıyordu."},
+  {"ust": "Diyarbakır", "yazi": "Sarayın mühendisi: *Cezerî*", "sahne": "atolye", "palet": "bozkir", "ses": "Cezeri, Diyarbakır'daki Artuklu sarayında yaklaşık yirmi beş yıl çalıştı."},
+  {"ust": "Fil saati", "yazi": "Yarım saatte bir *hareket ediyordu*", "sahne": "filsaat", "palet": "col", "ses": "En ünlüsü fil saatiydi. Üstündeki figürler, yarım saatte bir hareket ediyordu."},
+  {"ust": "Makine hizmetkâr", "yazi": "Misafire *havlu* uzatıyordu", "sahne": "otomat", "palet": "safak", "ses": "Misafire havlu uzatan bir makine hizmetkâr da yaptı."},
+  {"ust": "Su makineleri", "yazi": "Suyu *yukarı* taşıdı", "sahne": "sudolabi", "palet": "yesil", "ses": "Suyu yukarı taşıyan makineler tasarladı."},
+  {"ust": "Kitabı", "yazi": "*50 düzeneği* tek tek anlattı", "sahne": "kitap", "palet": "gece", "ses": "Elli düzeneği, nasıl yapılacağıyla birlikte kitabında anlattı."},
+  {"ust": "Bugün", "yazi": "Robot biliminin *öncülerinden*", "sahne": "atolye", "palet": "kizil", "ses": "Bugün, robot biliminin öncülerinden biri sayılıyor."},
+  {"yazi": "Fil saati mi, *hizmetkâr mı?*", "sahne": "filsaat", "palet": "safak", "ses": "Hangisini evinde isterdin? Fil saatini mi, makine hizmetkârı mı?"}
+]},
+{"id": "karamanogullari", "aciklama": "\"Türkçeden başka dil konuşulmayacak.\" Peki bu kararı kim aldı?\n\nKaramanoğlu Mehmed Bey, Mayıs 1277'de Konya'ya girdi. Toplanan divanda, sarayda ve mecliste yalnız Türkçe konuşulması kararlaştırıldı.\n\nEn sevdiğin Türkçe kelimeyi yaz.\n\nAnadolu Beylikleri, 5. bölüm. Sıradaki: Eşrefoğulları.\n\nNot: Kararı Mehmed Bey'e mal eden tarihçiler de var, divanın ortak kararı sayanlar da. Mehmed Bey'in ölüm tarihi kaynaklarda 1277 veya 1279 olarak geçer.", "etiketler": "#tarih #türktarihi #karamanoğulları #türkçe #konya #anadolubeylikleri", "sahneler": [
+  {"ust": "Karamanoğulları", "yazi": "Selçuklu *başkentine* girdiler", "sahne": "konyakapi", "palet": "kizil", "ses": "Toroslardan geldiler ve Selçuklu'nun başkentine girdiler."},
+  {"ust": "13. yüzyıl", "yazi": "Anadolu *Moğol baskısı* altındaydı", "sahne": "kurultay", "palet": "gece", "ses": "O yıllarda Anadolu, Moğol baskısı altındaydı."},
+  {"ust": "Mayıs 1277", "yazi": "Konya'nın kapılarını *yaktılar*", "sahne": "konyakapi", "palet": "safak", "ses": "Karamanoğlu Mehmed Bey'in askerleri, Konya'nın kapılarını yakıp şehre girdi."},
+  {"ust": "Yeni sultan", "yazi": "Tahta *Siyavuş* çıktı", "sahne": "divan", "palet": "gece", "ses": "Mehmed Bey, tahta Siyavuş adında bir sultan çıkardı."},
+  {"ust": "Divan kararı", "yazi": "Yalnız *Türkçe* konuşulacak", "sahne": "ferman", "palet": "col", "ses": "Toplanan divanda karar alındı. Sarayda ve mecliste, Türkçeden başka dil konuşulmayacaktı."},
+  {"ust": "Peki kim aldı?", "yazi": "Kaynak *divanı* gösteriyor", "sahne": "kitap", "palet": "gece", "ses": "Bu karar Mehmed Bey'in fermanı diye bilinir. Ama dönemin kaynağı, divanın kararı olduğunu yazar."},
+  {"ust": "37 gün", "yazi": "Konya'da *uzun kalamadı*", "sahne": "akin", "palet": "bozkir", "ses": "Konya'da yalnızca otuz yedi gün kalabildi. Sonunda, Moğol oklarıyla öldü."},
+  {"yazi": "En sevdiğin *Türkçe kelime?*", "sahne": "ferman", "palet": "safak", "ses": "En sevdiğin Türkçe kelime hangisi?"}
+]},
+{"id": "esrefogullari", "aciklama": "Bu caminin içinde ağaçtan bir orman var.\n\nEşrefoğlu Süleyman Bey, Beyşehir'deki camiyi 1296-1299 arasında yaptırdı. Çatısını kırktan fazla ahşap direk taşıyor. 2023'te UNESCO Dünya Mirası Listesi'ne girdi.\n\nSence hangisi daha etkileyici: taş mı, ahşap mı?\n\nAnadolu Beylikleri, 6. bölüm. Sıradaki: Aydınoğulları.\n\nNot: Direk sayısı kaynaklarda farklı verilir.", "etiketler": "#tarih #türktarihi #eşrefoğulları #beyşehir #konya #anadolubeylikleri", "sahneler": [
+  {"ust": "Eşrefoğulları", "yazi": "İçinde *orman* olan cami", "sahne": "ahsapcami", "palet": "gece", "ses": "Bu caminin içinde, ağaçtan bir orman var."},
+  {"ust": "Beyşehir", "yazi": "Göl kıyısında *başkent*", "sahne": "beysehir", "palet": "bozkir", "ses": "Eşrefoğlu Süleyman Bey, beyliğinin merkezini Beyşehir'e taşıdı."},
+  {"ust": "1299", "yazi": "Gölün yanına *cami* yaptırdı", "sahne": "beysehir", "palet": "safak", "ses": "Gölün yanına büyük bir cami yaptırdı."},
+  {"ust": "Ahşap direkler", "yazi": "Çatıyı *ağaçlar* taşıyor", "sahne": "ahsapcami", "palet": "col", "ses": "Çatısını, kırktan fazla ahşap direk taşıyor."},
+  {"ust": "Karlık", "yazi": "Ortasına *kar* doldurulurdu", "sahne": "karlik", "palet": "gece", "ses": "Anlatılana göre, ortadaki çukura kar doldurulur, nemi ahşabı korurdu."},
+  {"ust": "1326", "yazi": "Moğol valisi beyliği *bitirdi*", "sahne": "akin", "palet": "kizil", "ses": "Beylik uzun sürmedi. Moğol valisi, son beyi öldürttü."},
+  {"ust": "700 yıl sonra", "yazi": "Cami hâlâ *ayakta*", "sahne": "beysehir", "palet": "yesil", "ses": "Ama cami, yedi yüz yıldır ayakta. Bugün, Dünya Mirası Listesi'nde."},
+  {"yazi": "Taş mı, *ahşap mı?*", "sahne": "ahsapcami", "palet": "safak", "ses": "Sence hangisi daha etkileyici? Taş mı, ahşap mı?"}
+]},
+{"id": "aydinogullari", "aciklama": "Bir Türk beyini durdurmak için Haçlı donanması toplandı.\n\nAydınoğlu Umur Bey, 1342'de yaklaşık 380 gemiyle Meriç ağzına ulaştı. 1344'te Haçlı donanması İzmir Limanı'nı aldı. Umur Bey limanı geri almak isterken 1348'de şehit düştü.\n\nSence bir komutan en önde mi savaşmalı?\n\nAnadolu Beylikleri, 7. bölüm. Sıradaki: Dulkadiroğulları.", "etiketler": "#tarih #türktarihi #aydınoğulları #umurbey #izmir #anadolubeylikleri", "sahneler": [
+  {"ust": "Aydınoğulları", "yazi": "Haçlılar *ona karşı* birleşti", "sahne": "haclideniz", "palet": "kizil", "ses": "Bir Türk beyini durdurmak için, Haçlı donanması toplandı."},
+  {"ust": "Umur Bey", "yazi": "İzmir'den *Ege'ye* açıldı", "sahne": "liman", "palet": "bozkir", "ses": "Aydınoğlu Umur Bey, İzmir'den Ege'ye açılıyordu."},
+  {"ust": "1342", "yazi": "Yaklaşık *380 gemi*", "sahne": "donanma", "palet": "deniz", "ses": "Donanması büyüdü. Yaklaşık üç yüz seksen gemiyle sefere çıktı."},
+  {"ust": "Şaşırtan dostluk", "yazi": "*Bizanslı* müttefikiyle", "sahne": "bulusma", "palet": "safak", "ses": "Bizans'taki taht kavgasında, dostu Kantakuzenos'a yardım etti."},
+  {"ust": "1344", "yazi": "Haçlılar *limanı* aldı", "sahne": "haclideniz", "palet": "gece", "ses": "Haçlı donanması ani bir baskınla, İzmir Limanı'nı aldı."},
+  {"ust": "1348", "yazi": "Surlara *kendisi* tırmandı", "sahne": "merdiven", "palet": "kizil", "ses": "Umur Bey, limanı geri almak için surlara kendisi tırmandı. Bir okla şehit düştü."},
+  {"ust": "Birgi", "yazi": "*Babasının* yanına gömüldü", "sahne": "turbe", "palet": "gece", "ses": "Birgi'de, babasının türbesine gömüldü."},
+  {"yazi": "Komutan *önde mi* olmalı?", "sahne": "merdiven", "palet": "safak", "ses": "Sence bir komutan, en önde mi savaşmalı?"}
+]},
+{"id": "dulkadirogullari", "aciklama": "İki büyük devletin arasında, yaklaşık iki yüz yıl ayakta kaldılar.\n\nDulkadiroğulları bir yanda Osmanlı, öbür yanda Memlükler arasında denge kurdu. Kızları Çelebi Mehmed, Fatih ve II. Bayezid ile evlendi. 1515'te Alaüddevle Bey, Yavuz'un ordusuna karşı savaşta öldü.\n\nSen hangi tarafı seçerdin?\n\nAnadolu Beylikleri, 8. bölüm. Sıradaki: Karesioğulları.\n\nNot: Beylik 1515'ten sonra Osmanlı'ya bağlı olarak 1522'ye kadar sürdü.", "etiketler": "#tarih #türktarihi #dulkadiroğulları #kahramanmaraş #elbistan #anadolubeylikleri", "sahneler": [
+  {"ust": "Dulkadiroğulları", "yazi": "*İki devin* arasında", "sahne": "arada", "palet": "gece", "ses": "İki büyük devletin arasında, yaklaşık iki yüz yıl ayakta kaldılar."},
+  {"ust": "1337", "yazi": "Elbistan'da *kuruldular*", "sahne": "kurultay", "palet": "bozkir", "ses": "Karaca Bey, beyliği Elbistan çevresinde kurdu."},
+  {"ust": "Denge oyunu", "yazi": "Osmanlı mı, *Memlük mü?*", "sahne": "arada", "palet": "col", "ses": "Bir yanda Osmanlı, öbür yanda Memlükler vardı. Sık sık taraf değiştirdiler."},
+  {"ust": "Düğün siyaseti", "yazi": "Üç kız, *üç Osmanlı*", "sahne": "gelin", "palet": "safak", "ses": "Üç kızları, Osmanlı hanedanına gelin gitti."},
+  {"ust": "Damatlar", "yazi": "Biri *Fatih Sultan Mehmed*", "sahne": "gelin", "palet": "gece", "ses": "Damatları Çelebi Mehmed, Fatih ve İkinci Bayezid'di."},
+  {"ust": "1514", "yazi": "Çaldıran'a *katılmadı*", "sahne": "kurultay", "palet": "kizil", "ses": "Yavuz, Çaldıran Seferi için destek istedi. Alaüddevle Bey katılmadı."},
+  {"ust": "1515", "yazi": "Yavuz *ordusunu* gönderdi", "sahne": "gazi", "palet": "safak", "ses": "Ertesi yıl, Osmanlı ordusu geldi. Alaüddevle Bey savaşta öldü."},
+  {"yazi": "Sen kimi *seçerdin?*", "sahne": "arada", "palet": "safak", "ses": "Sen olsan, hangi tarafı seçerdin?"}
+]},
+{"id": "karesiogullari", "aciklama": "Osmanlı'ya katıldılar ve Rumeli yolunda yanında oldular.\n\nKaresioğulları Balıkesir, Bergama ve Çanakkale çevresinde hüküm sürdü. Aile içindeki taht kavgası beyliğin sonunu getirdi. Karesi beyleri, Osmanlı'nın Rumeli'ye geçişine büyük destek verdi.\n\nDokuz beylik anlattık. Sence en güçlüsü hangisiydi?\n\nAnadolu Beylikleri, 9. bölüm. Serinin son bölümü. Sıradaki seri: Osmanlı.\n\nNot: Beyliğin Osmanlı'ya katılışı 1345 veya hemen sonrasına tarihlenir.", "etiketler": "#tarih #türktarihi #karesioğulları #balıkesir #osmanlı #anadolubeylikleri", "sahneler": [
+  {"ust": "Karesioğulları", "yazi": "Osmanlı'ya *Rumeli yolunu* açtılar", "sahne": "gecis", "palet": "gece", "ses": "Osmanlı'nın Rumeli'ye geçişinde, bu beyliğin adamları vardı."},
+  {"ust": "Balıkesir", "yazi": "*Karesi Bey* kurdu", "sahne": "kurultay", "palet": "bozkir", "ses": "Karesi Bey, beyliğini Balıkesir çevresinde kurdu."},
+  {"ust": "1334", "yazi": "Haçlı donanmasına *yenildiler*", "sahne": "haclideniz", "palet": "deniz", "ses": "Denizciydiler. Ama Edremit açıklarında, Haçlı donanmasına yenildiler."},
+  {"ust": "Taht kavgası", "yazi": "Aile *birbirine* düştü", "sahne": "kardesler", "palet": "kizil", "ses": "Sonra aile birbirine düştü. Demirhan Bey'in karşısına, Dursun Bey çıktı."},
+  {"ust": "Orhan Gazi", "yazi": "Dursun Bey *yardım* istedi", "sahne": "gazi", "palet": "safak", "ses": "Dursun Bey, Osmanlı'dan yardım istedi. Orhan Gazi ordusuyla geldi."},
+  {"ust": "Bergama", "yazi": "Surlardan *bir ok* geldi", "sahne": "bergama", "palet": "col", "ses": "Ama Dursun Bey, Bergama surlarından atılan bir okla öldü."},
+  {"ust": "Mirası", "yazi": "Topraklar *Osmanlı'nın* oldu", "sahne": "gecis", "palet": "safak", "ses": "Topraklar Osmanlı'ya geçti. Karesi beyleri, Rumeli'ye geçişte büyük destek verdi."},
+  {"yazi": "En güçlü beylik *hangisiydi?*", "sahne": "kardesler", "palet": "gece", "ses": "Dokuz beylik anlattık. Sence en güçlüsü hangisiydi?"}
 ]}
 ]
