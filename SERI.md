@@ -36,6 +36,17 @@ Detaylı Osmanlı serisi 10-18 (takvimde, 10-28 Mart 2027)
 - genc-osman
 - dorduncu-murad
 
+Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 18 Nisan 2027) ve 23 Nisan özel (meclis-1920)
+
+- koprululer
+- karlofca-1699
+- lale-devri
+- patrona-halil
+- ucuncu-selim
+- vakai-hayriye
+- tanzimat-1839
+- kirim-savasi
+
 
 Üretilecek (21)
 
