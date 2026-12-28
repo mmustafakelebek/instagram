@@ -32,24 +32,27 @@
 - oktay-sinanoglu
 - fuat-sezgin
 - kerim-erim
+- mevlana
+- yunus-emre
+- ahmed-yesevi
+- haci-bektas-i-veli
+- nasreddin-hoca
+- dede-korkut
+- evliya-celebi
+- aksemseddin
+- ahi-evran
 
 Detaylı Osmanlı serisi (bekliyor)
 
 - koyunhisar-1302
 - iznik-1331
 - murad-hudavendigar
+- nigbolu-1396
+- musa-celebi
+- varna-1444
 
-Üretilecek (48)
+Üretilecek (39)
 
-- “Kim Olursan Ol, Gel.” Mevlâna Celaleddin-i Rumi
-- “İlim Kendini Bilmektir.” Yunus Emre
-- Anadolu’nun Manevi Mimarı Ahmed Yesevi
-- Doğruluk Dost Kapısıdır Hacı Bektaş-ı Veli
-- Mizahın Filozofu Nasreddin Hoca
-- Destansı Bilge Dede Korkut
-- Bilge Seyyah Evliya Çelebi
-- İstanbul’un Manevi Fatihi Akşemseddin
-- Dünyaya Yayılan Işık Ahi Evran
 - Kalplerin Şairi Fuzuli
 - Üstat Şair Necip Fazıl Kısakürek
 - Saatleri Ayarlayan Adam Ahmet Hamdi Tanpınar
