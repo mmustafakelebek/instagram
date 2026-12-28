@@ -88,4 +88,4 @@ Daha önce anlatıldığı için elenenler
 - Taşla Tarih Yazan Adam Mimar Sinan
 
 
-15 Şubat - 28 Mart 2027 takvime eklendi. 8 Mart'tan sonra Çarşamba 18.00 ile Cumartesi ve Pazar 12.30 yerleri (9 yer, takvim.json içinde null) Osmanlı Tarihi 10-18 için ayrıldı. Namık Kemal 1 Nisan'a uygun (oyunun yıl dönümü). Çete Ayşe ve Rahime Hatun: kaynaklar yayından önce tekrar bakılacak.
+15 Şubat - 28 Mart 2027 takvime eklendi. 8 Mart'tan sonra Çarşamba 18.00 ile Cumartesi ve Pazar 12.30 yerleri yerlerine Osmanlı Tarihi 10-18 yerleştirildi. Namık Kemal 1 Nisan'a uygun (oyunun yıl dönümü). Çete Ayşe ve Rahime Hatun: kaynaklar yayından önce tekrar bakılacak.
