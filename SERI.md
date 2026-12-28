@@ -1,21 +1,23 @@
 # Türk Büyükleri: konu listesi
 
-Kalan kişiler
+Üretildi, yayın sırası bekliyor (takvimde değil)
 
-- Cumhuriyetimizin Kurucusu Mustafa Kemal Atatürk
-- Dünyanın İlk Kadın Hükümdarı Tomris Hatun
-- Türk’ün Atası Oğuz Kağan
-- Gazne’nin Temel Taşı Alp Tegin
-- İlk Müslüman Türk Hükümdar Satuk Buğra Han
-- Saltuklu’ya Can Veren Kadın Mama Hatun
-- Ulu Hakan Abdülhamid Han
-- Tarihi Değiştiren Kaptan Turgut Reis
-- Direnişin Sembolü Nene Hatun
-- Çanakkale Abidesi Seyit Onbaşı
-- Üşümeyen Kadın Asker Halime Çavuş
-- Efelerin Efesi Çete Ayşe
-- Pusulanın Kadını Kılavuz Hatice
-- Askerin Moral Dopingi Tayyar Rahmiye
+- seyit-onbasi
+- halime-cavus
+- cete-ayse
+- kilavuz-hatice
+- rahime-hatun
+- hasan-tahsin
+- suleyman-fethi-bey
+- yuzbasi-serafettin
+- fahrettin-altay
+- kazim-karabekir
+- fevzi-cakmak
+- kazim-dirik
+- mursel-baku
+
+Üretilecek (65)
+
 - Astronominin Yıldızı Biruni
 - Nobelli Gururumuz Aziz Sancar
 - Yıldızların En Yakın Dostu Ali Kuşçu
@@ -82,16 +84,7 @@ Kalan kişiler
 - Notaların Üstadı Münir Nurettin Selçuk
 - Halkın Yanık Sesi Erzurumlu Emrah
 
-Kurtuluşun Kahramanları dosyasından eklenenler
-
-- Fahrettin Altay
-- Fevzi Çakmak
-- Hasan Tahsin
-- Kâzım Karabekir
-- Kâzım Dirik
-- Mürsel Bakü
-- Yüzbaşı Şerafettin
-- Süleyman Fethi Bey
+Plan: haftada 9 videodan 6'sı Türk Büyükleri, 3'ü detaylı Osmanlı serisi. Osmanlı serisi bu listedeki kişileri tekrarlamaz.
 
 Daha önce anlatıldığı için elenenler
 
