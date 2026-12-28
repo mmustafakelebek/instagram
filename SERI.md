@@ -48,14 +48,8 @@ Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 17 Nisan 2027) ve 23 Nisan �
 - kirim-savasi
 
 
-Üretilecek (21)
+Üretilecek (15)
 
-- Güzel Adam Cahit Zarifoğlu
-- Kendi Göğünde Tek Yıldız Cemil Meriç
-- Hür Şehirlerin İnsanı Kemal Tahir
-- Unutulmaz Kalem Oğuz Atay
-- Kültür Meşalesi Hasan Âli Yücel
-- Kara Toprağın Ozanı Âşık Veysel
 - Kaplumbağa Terbiyecisi Osman Hamdi Bey
 - Onun Gözü Başkaydı Ara Güler
 - Görmeden Gören Hafız Kani Karaca
