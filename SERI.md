@@ -2,66 +2,21 @@
 
 Üretildi, yayın sırası bekliyor (takvimde değil)
 
-- seyit-onbasi
-- halime-cavus
 - cete-ayse
 - kilavuz-hatice
 - rahime-hatun
-- hasan-tahsin
 - suleyman-fethi-bey
 - yuzbasi-serafettin
-- fahrettin-altay
-- kazim-karabekir
-- fevzi-cakmak
 - kazim-dirik
 - mursel-baku
-- biruni
-- farabi
-- ibn-i-sina
 - kadizade-i-rumi
-- ulug-bey
-- ali-kuscu
 - mirim-celebi
-- takiyuddin
-- katip-celebi
-- lagari-hasan
-- cahit-arf
-- vecihi-hurkus
-- hulusi-behcet
-- aziz-sancar
 - oktay-sinanoglu
-- fuat-sezgin
 - kerim-erim
-- mevlana
-- yunus-emre
-- ahmed-yesevi
-- haci-bektas-i-veli
-- nasreddin-hoca
-- dede-korkut
-- evliya-celebi
-- aksemseddin
-- ahi-evran
-- kasgarli-mahmud
-- fuzuli
-- karacaoglan
 - namik-kemal
-- mehmet-akif-ersoy
-- omer-seyfettin
-- ziya-gokalp
-- halide-edip-adivar
-- yakup-kadri
 
 Detaylı Osmanlı serisi (bekliyor)
 
-- koyunhisar-1302
-- iznik-1331
-- murad-hudavendigar
-- nigbolu-1396
-- musa-celebi
-- varna-1444
-- ikinci-kosova-1448
-- otlukbeli-1473
-- cem-sultan
 
 Üretilecek (30)
 
@@ -121,3 +76,6 @@ Daha önce anlatıldığı için elenenler
 - Robotun Kaşifi El Cezeri
 - Uçan Adam Hezarfen Ahmed Çelebi
 - Taşla Tarih Yazan Adam Mimar Sinan
+
+
+15 Şubat - 28 Mart 2027 takvime eklendi. 8 Mart'tan sonra Çarşamba 18.00 ile Cumartesi ve Pazar 12.30 yerleri (9 yer, takvim.json içinde null) Osmanlı Tarihi 10-18 için ayrıldı. Namık Kemal 1 Nisan'a uygun (oyunun yıl dönümü). Çete Ayşe ve Rahime Hatun: kaynaklar yayından önce tekrar bakılacak.
