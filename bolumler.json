@@ -488,5 +488,15 @@
   {"ust": "36 padişah", "yazi": "Taht *boş* kaldı", "sahne": "bostaht", "palet": "kizil", "ses": "Otuz altı padişahın oturduğu taht, artık boştu."},
   {"ust": "29 Ekim 1923", "yazi": "Sırada *Cumhuriyet* vardı", "sahne": "ankarameclis", "palet": "yesil", "ses": "Bir yıl sonra, Cumhuriyet ilan edildi."},
   {"yazi": "Önce *hangi padişah?*", "sahne": "istanbul", "palet": "safak", "ses": "Sırada daha detaylı bir Osmanlı serisi var. Önce hangi padişahı anlatalım?"}
-]}
+]},
+{"id": "tomris-hatun", "aciklama": "Pers İmparatorluğu'nun kurucusuna boyun eğmeyen kadın hükümdar.\n\nHerodot'a göre Massagetlerin hükümdarı Tomris, MÖ 530 civarında topraklarına giren Büyük Kiros'u yendi. Oğlu, Perslerin kurduğu tuzakta esir düşmüştü.\n\nSence bu hikâyenin ne kadarı gerçek?\n\nTürk Büyükleri, 1. bölüm. Sıradaki: Oğuz Kağan.\n\nNot: Kiros'un ölümünü farklı anlatan antik kaynaklar da var. Massagetlerin kökeni tarihçiler arasında tartışmalıdır.", "etiketler": "#tarih #türktarihi #tomrishatun #sakalar #türkbüyükleri", "sahneler": [
+  {"ust": "Tomris Hatun", "yazi": "Pers kralına *boyun eğmedi*", "sahne": "tomris", "palet": "kizil", "ses": "Dünyanın en güçlü kralı, onun topraklarına göz dikti."},
+  {"ust": "MÖ 530 civarı", "yazi": "*Kiros* nehre dayandı", "sahne": "persnehir", "palet": "bozkir", "ses": "Pers kralı Kiros, ordusuyla nehrin kıyısına geldi."},
+  {"ust": "Evlilik teklifi", "yazi": "Tomris *reddetti*", "sahne": "teklif", "palet": "safak", "ses": "Önce evlenme teklif etti. Tomris, asıl istediğinin ülkesi olduğunu anladı."},
+  {"ust": "Tuzak", "yazi": "Şarap dolu *boş kamp*", "sahne": "tuzak", "palet": "gece", "ses": "Persler, yemek ve şarap dolu bir kampı bırakıp çekildi."},
+  {"ust": "Oğlu", "yazi": "Tuzağa düştü, *esir oldu*", "sahne": "sakaesir", "palet": "kizil", "ses": "Tomris'in oğlu bu tuzağa düştü ve esir alındı."},
+  {"ust": "Yemin", "yazi": "*Güneşe* yemin etti", "sahne": "yemin", "palet": "safak", "ses": "Tomris haber saldı. Oğlumu geri ver. Yoksa güneşe yemin olsun, seni kana doyururum."},
+  {"ust": "Son savaş", "yazi": "Kiros *geri dönemedi*", "sahne": "sakasavas", "palet": "kizil", "ses": "Oğlu esarette öldü. Tomris bütün gücüyle saldırdı ve Kiros savaşta öldü."},
+  {"ust": "Kaynak", "yazi": "Bunu *Herodot* yazdı", "sahne": "kitap", "palet": "gece", "ses": "Bunları Herodot yazdı. Başka kaynaklar, Kiros'un ölümünü farklı anlatır."},
+  {"yazi": "Gerçek mi, *efsane mi?*", "sahne": "tomris", "palet": "safak", "ses": "Sence bu hikâye gerçek mi, efsane mi?"}]}
 ]

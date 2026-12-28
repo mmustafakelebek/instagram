@@ -1287,5 +1287,68 @@ def s_sonyolcu(p, t):
     """Şafakta İstanbul'dan uzaklaşan savaş gemisi."""
     b, e = tuval(); k = _k(p, 1); kk = karis(rgb(k), rgb(_k(p, 2)), .35); pg(e, [(0, 1300), (0, 1230), (260, 1196), (600, 1204), (820, 1260), (900, 1300)], k); camii(e, 330, 1212, .56, kk, p[6], 4); camii(e, 640, 1226, .4, kk, p[6]); su(e, 1296, rgb(k), rgb(p[2]), t); c, f = tuval(); kc = _k(p, 2); zirhli(f, 700, 1352, 1.18, kc); [ln(f, [(x, 1260), (x, 1070)], kc, 6) for x in (560, 860)]; [rc(f, x, 1306, x + 12, 1318, p[6]) for x in range(560, 860, 40)]
     return [Katman(bitir(_sudenis(p, t)), 3), Katman(bitir(b), 6), Katman(duman(690, 1130, 24, karis(rgb(kc), rgb(p[1]), .4), t), 18), Katman(bitir(c), 20, 4), Katman(bitir(_deniz(p, t)), 24, 5)]
+BUYUK = 1                                                                    # Türk Büyükleri sahneleri
+def saka(d, x, y, k, c, renk, yon=1, tac=False):
+    """Ayakta bozkır savaşçısı: sivri külah, kısa kaftan. tac=True: hükümdar kadın."""
+    q = lambda *a: [(x + yon * k * u, y + k * v) for u, v in a]; altin = "#e0b040"
+    for u in (-13, 13): pg(d, q((u-9,0),(u-8,-60),(u+8,-60),(u+13,0)), c)
+    if tac: pg(d, q((-26,-120),(26,-120),(46,-4),(-46,-4)), c); pg(d, q((-30,-168),(-16,-178),(16,-178),(30,-168),(52,-20),(34,-20),(20,-150),(-20,-150),(-40,-20),(-58,-20)), renk)
+    pg(d, q((-26,-168),(-14,-178),(14,-178),(26,-168),(32,-58),(-32,-58)), c); pg(d, q((-29,-112),(29,-112),(30,-100),(-30,-100)), altin if tac else renk)
+    if tac: pg(d, q((-20,-206),(18,-206),(16,-150),(-26,-146)), "#3a2118")
+    el(d, *q((3,-194))[0], 14 * k, 17 * k, "#e2bf9c")
+    pg(d, q((-20,-196),(-18,-216),(-6,-262 if not tac else -276),(8,-262 if not tac else -276),(20,-216),(22,-202)), renk if not tac else c); pg(d, q((-20,-200),(22,-204),(21,-214),(-19,-212)), altin if tac else "#e9d9b0")
+    if tac: [el(d, *q((u, -226 - v))[0], 4 * k, 4 * k, altin) for u, v in ((-8, 0), (2, 6), (12, 0))]
+    else: ln(d, q((38,0),(38,-250)), c, 6 * k); pg(d, q((29,-246),(38,-282),(47,-246)), "#c9ced3"); ln(d, q((22,-160),(38,-124)), c, 11 * k)
+def pers(d, x, y, k, c, renk, yon=1, kral=False):
+    """Pers muhafızı: uzun kaftan, silindir başlık, hasır kalkan. kral=True: taçlı."""
+    q = lambda *a: [(x + yon * k * u, y + k * v) for u, v in a]; altin = "#e0b040"
+    pg(d, q((-26,-168),(-14,-178),(14,-178),(26,-168),(36,0),(-36,0)), renk); [pg(d, q((-32 + 0 * v, v),(32, v),(33, v + 9),(-33, v + 9)), altin) for v in (-108, -14)]
+    el(d, *q((3,-194))[0], 14 * k, 17 * k, "#d9ac84"); pg(d, q((-8,-190),(18,-190),(14,-160),(-2,-156)), "#241712"); pg(d, q((-18,-202),(-16,-228),(20,-228),(21,-202)), altin if kral else c)
+    if kral: [pg(d, q((u-6,-226),(u,-246),(u+6,-226)), altin) for u in (-10, 2, 14)]
+    else: ln(d, q((40,0),(40,-262)), c, 6 * k); pg(d, q((31,-258),(40,-292),(49,-258)), "#c9ced3"); pg(d, q((-44,-140),(-20,-156),(4,-140),(4,-40),(-20,-24),(-44,-40)), karis(rgb("#b98a4a"), rgb(c), .25))
+def s_tomris(p, t):
+    """Tomris atlılarının önünde."""
+    b, e, k = _orta(p, t); [atli(e, x, 1256, .6, k, i % 2 == 0, i % 2 == 1, "#35a3b0") for i, x in enumerate((90, 290, 500, 720, 930, 1140))]
+    c, f, kc = _yer(p, t); saka(f, 620, YER + 8, 1.62, kc, "#b3262e", 1, True); [saka(f, x, YER + 8, 1.12, kc, r, y) for x, r, y in ((170, "#35a3b0", 1), (350, "#c98a2b", 1), (890, "#c98a2b", -1), (1070, "#35a3b0", -1))]
+    return [Katman(bitir(_uzak(p, t)), 5), Katman(bitir(b), 22, 3), Katman(bitir(c), 14)]
+def s_persnehir(p, t):
+    """Nehre kurulan köprüden geçen Pers ordusu."""
+    b, e = tuval(); su(e, 1215, rgb(karis(rgb(_k(p, 1)), rgb(p[1]), .4)), rgb(p[2]), t)
+    c, f, kc = _yer(p, t); ah = karis(rgb("#e0b277"), rgb(kc), .25)
+    f2, g = tuval(); [pg(g, [(x - 70, 1340), (x + 70, 1340), (x + 46, 1384), (x - 46, 1384)], ah) for x in range(90, AW, 190)]; rc(g, 0, 1322, AW, 1342, ah)
+    [pers(g, x, 1324, .86, kc, r) for x, r in ((110, "#7d3a78"), (250, "#b0722a"), (390, "#7d3a78"), (530, "#b0722a"), (980, "#7d3a78"), (1120, "#b0722a"))]; pers(g, 755, 1324, 1.12, kc, "#6b2350", 1, True)
+    return [Katman(bitir(_uzak(p, t, 1090)), 4), Katman(bitir(b), 8, 3), Katman(bitir(f2), 14)]
+def s_teklif(p, t):
+    """Pers elçileri Tomris'in otağı önünde."""
+    c, f, kc = _yer(p, t); otag(f, 800, YER + 6, .92, kc, "#c98a2b", p[6]); saka(f, 640, YER + 8, 1.4, kc, "#b3262e", -1, True); pers(f, 330, YER + 8, 1.22, kc, "#7d3a78"); pers(f, 180, YER + 8, 1.22, kc, "#b0722a")
+    altin = "#e0b040"; rc(f, 410, 1352, 500, 1402, "#6b4024"); rc(f, 406, 1342, 504, 1356, altin); [el(f, u, 1338, 11, 9, altin) for u in (428, 455, 482)]
+    return [Katman(bitir(_uzak(p, t)), 5), Katman(bitir(c), 14)]
+def s_tuzak(p, t):
+    """Boş bırakılmış kamp: çadırlar, sofra, şarap küpleri."""
+    b, e, k = _orta(p, t); [cadir(e, x, 1306, z, k, p[6]) for x, z in ((150, .9), (420, .8), (830, .8), (1090, .9))]
+    c, f, kc = _yer(p, t); rc(f, 400, 1322, 840, 1340, karis(rgb("#8a4b26"), rgb(kc), .2)); [rc(f, x, 1338, x + 16, YER + 8, kc) for x in (420, 804)]
+    pg(f, [(520, 1290), (720, 1290), (690, 1322), (550, 1322)], "#c9ced3"); [el(f, x, y, 22, 20, r) for x, y, r in ((560, 1280, "#a3392d"), (602, 1272, "#d08a2e"), (646, 1274, "#a3392d"), (684, 1280, "#6f8f3a"))]
+    for x in (450, 780): pg(f, [(x-16, 1270), (x+16, 1270), (x+7, 1298), (x-7, 1298)], "#e0b040"); rc(f, x-3, 1296, x+3, 1316, "#e0b040"); rc(f, x-13, 1314, x+13, 1322, "#e0b040")
+    for x, z in ((250, 1.25), (330, .95), (930, .95), (1010, 1.25)):
+        q = lambda *a: [(x + z * u, YER + 8 + z * v) for u, v in a]; ko = karis(rgb("#b5673a"), rgb(kc), .2); pg(f, q((-18, 0), (-38, -50), (-34, -84), (-14, -104), (14, -104), (34, -84), (38, -50), (18, 0)), ko); rc(f, *q((-20, -116))[0], *q((20, -102))[0], ko); ln(f, q((-35, -70), (35, -70)), "#e9d9b0", 5)
+    return [Katman(bitir(_uzak(p, t)), 5), Katman(bitir(b), 10), Katman(bitir(c), 16)]
+def s_sakaesir(p, t):
+    """Pers muhafızları arasında esir düşen genç komutan."""
+    b, e, k = _orta(p, t); [cadir(e, x, 1306, z, k, p[6]) for x, z in ((170, .8), (400, .9), (850, .9), (1080, .8))]; c, f, kc = _yer(p, t)
+    kisi(f, 620, YER + 8, 1.3, kc, "kadin", "", kc); pg(f, [(592, 1146), (596, 1118), (614, 1056), (632, 1056), (650, 1118), (652, 1134)], "#35a3b0"); ln(f, [(580, 1262), (662, 1262)], "#d9c49a", 10)
+    [pers(f, x, YER + 8, 1.16, kc, r, y) for x, r, y in ((400, "#7d3a78", 1), (240, "#b0722a", 1), (840, "#7d3a78", -1), (1000, "#b0722a", -1))]
+    return [Katman(bitir(_uzak(p, t)), 4), Katman(bitir(b), 9), Katman(bitir(c), 12)]
+def s_yemin(p, t):
+    """Tepede, güneşe karşı yemin eden hükümdar."""
+    c, f, kc = _yer(p, t); pg(f, [(250, YER + 20), (430, 1330), (540, 1300), (720, 1300), (820, 1330), (1000, YER + 20)], kc); saka(f, 620, 1306, 1.36, kc, "#b3262e", 1, True); ln(f, [(652, 1080), (706, 990)], kc, 17); el(f, 709, 984, 10, 11, "#e2bf9c")
+    [saka(f, x, YER + 8, .98, kc, r, y) for x, r, y in ((110, "#35a3b0", 1), (230, "#c98a2b", 1), (1010, "#c98a2b", -1), (1130, "#35a3b0", -1))]
+    return [Katman(bitir(_uzak(p, t, 1150, 90)), 5), Katman(bitir(c), 13)]
+def s_sakasavas(p, t):
+    """Bozkır atlıları Pers saflarına karşı."""
+    b, e, k = _orta(p, t); [atli(e, x, 1256, .6, k, i % 2 == 0, i % 2 == 1, "#35a3b0") for i, x in enumerate((60, 230, 400, 570))]
+    c, f, kc = _yer(p, t); [atli(f, x, 1364, 1.22, kc, i != 1, i == 1, "#35a3b0") for i, x in enumerate((130, 430, 690))]
+    g, h = tuval(); [pers(h, x, YER + 8, 1.1, kc, r, -1) for x, r in ((900, "#7d3a78"), (1000, "#b0722a"), (1100, "#7d3a78"), (1200, "#b0722a"))]; r = random.Random(t)
+    for i in range(16): x, y = r.uniform(330, 980), r.uniform(1040, 1190); ln(h, [(x, y), (x + 74, y + 10 * math.sin(i))], p[6], 3.4)
+    return [Katman(bitir(_uzak(p, t)), 5), Katman(bitir(b), 20, 3), Katman(bitir(g), 8), Katman(bitir(c), 34, 5)]
 SAHNE = {k[2:]: v for k, v in list(globals().items()) if k.startswith("s_")}
 GUNESSIZ = {"harita", "tablet", "harfler", "sandik", "kagni", "rasat", "agac", "kitap", "yalniz", "inebolu", "kisla", "ziyafet", "zindan", "sifahane", "filsaat", "atolye", "otomat", "divan", "ferman", "ahsapcami", "karlik", "gecis", "tackapi", "yildirim", "bostaht", "patrik", "ressam", "mektup"}
