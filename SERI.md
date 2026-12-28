@@ -36,7 +36,7 @@ Detaylı Osmanlı serisi 10-18 (takvimde, 10-28 Mart 2027)
 - genc-osman
 - dorduncu-murad
 
-Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 18 Nisan 2027) ve 23 Nisan özel (meclis-1920)
+Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 17 Nisan 2027) ve 23 Nisan özel (meclis-1920)
 
 - koprululer
 - karlofca-1699
@@ -101,4 +101,4 @@ Daha önce anlatıldığı için elenenler
 
 15 Şubat - 28 Mart 2027 dolu. 29 Mart - 22 Nisan 2027: bekleyen 21 Türk Büyükleri videosu eklendi (1 Nisan Namık Kemal, 2 Nisan Sabahattin Ali, 13 Nisan Orhan Veli, 19 Nisan Oktay Sinanoğlu). Çete Ayşe ve Rahime Hatun'un kaynakları yeniden bakıldı.
 
-Boş yerler (takvim.json içinde null, 20 yer): 31 Mart'tan itibaren Çarşamba 18.00 ile Cumartesi ve Pazar 12.30 (13 yer) Osmanlı Tarihi 19-31 için; 23, 24, 25, 26, 27, 29 ve 30 Nisan 18.00 (7 yer) yeni bölümler için. 23 Nisan'a Meclisin açılışı bölümü uygun olur.
+Boş yerler (takvim.json içinde null, 11 yer): 18, 21, 24, 25 ve 28 Nisan Osmanlı Tarihi 27-31 için (18, 24, 25 Nisan 12.30; 21, 28 Nisan 18.00); 24, 25, 26, 27, 29 ve 30 Nisan 18.00 yeni Türk Büyükleri bölümleri için.
