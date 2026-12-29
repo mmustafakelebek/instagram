@@ -1799,14 +1799,14 @@
   {"ust": "Şehzade şehri", "yazi": "*Kanuni'nin* doğduğu yer", "sahne": "sehzadeler", "palet": "safak", "ses": "Yavuz Selim burada yıllarca valilik yaptı. Oğlu Kanuni bu şehirde doğdu."},
   {"yazi": "*Trabzonlu* kim var?", "sahne": "sumela", "palet": "yesil", "ses": "Trabzonlu bir arkadaşını etiketle."}]},
 {"id": "sehir-diyarbakir", "aciklama": "Kara taştan, 5,8 kilometrelik surlar: Diyarbakır.\n\nSurlar bugünkü biçimini büyük ölçüde 349'da, Roma imparatoru II. Constantius döneminde aldı. Üzerinde farklı çağlardan 63 yazıt var. Surlar ve Hevsel Bahçeleri 2015'te UNESCO Dünya Mirası Listesi'ne girdi.\n\nDiyarbakırlı bir arkadaşını etiketle!\n\nŞehirlerin Hikâyesi, 4. bölüm: Diyarbakır.", "etiketler": "#tarih #şehirlerinhikayesi #türkiye #diyarbakır #surlar", "sahneler": [
-  {"ust": "Diyarbakır", "yazi": "*Kara* taşın şehri", "sahne": "surbazalt", "palet": "kizil", "ses": "Bu surlar yanardağ taşından yapıldı. Rengi bu yüzden kara. Diyarbakır."},
+  {"ust": "Diyarbakır", "yazi": "*Kara* taşın şehri", "sahne": "surbazalt", "palet": "kizil", "ses": "Bu surlar yanardağ taşından yapıldı. Rengi bu yüzden kara. Burası Diyarbakır."},
   {"ust": "Amida", "yazi": "*İlk* adı", "sahne": "surbazalt", "palet": "safak", "ses": "Eski adı Amida'ydı. Dicle'ye tepeden bakan bir düzlüğe kuruldu."},
   {"ust": "Yıl 349", "yazi": "*Roma* surları", "sahne": "surbazalt", "palet": "bozkir", "ses": "Üç yüz kırk dokuzda bir Roma imparatoru surları büyüttü. Uzunlukları altı kilometreye yakın."},
   {"ust": "63 yazıt", "yazi": "Taştan *defter*", "sahne": "surbazalt", "palet": "gece", "ses": "Şehri yöneten herkes surlara bir iz bıraktı. Üzerinde altmış üç yazıt var."},
   {"ust": "Hevsel", "yazi": "Bin yıllık *bahçe*", "sahne": "surbazalt", "palet": "yesil", "ses": "Surların altında Hevsel Bahçeleri uzanır. Şehri yüzyıllardır o besler."},
   {"ust": "On Gözlü", "yazi": "Dicle'nin *köprüsü*", "sahne": "taskopru", "palet": "kizil", "ses": "Dicle'nin üzerinde on kemerli bir köprü var. Neredeyse bin yıldır ayakta."},
   {"ust": "2015", "yazi": "*Dünya* mirası", "sahne": "surbazalt", "palet": "safak", "ses": "Surlar ve bahçeler, iki bin on beşte dünya mirası sayıldı."},
-  {"yazi": "*Diyarbakırlı* kim var?", "sahne": "taskopru", "palet": "gece", "ses": "Diyarbakırlı bir arkadaşını etiketle."}]},
+  {"yazi": "*Diyarbakırlı* kim var?", "sahne": "taskopru", "palet": "gece", "ses": "Diyarbakır'dan bir arkadaşını etiketle."}]},
 {"id": "sehir-edirne", "aciklama": "İstanbul'dan önceki başkent: Edirne.\n\nRoma imparatoru Hadrianus'un adını taşıyordu: Hadrianopolis. 1361'de Osmanlı'ya geçti ve İstanbul'un fethine kadar başkentlik yaptı. Selimiye Camii 1575'te bitti, 2011'de UNESCO listesine girdi.\n\nEdirneli bir arkadaşını etiketle!\n\nŞehirlerin Hikâyesi, 5. bölüm: Edirne.\n\nNot: Fethin yılı bazı kaynaklarda farklı verilir.", "etiketler": "#tarih #şehirlerinhikayesi #türkiye #edirne #selimiye", "sahneler": [
   {"ust": "Edirne", "yazi": "İstanbul'dan *önce*", "sahne": "cami", "palet": "kizil", "ses": "İstanbul'dan önce başkent oydu. Fatih burada doğdu. Edirne."},
   {"ust": "Hadrianus", "yazi": "*İmparatorun* adı", "sahne": "agora", "palet": "safak", "ses": "Roma imparatoru Hadrianus şehri yeniden kurdu, kendi adını verdi. Hadrianopolis."},

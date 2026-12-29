@@ -86,3 +86,5 @@ Daha önce anlatıldığı için elenenler
 19 Mayıs 2027'ye kadar boş yer yok. Osmanlı Tarihi 39 bölümle bitti (8, 9, 12, 15, 16 Mayıs: 35-39). Safiye Ali listede yoktu, 17 Mayıs için eklendi. 20 Mayıs sonrası için yeni konu gerekiyor.
 
 20-30 Mayıs 2027: Öncü Kadınlar serisi (14 bölüm, 24 Mayıs Semiha Berksoy doğum günü) ve 29 Mayıs 18.00 fetih özel bölümü. Seçenekler: Türk dünyası ve hanlıklar, şehirlerin hikâyeleri, Anadolu uygarlıkları.
+
+31 Mayıs - 6 Haziran 2027: Şehirlerin Hikâyesi 1-9 (İzmir, Mardin, Trabzon, Diyarbakır, Edirne, Van, Gaziantep, Kars, Konya). Sıradaki şehir önerileri: Şanlıurfa, Antalya, Bursa, Sivas, Hatay, Kayseri, Çanakkale, Amasya, Ankara.
