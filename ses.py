@@ -32,6 +32,7 @@ def muzik(sureler, tohum=0):
     ekle(m, tel(kok * 4, 1.8), top - 1.3, .3)
     m *= np.clip(t / .03, 0, 1) * np.clip((top - t) / .6, 0, 1); return m
 _ema = None
+OKUNUS = {"Diyarbakır": "Diyar Bakır"}   # yalnızca sesi etkiler, altyazı bölümdeki yazımı kullanır
 def seslendir(metin, yol):
     """SES=ema ise metni EMA Lightning (Apache-2.0, sentetik ses) ile okur; değilse None döner."""
     global _ema
@@ -39,6 +40,7 @@ def seslendir(metin, yol):
     if _ema is None:
         from ema_lightning import EMA
         _ema = EMA()
+    for a, b in OKUNUS.items(): metin = metin.replace(a, b)
     k = _ema.say(metin, seed=7, speed=1.0); x = np.asarray(k.audio, float).ravel()
     x = resample_poly(x, 147, 160) if k.sample_rate == 48000 else resample_poly(x, SR, k.sample_rate)
     v = np.where(np.abs(x) > .012 * np.abs(x).max())[0]; x = x[max(0, v[0] - 1500): v[-1] + 3000]   # baş/son sessizliği kırp
