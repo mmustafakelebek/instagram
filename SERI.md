@@ -48,15 +48,7 @@ Detaylı Osmanlı serisi 19-26 (takvimde, 31 Mart - 17 Nisan 2027) ve 23 Nisan �
 - kirim-savasi
 
 
-Üretilecek (7)
-
-- Kaplumbağa Terbiyecisi Osman Hamdi Bey
-- Onun Gözü Başkaydı Ara Güler
-- Görmeden Gören Hafız Kani Karaca
-- Bozkırın Tezenesi Neşet Ertaş
-- Sihirli Fırça İbrahim Çallı
-- Notaların Üstadı Münir Nurettin Selçuk
-- Halkın Yanık Sesi Erzurumlu Emrah
+100 kişilik liste tamamlandı.
 
 Plan: haftada 9 videodan 6'sı Türk Büyükleri, 3'ü detaylı Osmanlı serisi. Osmanlı serisi bu listedeki kişileri tekrarlamaz.
 
