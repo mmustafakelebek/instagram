@@ -92,3 +92,5 @@ Daha önce anlatıldığı için elenenler
 7-13 Haziran 2027: Şehirlerin Hikâyesi 10-18 (Şanlıurfa, Antalya, Bursa, Sivas, Kayseri, Amasya 12 Haziran, Hatay, Çanakkale, Ankara). Sıradaki şehir önerileri: Erzurum, Samsun, Adana, Eskişehir, Muğla, Nevşehir, Malatya, Kastamonu, Kütahya.
 
 14-20 Haziran 2027: Şehirlerin Hikâyesi 19-27 (Erzurum, Samsun, Adana, Eskişehir, Muğla, Nevşehir, Malatya, Kastamonu, Kütahya). Sıradaki şehir önerileri: Kahramanmaraş, Denizli, Balıkesir, Manisa, Aydın, Sinop, Tokat, Afyonkarahisar, Bitlis.
+
+21-27 Haziran 2027: Şehirlerin Hikâyesi 28-36 (Kahramanmaraş, Denizli, Balıkesir, Manisa, Aydın, Sinop, Tokat, Afyonkarahisar, Bitlis). Sıradaki şehir önerileri: Kocaeli, Sakarya, Çorum, Isparta, Mersin, Rize, Adıyaman, Tekirdağ, Bilecik.
