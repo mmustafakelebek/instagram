@@ -88,3 +88,5 @@ Daha önce anlatıldığı için elenenler
 20-30 Mayıs 2027: Öncü Kadınlar serisi (14 bölüm, 24 Mayıs Semiha Berksoy doğum günü) ve 29 Mayıs 18.00 fetih özel bölümü. Seçenekler: Türk dünyası ve hanlıklar, şehirlerin hikâyeleri, Anadolu uygarlıkları.
 
 31 Mayıs - 6 Haziran 2027: Şehirlerin Hikâyesi 1-9 (İzmir, Mardin, Trabzon, Diyarbakır, Edirne, Van, Gaziantep, Kars, Konya). Sıradaki şehir önerileri: Şanlıurfa, Antalya, Bursa, Sivas, Hatay, Kayseri, Çanakkale, Amasya, Ankara.
+
+7-13 Haziran 2027: Şehirlerin Hikâyesi 10-18 (Şanlıurfa, Antalya, Bursa, Sivas, Kayseri, Amasya 12 Haziran, Hatay, Çanakkale, Ankara). Sıradaki şehir önerileri: Erzurum, Samsun, Adana, Eskişehir, Muğla, Nevşehir, Malatya, Kastamonu, Kütahya.
