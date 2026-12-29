@@ -84,3 +84,5 @@ Daha önce anlatıldığı için elenenler
 1-9 Mayıs 2027 dolu (Osmanlı Tarihi 32-34, sporcular, Itrî, Dede Efendi), 19 Mayıs 18.00 özel bölüm. Boş: 8 ve 9 Mayıs 12.30 (Osmanlı 35-36 için), 10-18 Mayıs.
 
 19 Mayıs 2027'ye kadar boş yer yok. Osmanlı Tarihi 39 bölümle bitti (8, 9, 12, 15, 16 Mayıs: 35-39). Safiye Ali listede yoktu, 17 Mayıs için eklendi. 20 Mayıs sonrası için yeni konu gerekiyor.
+
+20-30 Mayıs 2027: Öncü Kadınlar serisi (14 bölüm, 24 Mayıs Semiha Berksoy doğum günü) ve 29 Mayıs 18.00 fetih özel bölümü. Seçenekler: Türk dünyası ve hanlıklar, şehirlerin hikâyeleri, Anadolu uygarlıkları.

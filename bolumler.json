@@ -1705,7 +1705,7 @@
   {"ust": "Fransa", "yazi": "*Bursla* okudu", "sahne": "tren", "palet": "bozkir", "ses": "On sekiz yaşında devlet bursuyla Fransa'ya gitti. Matematik ve fizik okudu."},
   {"ust": "Paris", "yazi": "*Gözlemevi*", "sahne": "gozlemevi", "palet": "gece", "ses": "Paris Gözlemevi'nde çalıştı. Artık işi yıldızlardı."},
   {"ust": "Doktora", "yazi": "*Bir* numaralı tez", "sahne": "kadinogrenci", "palet": "yesil", "ses": "İstanbul Üniversitesi'nin Fen Fakültesi'nde bir numaralı doktora tezi onundur."},
-  {"ust": "1954", "yazi": "İlk *kadın dekan*", "sahne": "kampus", "palet": "kizil", "ses": "Bin dokuz yüz elli dörtte dekan seçildi. Kendi diplomasını da o gün gelince kendi imzaladı."},
+  {"ust": "1954", "yazi": "İlk *kadın dekan*", "sahne": "kampus", "palet": "kizil", "ses": "Bin dokuz yüz elli dörtte dekan seçildi. Yıllardır bekleyen kendi diplomasını da kendisi imzaladı."},
   {"ust": "Miras", "yazi": "*Gözlemevi* ve dernek", "sahne": "gozlemevi", "palet": "gece", "ses": "Gözlemevinin kurulmasına öncülük etti. Türk Astronomi Derneği'ni kuranlardan biri oldu."},
   {"yazi": "En sevdiğin *gök cismi?*", "sahne": "gozlemevi", "palet": "safak", "ses": "Senin en sevdiğin gök cismi hangisi?"}]},
 {"id": "mufide-ilhan", "aciklama": "Yedi çocuk annesi bir öğretmen, Mersin'i yönetti: Müfide İlhan.\n\n1911'de doğdu, öğretmenlik yaptı. 1950 yerel seçimlerinin ardından Mersin Belediye Meclisi onu başkan seçti; Türkiye'nin ilk kadın il belediye başkanı oldu. Meclisle anlaşmazlığın ardından Aralık 1951'de görevi sona erdi, 1996'da öldü.\n\nŞehrinde kadın belediye başkanı oldu mu?\n\nTürk Büyükleri serisi: Öncü kadınlar.\n\nNot: Belde düzeyinde ilk kadın başkan 1930'da Artvin Kılıçkaya'da seçilen Sadiye Hanım'dır.", "etiketler": "#tarih #türktarihi #öncükadınlar #müfideilhan #mersin", "sahneler": [
@@ -1715,7 +1715,7 @@
   {"ust": "Eylül 1950", "yazi": "*Seçildi*", "sahne": "sandik", "palet": "yesil", "ses": "Yerel seçimde belediye meclisine girdi. Meclis onu başkan seçti."},
   {"ust": "İlk kez", "yazi": "*Dünya* yazdı", "sahne": "matbaasac", "palet": "kizil", "ses": "Bir ilin ilk kadın belediye başkanıydı. Haberi yurt dışında da yankı buldu."},
   {"ust": "1951", "yazi": "*Kısa* sürdü", "sahne": "belediyekadin", "palet": "gece", "ses": "Meclisle anlaşmazlığa düştü. On beş ay sonra görevi sona erdi."},
-  {"ust": "Sonrası", "yazi": "*Susmadı*", "sahne": "matbaasac", "palet": "gece", "ses": "Bir gazete çıkardı, siyaset yazdı. Seksenli yaşlarında öldü."},
+  {"ust": "Sonrası", "yazi": "*Susmadı*", "sahne": "matbaasac", "palet": "gece", "ses": "Mersin'de kendi gazetesini kurdu ve yazmayı sürdürdü. Bin dokuz yüz doksan altıda öldü."},
   {"yazi": "Senin şehrinde *oldu mu?*", "sahne": "belediyekadin", "palet": "safak", "ses": "Senin şehrini hiç kadın bir başkan yönetti mi?"}]},
 {"id": "remziye-hisar", "aciklama": "On yedi yaşında Bakü'de öğretmendi, sonra Sorbonne'da kimya doktorası yaptı: Remziye Hisar.\n\n1902'de Üsküp'te doğdu. 1933'te Sorbonne'da doktorasını tamamladı, İstanbul'da yıllarca kimya öğretti. 1992'de öldü. Fizikçi Feza Gürsey'in annesiydi.\n\nOkulda kimyayla aran nasıldı?\n\nTürk Büyükleri serisi: Öncü kadınlar.\n\nNot: Sorbonne'da doktora yapan ilk Türk kadını olarak anılır; aynı yıllarda başka kadın kimyacılar da çalışıyordu.", "etiketler": "#tarih #türktarihi #öncükadınlar #remziyehisar #kimya", "sahneler": [
   {"ust": "Remziye Hisar", "yazi": "*Kimyanın* öncüsü", "sahne": "kimyager", "palet": "kizil", "ses": "İki çocuğuyla Paris'e gitti, kimya doktoru olarak döndü. Remziye Hisar."},
@@ -1749,7 +1749,7 @@
   {"ust": "Bir gün önce", "yazi": "*Sessizlik*", "sahne": "surhoca", "palet": "gece", "ses": "Ordu bir gün dinlendi. Gece, karargâhta ateşler ve dualar vardı."},
   {"ust": "Tereddüt", "yazi": "Çekilelim *diyenler*", "sahne": "divan", "palet": "bozkir", "ses": "Sadrazam Halil Paşa kuşatmanın kaldırılmasından yanaydı. Sultan kabul etmedi."},
   {"ust": "Gece yarısı", "yazi": "*Üç* dalga", "sahne": "topcu", "palet": "kizil", "ses": "Hücum gece yarısından sonra başladı. Birlikler üç dalga hâlinde surlara yüklendi."},
-  {"ust": "Gedik", "yazi": "Komutan *yaralandı*", "sahne": "kaletop", "palet": "gece", "ses": "Topların açtığı gedikte savaş kızıştı. Savunmanın komutanı Giustiniani yaralanıp çekildi."},
+  {"ust": "Gedik", "yazi": "Komutan *yaralandı*", "sahne": "kaletop", "palet": "gece", "ses": "Topların açtığı gedikte savaş kızıştı. Savunmayı yöneten Cenevizli komutan yaralanıp çekildi."},
   {"ust": "Sabah", "yazi": "Surlar *aşıldı*", "sahne": "istanbulsur", "palet": "safak", "ses": "Gün ağarırken yeniçeriler surları aştı. İmparator Konstantin çarpışmada öldü."},
   {"ust": "Ayasofya", "yazi": "*Fatih*", "sahne": "istanbulsur", "palet": "kizil", "ses": "Yirmi bir yaşındaki sultan o gün şehre girdi. Artık adı Fatih'ti."},
   {"yazi": "*Tek kelimeyle* İstanbul?", "sahne": "istanbul", "palet": "safak", "ses": "İstanbul'u tek kelimeyle nasıl anlatırsın?"}]},
