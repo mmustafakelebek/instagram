@@ -98,3 +98,5 @@ Daha önce anlatıldığı için elenenler
 28 Haziran - 4 Temmuz 2027: Şehirlerin Hikâyesi 37-45 (Kocaeli 28 Haziran kurtuluş günü, Sakarya, Çorum, Isparta, Mersin, Rize, Adıyaman, Tekirdağ, Bilecik). Sıradaki şehir önerileri: Kırşehir, Niğde, Aksaray, Artvin, Ordu, Giresun, Muş, Uşak, Burdur.
 
 5-11 Temmuz 2027: Şehirlerin Hikâyesi 46-54 (Kırşehir, Niğde, Artvin 7 Temmuz sancak oluşu, Aksaray, Ordu, Giresun, Muş, Uşak, Burdur). Sıradaki şehir önerileri: Erzincan, Elazığ, Tunceli, Zonguldak, Bolu, Karabük, Yozgat, Karaman, Ağrı.
+
+12-18 Temmuz 2027: Şehirlerin Hikâyesi 55-63 (Erzincan, Elazığ, Zonguldak, Ağrı, Bolu, Karabük, Yozgat, Tunceli, Karaman). Kalan 18 il: Kırıkkale, Çankırı, Bartın, Düzce, Yalova, Kırklareli, Kilis, Osmaniye, Bingöl, Batman, Siirt, Şırnak, Hakkâri, Iğdır, Ardahan, Bayburt, Gümüşhane, İstanbul (final). Yalova 19 Temmuz kurtuluş gününe konabilir.
