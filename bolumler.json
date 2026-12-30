@@ -2490,7 +2490,7 @@
   {"ust": "7 Ocak 1922", "yazi": "*Kurtuluş*", "sahne": "mufreze", "palet": "gece", "ses": "Halk dağlara çıkıp işgale direndi. Osmaniye, bin dokuz yüz yirmi iki Ocak'ında kurtuldu."},
   {"ust": "Bugün", "yazi": "*Fıstığın* başkenti", "sahne": "yerfistigi", "palet": "yesil", "ses": "Yer fıstığı denince akla Osmaniye gelir. Yediğin fıstık belki de buradan."},
   {"ust": "Zorkun", "yazi": "Serin *yaylalar*", "sahne": "yayla", "palet": "safak", "ses": "Yazın ova yanarken herkes Zorkun Yaylası'na çıkar. Çamların arası serindir."},
-  {"yazi": "*Osmaniyeli* kim var?", "sahne": "yerfistigi", "palet": "bozkir", "ses": "Osmaniyeli bir arkadaşını etiketle. Son bölüm yarın."}]},
+  {"yazi": "*Osmaniyeli* kim var?", "sahne": "yerfistigi", "palet": "bozkir", "ses": "Osmaniyeli bir arkadaşını etiketle."}]},
 {"id": "sehir-istanbul", "aciklama": "81. ve son bölüm: İstanbul.\n\nYenikapı kazılarında yaklaşık 8.500 yıl öncesine uzanan yerleşim, ayak izleri ve 37 batık gemi bulundu. Şehir 330'da Roma'nın yeni başkenti oldu. Ayasofya 537'de açıldı. İstanbul 1453'te fethedildi, 6 Ekim 1923'te işgalden kurtuldu.\n\n81 il, 81 hikâye bitti. Seninki hangisiydi? Yorumlara plakanı yaz!\n\nŞehirlerin Hikâyesi, 81. bölüm: İstanbul.", "etiketler": "#tarih #şehirlerinhikayesi #türkiye #istanbul #81il #final", "sahneler": [
   {"ust": "İstanbul", "yazi": "*Final* bölümü", "sahne": "bogazgece", "palet": "gece", "ses": "Seksen il gezdik, sıra sonuncuda. İki kıtanın birleştiği şehir. İstanbul."},
   {"ust": "Yenikapı", "yazi": "*8 bin* yıllık adımlar", "sahne": "ayakizi", "palet": "bozkir", "ses": "Metro kazısında çamurdan ayak izleri çıktı. Sekiz bin yıl önce yürüyen ilk İstanbulluların izleri."},

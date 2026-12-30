@@ -4,6 +4,8 @@ t = json.load(open("takvim.json")); B = {b["id"]: b for b in json.load(open("bol
 for bas, liste, s in (("baslangic", "aksam", "18:00"), ("ogle_baslangic", "ogle", "12:00")):
     for n, i in enumerate(t[liste]):                          # null: o gün o saatte paylaşım olmaz
         if i: y[f"{D.date.fromisoformat(t[bas]) + D.timedelta(n)} {s}"] = {"id": i, "caption": yayinla.metin(B[i])}
+for k, i in t["ozel"].items():                                # tarihi sabit bölümler: başka güne taşınmaz
+    assert k not in y, k; y[k] = {"id": i, "caption": yayinla.metin(B[i])}
 y = dict(sorted(y.items()))
 json.dump(y, open("yayin.json", "w"), ensure_ascii=False, indent=1)
 if __name__ == "__main__":
