@@ -176,7 +176,16 @@
   "dg-iskender-mezari",
   "dg-cengiz-mezari",
   "dg-medusa",
-  "dg-atlantis"
+  "dg-atlantis",
+  "tdz-kemal-reis",
+  "tdz-selman-reis",
+  "tdz-piyale-pasa",
+  "tdz-murat-reis",
+  "tdz-kadirga",
+  "tdz-cezayirli-hasan",
+  null,
+  "tdz-hamidiye",
+  "tdz-muavenet"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -353,12 +362,22 @@
   "ef-ertugrul",
   "dg-nazca",
   "dg-deniz-kavimleri",
-  "dg-iskenderiye"
+  "dg-iskenderiye",
+  "tdz-karamursel",
+  "tdz-burak-reis",
+  "tdz-seydi-ali",
+  "tdz-kilic-ali",
+  "tdz-izlanda",
+  "tdz-mezemorta",
+  "tdz-mahmudiye",
+  "tdz-abdulhamid",
+  "tdz-sultanhisar"
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
   "2027-06-12 12:00": "sehir-amasya",
   "2027-06-28 18:00": "sehir-kocaeli",
+  "2027-07-01 12:00": "tdz-kabotaj",
   "2027-07-07 18:00": "sehir-artvin",
   "2027-07-19 18:00": "sehir-yalova",
   "2027-08-01 18:00": "sehir-istanbul"

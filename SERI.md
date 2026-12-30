@@ -128,3 +128,8 @@ Sırada (plan): Dünyadan gizemler (Antikythera, Voynich, Mary Celeste, 1518 dan
 ## Dünyadan Gizemler (30 Aralık 2026) - 12 bölüm, tamam
 Akşam 18.00: 13-21 Haziran 2027 (1-6, 8, 10, 12). Öğle 12.00: 19-21 Haziran (7, 9, 11). Numaralar yayın sırasına göre. Her iki liste 21 Haziran'da birlikte bitiyor; sonrası boş (sabit günler: Kocaeli 28 Haziran, Artvin 7 Temmuz, Yalova 19 Temmuz, İstanbul 1 Ağustos).
 07.00 "Bugün Ne Yesek" kayıtları (yemek-...) başka bir sohbetten doğrudan yayin.json'a yazılıyor; takvim_yap.py bunları korur, silinmemeli.
+
+## Türk Denizcileri (30 Aralık 2026) - 18 bölüm, tamam
+22-30 Haziran 2027, her gün 12.00 ve 18.00 (28 Haziran 18.00 Kocaeli). Final Kabotaj: 1 Temmuz 2027 12.00, `ozel` içinde sabit (Denizcilik ve Kabotaj Bayramı).
+Bu seride olmayanlar, çünkü ayrı bölümleri var: Çaka Bey, Barbaros, Turgut Reis, Preveze, İnebahtı, Nusret, Ertuğrul. İşlenmeyen konular: Dumlupınar 1953, Alemdar gemisi, Atılay.
+1 Temmuz 18.00'den sonrası boş (sabit: Artvin 7 Temmuz, Yalova 19 Temmuz, İstanbul 1 Ağustos).
