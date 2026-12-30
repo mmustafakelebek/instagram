@@ -120,3 +120,7 @@ Boş kalan öğleler: 21, 24, 25, 26, 27 Mayıs. Akşamlar 30 Mayıs'a kadar dol
 ## Anadolu Uygarlıkları (30 Aralık 2026)
 1-5: 21, 24, 25, 26, 27 Mayıs 2027 12.00. 6-9: 31 Mayıs-3 Haziran 2027 18.00.
 Seri tamamlandı: ikinci 9 bölüm 31 Mayıs-8 Haziran 2027 12.00. Numaralar yayın sırasına göre (12.00 ve 18.00 iç içe).
+
+## Türk Tarihinin Efsaneleri ve Gizemleri (30 Aralık 2026) - 18 bölüm, tamam
+Akşam 18.00: 4-12 Haziran 2027. Öğle 12.00: 9-11 ve 13-18 Haziran (12 Haziran öğle Amasya). Numaralar yayın sırasına göre.
+Sırada (plan): Dünyadan gizemler (Antikythera, Voynich, Mary Celeste, 1518 dans salgını, Tunguska, İskender'in mezarı, İskenderiye Kütüphanesi, Cengiz Han'ın mezarı, Deniz Kavimleri, Atlantis).

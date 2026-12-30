@@ -158,7 +158,16 @@
   "au-troya",
   "au-urartu",
   "au-frigler",
-  "au-lidya"
+  "au-lidya",
+  "ef-ergenekon",
+  "ef-altin-adam",
+  "ef-sebes",
+  "ef-kiz-kulesi",
+  "ef-fatih-olum",
+  "ef-kursad",
+  "ef-kasikci",
+  "ef-drakula",
+  "ef-irlanda"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -322,7 +331,17 @@
   "au-kommagene",
   "au-zeugma",
   "au-afrodisias",
-  "au-kapadokya"
+  "au-kapadokya",
+  "ef-donan-bogaz",
+  "ef-amerika-vergi",
+  "ef-tepegoz",
+  null,
+  "ef-yada",
+  "ef-tirnova",
+  "ef-ace",
+  "ef-bulut",
+  "ef-kizilelma",
+  "ef-ertugrul"
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
