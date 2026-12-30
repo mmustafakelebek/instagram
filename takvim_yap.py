@@ -6,6 +6,8 @@ for bas, liste, s in (("baslangic", "aksam", "18:00"), ("ogle_baslangic", "ogle"
         if i: y[f"{D.date.fromisoformat(t[bas]) + D.timedelta(n)} {s}"] = {"id": i, "caption": yayinla.metin(B[i])}
 for k, i in t["ozel"].items():                                # tarihi sabit bölümler: başka güne taşınmaz
     assert k not in y, k; y[k] = {"id": i, "caption": yayinla.metin(B[i])}
+for k, v in json.load(open("yayin.json")).items():             # başka serilerin kayıtları (ör. 07.00 "yemek-...") korunur
+    if v["id"] not in B: assert k not in y, k; y[k] = v
 y = dict(sorted(y.items()))
 json.dump(y, open("yayin.json", "w"), ensure_ascii=False, indent=1)
 if __name__ == "__main__":
