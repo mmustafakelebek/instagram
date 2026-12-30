@@ -102,3 +102,5 @@ Daha önce anlatıldığı için elenenler
 12-18 Temmuz 2027: Şehirlerin Hikâyesi 55-63 (Erzincan, Elazığ, Zonguldak, Ağrı, Bolu, Karabük, Yozgat, Tunceli, Karaman). Kalan 18 il: Kırıkkale, Çankırı, Bartın, Düzce, Yalova, Kırklareli, Kilis, Osmaniye, Bingöl, Batman, Siirt, Şırnak, Hakkâri, Iğdır, Ardahan, Bayburt, Gümüşhane, İstanbul (final). Yalova 19 Temmuz kurtuluş gününe konabilir.
 
 19-25 Temmuz 2027: Şehirlerin Hikâyesi 64-72 (Yalova 19 Temmuz kurtuluş günü, Kırklareli, Çankırı, Kırıkkale, Bartın, Düzce, Gümüşhane, Bayburt, Ardahan). Son 9 il: Iğdır, Hakkâri, Şırnak, Siirt, Batman, Bingöl, Kilis, Osmaniye, İstanbul (final, 81).
+
+26 Temmuz - 1 Ağustos 2027: Şehirlerin Hikâyesi 73-81 (Iğdır, Hakkâri, Şırnak, Siirt, Batman, Bingöl, Kilis, Osmaniye, İstanbul). SERİ TAMAMLANDI (81/81). Sıradaki seri önerileri: Anadolu Uygarlıkları; Türk Dünyası ve Hanlıklar.
