@@ -112,3 +112,7 @@ Tarihi sabit bölümler takvim.json "ozel" altında ve taşınmaz: Amasya 12 Haz
 15-27 Nisan 2027 hafta içi 12.00: Türk Dünyası ve Hanlıklar 1-9 (Avarlar, Hazarlar, Kıpçaklar, Tolunoğulları, Harezmşahlar, Delhi/Raziye, Memlükler/Baybars, Altın Orda, Bâbürlüler). Öğle serisi olarak devam eder. Sırada 10-18: Kırım, Kazan, Astrahan, Sibir, Kazak, Buhara, Hive, Hokand, Karabağ; 19-27: Semerkant (Timur), Ali Şir Nevâî, Manas, Gaspıralı, Azerbaycan 1918, Ahal Teke, Gagavuzlar, Saha, Kıbrıs Türkleri.
 
 28 Nisan - 10 Mayıs 2027 hafta içi 12.00: Türk Dünyası ve Hanlıklar 10-18 (Kırım, Kazan, Astrahan, Sibir, Kazak, Buhara, Hive, Hokand, Karabağ). Sırada 19-27 (miras bölümü), 11-21 Mayıs hafta içi 12.00.
+
+## Türk Dünyası ve Hanlıklar 19-27 (30 Aralık 2026) - seri tamamlandı
+19-26: 11-20 Mayıs 2027 hafta içi 12.00. 27 (Azerbaycan 1918, son bölüm): 28 Mayıs 2027 12.00, `ozel` içinde sabit.
+Boş kalan öğleler: 21, 24, 25, 26, 27 Mayıs. Akşamlar 30 Mayıs'a kadar dolu.
