@@ -133,3 +133,6 @@ Akşam 18.00: 13-21 Haziran 2027 (1-6, 8, 10, 12). Öğle 12.00: 19-21 Haziran (
 22-30 Haziran 2027, her gün 12.00 ve 18.00 (28 Haziran 18.00 Kocaeli). Final Kabotaj: 1 Temmuz 2027 12.00, `ozel` içinde sabit (Denizcilik ve Kabotaj Bayramı).
 Bu seride olmayanlar, çünkü ayrı bölümleri var: Çaka Bey, Barbaros, Turgut Reis, Preveze, İnebahtı, Nusret, Ertuğrul. İşlenmeyen konular: Dumlupınar 1953, Alemdar gemisi, Atılay.
 1 Temmuz 18.00'den sonrası boş (sabit: Artvin 7 Temmuz, Yalova 19 Temmuz, İstanbul 1 Ağustos).
+
+## Gündelik Hayatın Tarihi (30 Aralık 2026) - 18 bölüm, tamam
+Akşam 18.00: 1-10 Temmuz 2027 (7 Temmuz akşam Artvin). Öğle 12.00: 2-10 Temmuz. Numaralar yayın sırasına göre. 11 Temmuz'dan sonrası boş (sabit: Yalova 19 Temmuz, İstanbul 1 Ağustos).

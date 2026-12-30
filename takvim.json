@@ -185,7 +185,17 @@
   "tdz-cezayirli-hasan",
   null,
   "tdz-hamidiye",
-  "tdz-muavenet"
+  "tdz-muavenet",
+  "gh-kahve",
+  "gh-nazar",
+  "gh-hamam",
+  "gh-kusevi",
+  "gh-ebru",
+  "gh-sadaka-tasi",
+  null,
+  "gh-dis-kirasi",
+  "gh-mahya",
+  "gh-cay"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -371,7 +381,17 @@
   "tdz-mezemorta",
   "tdz-mahmudiye",
   "tdz-abdulhamid",
-  "tdz-sultanhisar"
+  "tdz-sultanhisar",
+  null,
+  "gh-simit",
+  "gh-yogurt",
+  "gh-baklava",
+  "gh-boza",
+  "gh-lokum",
+  "gh-doner",
+  "gh-karagoz",
+  "gh-hali",
+  "gh-mehter"
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
