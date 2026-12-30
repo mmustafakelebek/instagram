@@ -1,6 +1,6 @@
 # Tarih Reels
 
-> Günlük yayını Zapier yapar; aşağıdaki Meta anahtarı kurulumu yalnızca yedek yoldur. Seslendirilmiş videolar `videolar` dalındadır.
+> Günlük yayını Zapier yapar; aşağıdaki Meta anahtarı kurulumu yalnızca yedek yoldur. Seslendirilmiş videolar `videolar` dalındadır. 07.00'deki "Bugün Ne Yesek" videoları (31 Aralık 2026 - 31 Mart 2027) `yemek` dalındadır.
 
 Her gün 18.47'de (Türkiye) bir tarih videosu üretir ve Instagram'da Reels olarak paylaşır. GitHub Actions üzerinde çalışır.
 
