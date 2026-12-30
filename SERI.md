@@ -110,3 +110,5 @@ Daha önce anlatıldığı için elenenler
 Tarihi sabit bölümler takvim.json "ozel" altında ve taşınmaz: Amasya 12 Haziran, Kocaeli 28 Haziran, Artvin 7 Temmuz, Yalova 19 Temmuz; İstanbul finali 1 Ağustos 2027. (Metinlerinde "bugün" geçer.)
 
 15-27 Nisan 2027 hafta içi 12.00: Türk Dünyası ve Hanlıklar 1-9 (Avarlar, Hazarlar, Kıpçaklar, Tolunoğulları, Harezmşahlar, Delhi/Raziye, Memlükler/Baybars, Altın Orda, Bâbürlüler). Öğle serisi olarak devam eder. Sırada 10-18: Kırım, Kazan, Astrahan, Sibir, Kazak, Buhara, Hive, Hokand, Karabağ; 19-27: Semerkant (Timur), Ali Şir Nevâî, Manas, Gaspıralı, Azerbaycan 1918, Ahal Teke, Gagavuzlar, Saha, Kıbrıs Türkleri.
+
+28 Nisan - 10 Mayıs 2027 hafta içi 12.00: Türk Dünyası ve Hanlıklar 10-18 (Kırım, Kazan, Astrahan, Sibir, Kazak, Buhara, Hive, Hokand, Karabağ). Sırada 19-27 (miras bölümü), 11-21 Mayıs hafta içi 12.00.
