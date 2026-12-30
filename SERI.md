@@ -119,4 +119,4 @@ Boş kalan öğleler: 21, 24, 25, 26, 27 Mayıs. Akşamlar 30 Mayıs'a kadar dol
 
 ## Anadolu Uygarlıkları (30 Aralık 2026)
 1-5: 21, 24, 25, 26, 27 Mayıs 2027 12.00. 6-9: 31 Mayıs-3 Haziran 2027 18.00.
-Kalan 9 (plan): İyonya ve Milet, Likya Birliği, Efes, Bergama, Büyük İskender ve Gordion düğümü, Kommagene, Zeugma, Afrodisias, Kapadokya (final). 4-12 Haziran 18.00.
+Seri tamamlandı: ikinci 9 bölüm 31 Mayıs-8 Haziran 2027 12.00. Numaralar yayın sırasına göre (12.00 ve 18.00 iç içe).
