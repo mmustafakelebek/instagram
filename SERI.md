@@ -104,3 +104,5 @@ Daha önce anlatıldığı için elenenler
 19-25 Temmuz 2027: Şehirlerin Hikâyesi 64-72 (Yalova 19 Temmuz kurtuluş günü, Kırklareli, Çankırı, Kırıkkale, Bartın, Düzce, Gümüşhane, Bayburt, Ardahan). Son 9 il: Iğdır, Hakkâri, Şırnak, Siirt, Batman, Bingöl, Kilis, Osmaniye, İstanbul (final, 81).
 
 26 Temmuz - 1 Ağustos 2027: Şehirlerin Hikâyesi 73-81 (Iğdır, Hakkâri, Şırnak, Siirt, Batman, Bingöl, Kilis, Osmaniye, İstanbul). SERİ TAMAMLANDI (81/81). Sıradaki seri önerileri: Anadolu Uygarlıkları; Türk Dünyası ve Hanlıklar.
+
+30 Aralık 2026 kararı: Şehirlerin Hikâyesi her gün 12.00 (30 Aralık 2026 - 20 Mart 2027), akşam 18.00 sırası aynı. 2 Ocak - 20 Mart hafta sonu öğle videoları 21 Mart sonrası boş öğlelere kaydı. Öğle listesi: takvim.json "ogle"; akşam: "aksam".
