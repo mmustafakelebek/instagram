@@ -116,3 +116,7 @@ Tarihi sabit bölümler takvim.json "ozel" altında ve taşınmaz: Amasya 12 Haz
 ## Türk Dünyası ve Hanlıklar 19-27 (30 Aralık 2026) - seri tamamlandı
 19-26: 11-20 Mayıs 2027 hafta içi 12.00. 27 (Azerbaycan 1918, son bölüm): 28 Mayıs 2027 12.00, `ozel` içinde sabit.
 Boş kalan öğleler: 21, 24, 25, 26, 27 Mayıs. Akşamlar 30 Mayıs'a kadar dolu.
+
+## Anadolu Uygarlıkları (30 Aralık 2026)
+1-5: 21, 24, 25, 26, 27 Mayıs 2027 12.00. 6-9: 31 Mayıs-3 Haziran 2027 18.00.
+Kalan 9 (plan): İyonya ve Milet, Likya Birliği, Efes, Bergama, Büyük İskender ve Gordion düğümü, Kommagene, Zeugma, Afrodisias, Kapadokya (final). 4-12 Haziran 18.00.

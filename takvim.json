@@ -154,7 +154,11 @@
   "remziye-hisar",
   "afife-jale",
   "fetih-son-gun",
-  "leyla-gencer"
+  "leyla-gencer",
+  "au-troya",
+  "au-urartu",
+  "au-frigler",
+  "au-lidya"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -300,13 +304,13 @@
   "td-gagavuzlar",
   "td-saha",
   "td-kibris",
-  null,
+  "au-karahantepe",
   "fatma-aliye",
   "mihri-musfik",
-  null,
-  null,
-  null,
-  null,
+  "au-catalhoyuk",
+  "au-kultepe",
+  "au-hititler",
+  "au-puduhepa",
   null,
   "muazzez-ilmiye-cig",
   "sabiha-gokcen"
