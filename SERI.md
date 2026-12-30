@@ -124,3 +124,7 @@ Seri tamamlandı: ikinci 9 bölüm 31 Mayıs-8 Haziran 2027 12.00. Numaralar yay
 ## Türk Tarihinin Efsaneleri ve Gizemleri (30 Aralık 2026) - 18 bölüm, tamam
 Akşam 18.00: 4-12 Haziran 2027. Öğle 12.00: 9-11 ve 13-18 Haziran (12 Haziran öğle Amasya). Numaralar yayın sırasına göre.
 Sırada (plan): Dünyadan gizemler (Antikythera, Voynich, Mary Celeste, 1518 dans salgını, Tunguska, İskender'in mezarı, İskenderiye Kütüphanesi, Cengiz Han'ın mezarı, Deniz Kavimleri, Atlantis).
+
+## Dünyadan Gizemler (30 Aralık 2026) - 12 bölüm, tamam
+Akşam 18.00: 13-21 Haziran 2027 (1-6, 8, 10, 12). Öğle 12.00: 19-21 Haziran (7, 9, 11). Numaralar yayın sırasına göre. Her iki liste 21 Haziran'da birlikte bitiyor; sonrası boş (sabit günler: Kocaeli 28 Haziran, Artvin 7 Temmuz, Yalova 19 Temmuz, İstanbul 1 Ağustos).
+07.00 "Bugün Ne Yesek" kayıtları (yemek-...) başka bir sohbetten doğrudan yayin.json'a yazılıyor; takvim_yap.py bunları korur, silinmemeli.

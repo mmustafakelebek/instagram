@@ -167,7 +167,16 @@
   "ef-kursad",
   "ef-kasikci",
   "ef-drakula",
-  "ef-irlanda"
+  "ef-irlanda",
+  "dg-antikythera",
+  "dg-voynich",
+  "dg-mary-celeste",
+  "dg-dans-1518",
+  "dg-tunguska",
+  "dg-iskender-mezari",
+  "dg-cengiz-mezari",
+  "dg-medusa",
+  "dg-atlantis"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -341,7 +350,10 @@
   "ef-ace",
   "ef-bulut",
   "ef-kizilelma",
-  "ef-ertugrul"
+  "ef-ertugrul",
+  "dg-nazca",
+  "dg-deniz-kavimleri",
+  "dg-iskenderiye"
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
