@@ -136,3 +136,8 @@ Bu seride olmayanlar, çünkü ayrı bölümleri var: Çaka Bey, Barbaros, Turgu
 
 ## Gündelik Hayatın Tarihi (30 Aralık 2026) - 18 bölüm, tamam
 Akşam 18.00: 1-10 Temmuz 2027 (7 Temmuz akşam Artvin). Öğle 12.00: 2-10 Temmuz. Numaralar yayın sırasına göre. 11 Temmuz'dan sonrası boş (sabit: Yalova 19 Temmuz, İstanbul 1 Ağustos).
+
+## Türk Bilim ve İcat Tarihi (31 Aralık 2026) - 18 bölüm, tamam
+Öğle 12.00: 11-19 Temmuz 2027, akşam 18.00: 11-18 Temmuz (19 Temmuz akşam Yalova). Final Dilhan Eryurt 20 Temmuz 12.00, `ozel` içinde sabit (Ay'a inişin yıldönümü). Numaralar yayın sırasına göre.
+İşlenmedi, çünkü başka bölümde var: Devrim otomobili (Eskişehir), matbaa (Lale Devri), Hürkuş, Takiyüddin, Cezerî (Artuklular).
+20 Temmuz 18.00'den sonrası boş (sabit: İstanbul 1 Ağustos).

@@ -195,7 +195,15 @@
   null,
   "gh-dis-kirasi",
   "gh-mahya",
-  "gh-cay"
+  "gh-cay",
+  "bt-cicek",
+  "bt-rasathane",
+  "bt-kuduz",
+  "bt-sakir-zumre",
+  "bt-nuri-demirag",
+  "bt-itu-tv",
+  "bt-anadol",
+  "bt-turksat"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -391,7 +399,17 @@
   "gh-doner",
   "gh-karagoz",
   "gh-hali",
-  "gh-mehter"
+  "gh-mehter",
+  "bt-sabuncuoglu",
+  "bt-telgraf",
+  "bt-tunel",
+  "bt-rontgen",
+  "bt-kayseri-ucak",
+  "bt-hifzissihha",
+  "bt-ilk-bilgisayar",
+  "bt-yasargil",
+  "bt-ilk-astronot",
+  null
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
@@ -400,6 +418,7 @@
   "2027-07-01 12:00": "tdz-kabotaj",
   "2027-07-07 18:00": "sehir-artvin",
   "2027-07-19 18:00": "sehir-yalova",
+  "2027-07-20 12:00": "bt-eryurt",
   "2027-08-01 18:00": "sehir-istanbul"
  }
 }
