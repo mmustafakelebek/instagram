@@ -75,7 +75,7 @@ def ciz(b):
     elif k.get("rozet"):
         for c, yy, rn in zip(k["rozet"], (88, 142), ((255, 244, 222), FOSFOR)):
             q = 58
-            while anton(q).getlength(c) > 168: q -= 1
+            while anton(q).getlength(c) > 146: q -= 1
             dd.text((115, yy), c, font=anton(q), fill=rn + (255,), anchor="mm")
     else: dd.text((115, 84), "ÖZEL", font=anton(58), fill=(255, 244, 222, 255), anchor="mm"); dd.text((115, 150), "GÜN", font=anton(58), fill=FOSFOR + (255,), anchor="mm")
     p = don(p, 1.2); golge(z, p, (W - p.width) // 2, 300 - 14, 26, 170); m = don(m.resize((206, 206), Image.LANCZOS), 9); golge(z, m, 26, 486, 8, 130)
