@@ -25,3 +25,6 @@ Her gün 18.47'de (Türkiye) bir tarih videosu üretir ve Instagram'da Reels ola
 - **Sahneler:** kasaba, cephe, ordu, surlar, gemiler, karadan, zirhli, cami, bozkir, yazit, harita, tablet, sutunlar, meclis, galata, harfler, sandik. **Paletler:** gece, safak, deniz, bozkir, kizil.
 
 Müzik kodla üretilir. Yazı tipleri (Anton, Bitter) SIL Open Font License ile gelir.
+
+## Ortak kapak ("Tarihten Notlar")
+`bolumler.json` içinde `"kapak": {"seri", "no", "baslik", "tarih"}` alanı olan bölümler, videonun ilk 0,8 saniyesinde ortak kapakla açılır (Instagram ve TikTok ilk kareyi kapak yapar). `no` yoksa rozet "ÖZEL GÜN" olur. Önizleme: `python kapak.py BOLUM_ID` → `cikti/kapak_BOLUM_ID.jpg`

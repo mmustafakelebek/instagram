@@ -73,7 +73,7 @@ class Sahne:
             a = 1 if ilk else yumusak(t / .3); bas(k, s.et, SOL - 14, UST - 122, a); cv2.rectangle(k, (SOL, UST - 38), (SOL + int(120 * a), UST - 31), s.vurgu, -1)
         if s.sayi is not None:
             bs = s.v.get("bas", 0); im, p = sozcuk(s.yaz(bs + (s.sayi - bs) * yumusak(t / 1.0)), s.nf, s.vurgu); bas(k, im, SOL - p, UST - p - .12 * s.nf.size)
-        n = len(s.soz); adim = min(.2, (s.sure * .5) / n); b0 = .45 if s.sayi is not None else .02
+        n = len(s.soz); adim = min(.2, (s.sure * .5) / max(1, n)); b0 = .45 if s.sayi is not None else .02
         for i, (im, x, y) in enumerate(s.soz):
             u = (t - b0 - i * adim) / .22
             if ilk and i < 3: u = max(u, 1)
@@ -91,14 +91,20 @@ def hazirla(b):
     su = [round(sure_hesapla(v, o) * FPS) / FPS for v, o in zip(b["sahneler"], ok)]
     return ok, su
 def uret(b, kareler=None):
-    ok, su = hazirla(b); th = zlib.crc32(b["id"].encode()) % 9999; cik = f"cikti/{b['id']}.mp4"
+    ok, su = hazirla(b); z0 = 0; kap = None
+    if "kapak" in b:             # ortak kapak: platformlar ilk kareyi kapak yapar
+        import kapak
+        kap = kapak.ciz(b); z0 = kapak.SURE
+    th = zlib.crc32(b["id"].encode()) % 9999; cik = f"cikti/{b['id']}.mp4"
     print(f"{b['id']}: {sum(su):.1f} sn, {len(su)} sahne"); ff = None
     if not kareler:
-        wav = f"cikti/_{b['id']}.wav"; ses.karistir(su, ok, wav, th); gec = cik.replace(".mp4", ".gecici.mp4")
+        wav = f"cikti/_{b['id']}.wav"; ses.karistir([z0] * bool(kap is not None) + su, [None] * bool(kap is not None) + ok, wav, th); gec = cik.replace(".mp4", ".gecici.mp4")
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
             "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-g", "60",
             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest", "-movflags", "+faststart", gec], stdin=subprocess.PIPE)
-    z = 0
+    z = z0
+    if kap is not None and ff:
+        for n in range(round(z0 * FPS)): ff.stdin.write(kap.tobytes())
     for i, (v, d) in enumerate(zip(b["sahneler"], su)):
         if kareler and not any(z <= q < z + d for q in kareler): z += d; continue
         s = Sahne(v, d, th + i * 7); alt = Altyazi(v["ses"], ok[i], ses.SR, s.vurgu) if ok[i] is not None else None
