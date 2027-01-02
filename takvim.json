@@ -203,7 +203,17 @@
   "bt-nuri-demirag",
   "bt-itu-tv",
   "bt-anadol",
-  "bt-turksat"
+  "bt-turksat",
+  null,
+  null,
+  "ks-denizli",
+  "ks-manastirli",
+  "ks-mim-mim",
+  null,
+  "ks-ikinci-inonu",
+  "ks-tekalif",
+  "ks-ankara-antlasmasi",
+  "ks-9-eylul"
  ],
  "ogle_baslangic": "2026-12-30",
  "ogle": [
@@ -409,7 +419,16 @@
   "bt-ilk-bilgisayar",
   "bt-yasargil",
   "bt-ilk-astronot",
-  null
+  null,
+  "ks-ilk-kursun",
+  "ks-misak",
+  "ks-ajans",
+  "ks-birinci-inonu",
+  "ks-moskova",
+  "ks-kutahya-eskisehir",
+  "ks-sakarya",
+  "ks-gizli-plan",
+  "ks-mudanya"
  ],
  "ozel": {
   "2027-05-28 12:00": "td-azerbaycan",
@@ -419,6 +438,8 @@
   "2027-07-07 18:00": "sehir-artvin",
   "2027-07-19 18:00": "sehir-yalova",
   "2027-07-20 12:00": "bt-eryurt",
+  "2027-07-20 18:00": "kibris-1974",
+  "2027-07-24 18:00": "lozan-1923",
   "2027-08-01 18:00": "sehir-istanbul"
  }
 }

@@ -141,3 +141,9 @@ Akşam 18.00: 1-10 Temmuz 2027 (7 Temmuz akşam Artvin). Öğle 12.00: 2-10 Temm
 Öğle 12.00: 11-19 Temmuz 2027, akşam 18.00: 11-18 Temmuz (19 Temmuz akşam Yalova). Final Dilhan Eryurt 20 Temmuz 12.00, `ozel` içinde sabit (Ay'a inişin yıldönümü). Numaralar yayın sırasına göre.
 İşlenmedi, çünkü başka bölümde var: Devrim otomobili (Eskişehir), matbaa (Lale Devri), Hürkuş, Takiyüddin, Cezerî (Artuklular).
 20 Temmuz 18.00'den sonrası boş (sabit: İstanbul 1 Ağustos).
+
+## Kurtuluş Savaşı Günlüğü (2 Ocak 2027) - 16 bölüm + 2 özel gün, tamam
+Öğle 12.00: 21-29 Temmuz 2027, akşam 18.00: 21-28 Temmuz. Özel günler `ozel` içinde sabit: Kıbrıs 20 Temmuz 18.00, Lozan 24 Temmuz 18.00 (numarasız).
+Ortak kapak: "Tarihten Notlar" (`kapak.py`, bölümdeki `kapak` alanı). Bu seride ilk kez kullanıldı; eski videolarda yok.
+İşlenmedi, çünkü başka bölümde var: Büyük Taarruz, Meclis'in açılışı, Sevr, Mondros, saltanatın kaldırılması, İstanbul'un kurtuluşu.
+29 Temmuz 18.00'den sonrası boş (sabit: İstanbul 1 Ağustos 18.00).
