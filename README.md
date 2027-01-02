@@ -28,3 +28,6 @@ Müzik kodla üretilir. Yazı tipleri (Anton, Bitter) SIL Open Font License ile 
 
 ## Ortak kapak ("Tarihten Notlar")
 `bolumler.json` içinde `"kapak": {"seri", "no", "baslik", "tarih"}` alanı olan bölümler, videonun ilk 0,8 saniyesinde ortak kapakla açılır (Instagram ve TikTok ilk kareyi kapak yapar). `no` yoksa rozet "ÖZEL GÜN" olur. Önizleme: `python kapak.py BOLUM_ID` → `cikti/kapak_BOLUM_ID.jpg`
+
+## Ortak kapak (bütün bölümler)
+`kapaklar.json` kapak bilgisini tutar (`bolumler.json` içindeki `kapak` alanı önceliklidir). Kapaksız hazır videolara `kapakla.yml` iş akışı ilk 0,8 saniyelik kapağı ekler; "Tarihten Notlar" yazısı yalnızca kapakta görünür. Yeni bölümlerde `video.py` kapağı kendisi ekler.

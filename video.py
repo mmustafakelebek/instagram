@@ -92,8 +92,8 @@ def hazirla(b):
     return ok, su
 def uret(b, kareler=None):
     ok, su = hazirla(b); z0 = 0; kap = None
-    if "kapak" in b:             # ortak kapak: platformlar ilk kareyi kapak yapar
-        import kapak
+    import kapak
+    if kapak.bilgi(b):           # ortak kapak: platformlar ilk kareyi kapak yapar
         kap = kapak.ciz(b); z0 = kapak.SURE
     th = zlib.crc32(b["id"].encode()) % 9999; cik = f"cikti/{b['id']}.mp4"
     print(f"{b['id']}: {sum(su):.1f} sn, {len(su)} sahne"); ff = None

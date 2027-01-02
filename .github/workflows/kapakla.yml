@@ -1,0 +1,42 @@
+name: Kapak ekle
+on:
+  workflow_dispatch:
+    inputs:
+      bolumler: {description: "Bölüm id'leri (boşsa kapaklar.json'daki hepsi)", required: false, default: ""}
+      kaydet: {description: "videolar dalına yaz", type: boolean, default: false}
+permissions: {contents: read}
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix: {parca: [0, 1, 2, 3, 4, 5, 6, 7]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q imageio-ffmpeg && sudo ln -sf "$(python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+      - run: pip install -q -r requirements.txt
+      - env: {BOLUMLER: "${{ inputs.bolumler }}"}
+        run: python kapakla.py ${{ matrix.parca }}/8 $BOLUMLER
+      - uses: actions/upload-artifact@v4
+        with: {name: "kapakli-${{ matrix.parca }}", path: videolar, retention-days: 3, compression-level: 0, if-no-files-found: ignore}
+  kaydet:
+    needs: uret
+    if: inputs.kaydet
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: videolar, filter: "blob:none", sparse-checkout: README.md}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "kapakli-*", path: "${{ runner.temp }}/yeni", merge-multiple: true}
+      - run: |                  # 60'ar videoluk parçalar: tek seferde 2 GB sınırına takılmaz
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"; git config core.compression 0
+          mkdir -p videolar; ls "$RUNNER_TEMP/yeni" | xargs -n 60 | while read -r grup; do
+            for v in $grup; do mv "$RUNNER_TEMP/yeni/$v" "videolar/$v"; git add -f --sparse "videolar/$v"; done
+            git commit -qm "Tarihten Notlar kapağı"
+            for d in 1 2 3; do git push -q origin videolar && break; git pull -q --rebase origin videolar; done
+            test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/videolar | cut -f1)"
+          done
